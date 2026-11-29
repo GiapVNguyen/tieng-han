@@ -3549,5 +3549,686 @@ window.KOREAN_COURSES = {
     name: "Seoul Korean 3A",
     description: "Giáo trình Tiếng Hàn Seoul Trung cấp 3A (Đang cập nhật các bài tiếp theo)",
     lessons: {}
+  },
+"ilk4": {
+    name: "I Love Korean 4",
+    description: "Giáo trình Tiếng Hàn I Love Korean 4 (Đại học Quốc gia Seoul - SNU LEI)",
+    lessons: {
+      "4": {
+        id: "4",
+        course: "ilk4",
+        titleKo: "후회 (일찍 출발했어야 했는데 / 아무리 후회해도 소용없어요)",
+        titleVi: "Sự hối tiếc (Đáng lẽ phải xuất phát sớm hơn / Dù hối tiếc cũng vô ích)",
+        topic: "후회와 건강·생활 습관 (Hối tiếc, Sức khỏe & Thói quen sinh hoạt)",
+        summary: "Tổng hợp toàn diện 단원 4 sách I Love Korean 4 (gồm cả 1과 & 2과): Học cách bày tỏ sự tiếc nuối trong quá khứ (-았어야/었어야 했는데), tường thuật gián tiếp lời rủ rê (-자고 하다), nhấn mạnh dù thế nào đi nữa (아무리 -아/어도), và nhắc nhở điều người nghe đã biết (-잖아요).",
+        
+        // --- 1. NGỮ PHÁP TRỌNG TÂM ---
+        grammar: [
+          {
+            id: "ilk4_g1",
+            title: "V-았어야/었어야 했는데",
+            meaning: "Đáng lẽ (phải) làm gì... (tiếc nuối, hối hận)",
+            explanation: "Diễn tả sự tiếc nuối hoặc hối hận về một việc đáng lẽ nên làm trong quá khứ nhưng thực tế người nói đã không làm. Thường dịch là 'lẽ ra phải...', 'đáng lẽ phải...'.\n\nTrong văn nói thân mật hàng ngày, cấu trúc này có thể dùng dạng tương đương là 'V-았어야/었어야 됐는데' mà không thay đổi ý nghĩa. Dạng phủ định 'đáng lẽ không nên làm gì' là 'V-지 말았어야 했는데' hoặc '안 V-았어야/었어야 했는데'.",
+            conjugation: [
+              { type: "Gốc động từ có nguyên âm kết thúc là 'ㅏ, ㅗ'", rule: "+ -았어야 했는데", example: "가다 → 갔어야 했는데, 보다 → 봤어야 했는데, 사다 → 샀어야 했는데" },
+              { type: "Gốc động từ có nguyên âm kết thúc khác 'ㅏ, ㅗ'", rule: "+ -었어야 했는데", example: "먹다 → 먹었어야 했는데, 읽다 → 읽었어야 했는데, 배우다 → 배웠어야 했는데" },
+              { type: "Động từ kết thúc bằng '하다'", rule: "+ -했어야 했는데", example: "출발하다 → 출발했어야 했는데, 공부하다 → 공부했어야 했는데, 준비하다 → 준비했어야 했는데" },
+              { type: "Dạng phủ định (Đáng lẽ không nên làm)", rule: "+ -지 말았어야 했는데", example: "술을 많이 마시다 → 술을 많이 마시지 말았어야 했는데, 사다 → 사지 말았어야 했는데" }
+            ],
+            notes: "Cấu trúc này có thể đứng ở cuối câu kèm dấu chấm lửng (……) để thể hiện sự bùi ngùi tiếc nuối, hoặc đóng vai trò liên từ kết nối vế câu trước với hệ quả ở vế sau (ví dụ: '일찍 출발했어야 했는데 늦게 출발해서 기차를 놓쳤어요').",
+            examples: [
+              { ko: "늦어서 미안해. 좀 더 일찍 출발했어야 했는데 길에서 차가 너무 막혔어.", vi: "Xin lỗi vì đến muộn. Đáng lẽ mình phải xuất phát sớm hơn, nhưng đường tắc xe quá." },
+              { ko: "시험을 잘 못 봤어요. 방학 때 한국어능력시험 공부를 좀 더 열심히 했어야 했는데…….", vi: "Tôi làm bài thi không tốt. Lẽ ra tôi phải ôn thi TOPIK chăm chỉ hơn vào kỳ nghỉ mới phải……" },
+              { ko: "오늘 실수 없이 발표를 마치려면 자료를 좀 더 꼼꼼하게 준비했어야 됐는데 아쉬워요.", vi: "Để buổi thuyết trình hôm nay không gặp sai sót thì đáng lẽ mình phải chuẩn bị tài liệu kỹ lưỡng hơn, tiếc thật đấy." },
+              { ko: "어제 술을 그렇게 많이 마시지 말았어야 했는데 오늘 아침에 머리가 너무 아파요.", vi: "Đáng lẽ hôm qua không nên uống nhiều rượu như thế, sáng nay đầu tôi đau như búa bổ." }
+            ],
+            quickQuiz: {
+              question: "Chọn cách chia đúng của động từ '일어나다' (thức dậy) khi muốn nói: 'Đáng lẽ sáng nay tôi phải dậy sớm hơn (nhưng thực tế đã ngủ quên)':",
+              options: [
+                "일찍 일어났어야 했는데",
+                "일찍 일어나자고 했는데",
+                "일찍 일어나야 했는데",
+                "일찍 일어나지 않았어야 했는데"
+              ],
+              correct: 0,
+              explanation: "Động từ 일어나다 (nguyên âm cuối ㅏ) chia thành 일어났어야 했는데 diễn tả sự tiếc nuối vì đã không dậy sớm trong quá khứ."
+            }
+          },
+          {
+            id: "ilk4_g2",
+            title: "V-자고 하다",
+            meaning: "(Ai đó) rủ / đề nghị cùng làm gì... (Gián tiếp câu rủ rê)",
+            explanation: "Dùng để truyền đạt lại lời đề nghị, rủ rê (청유문) mà người nói hoặc người khác đã đưa ra trước đó cho đối phương hoặc bên thứ ba. Tương đương nghĩa tiếng Việt: '...rủ cùng làm gì', '...bảo cùng làm gì'.\n\nDạng phủ định (rủ đừng làm gì) dùng cấu trúc: 'V-지 말자고 하다'. Khi người rủ là bậc bề trên hoặc cần tôn kính, có thể dùng 'V-자고 하시다'.",
+            conjugation: [
+              { type: "Động từ có hay không có phụ âm cuối (patchim)", rule: "+ -자고 하다", example: "가다 → 가자고 하다, 먹다 → 먹자고 하다, 타다 → 타자고 하다" },
+              { type: "Động từ kết thúc bằng '하다'", rule: "+ -자고 하다", example: "운동하다 → 운동하자고 하다, 공부하다 → 공부하자고 하다, 산책하다 → 산책하자고 하다" },
+              { type: "Dạng phủ định (Rủ cùng ĐỪNG làm gì)", rule: "+ -지 말자고 하다", example: "가지 말자고 하다, 포기하지 말자고 하다, 밖에서 이야기하지 말자고 하다" }
+            ],
+            notes: "Khác với '-라고 하다' (tường thuật câu mệnh lệnh: bảo ai làm gì), '-자고 하다' luôn hàm ý hành động đó được thực hiện CÙNG NHAU (người đề nghị và người nghe cùng tham gia).",
+            examples: [
+              { ko: "친구가 방학 때 인턴 프로그램에 참가하자고 해서 함께 지원했어요.", vi: "Bạn tôi rủ cùng tham gia chương trình thực tập vào kỳ nghỉ nên chúng tôi đã cùng nộp đơn." },
+              { ko: "미아 씨가 부산 갈 때 KTX를 타자고 했어요.", vi: "Mia đã rủ cùng đi tàu KTX khi đi Busan." },
+              { ko: "친구가 수업 시간에 영어로 이야기하지 말자고 했어요.", vi: "Bạn tôi bảo trong giờ học chúng mình đừng nói chuyện bằng tiếng Anh nữa." },
+              { ko: "날씨가 너무 추우니까 유카 씨가 오늘은 밖에 나가지 말자고 했어요.", vi: "Vì thời tiết quá lạnh nên Yuka rủ hôm nay đừng ra ngoài nữa." }
+            ],
+            quickQuiz: {
+              question: "Chuyển câu trực tiếp sau sang câu gián tiếp: 친구가 '주말에 같이 등산 가자!'라고 했어요.",
+              options: [
+                "친구가 주말에 같이 등산 가자고 했어요.",
+                "친구가 주말에 같이 등산 가라고 했어요.",
+                "친구가 주말에 같이 등산 간다고 했어요.",
+                "친구가 주말에 같이 등산 갔어야 했다고 했어요."
+              ],
+              correct: 0,
+              explanation: "Câu rủ rê dạng trực tiếp '가자' khi chuyển sang gián tiếp trở thành '가자고 하다'."
+            }
+          },
+          {
+            id: "ilk4_g3",
+            title: "아무리 A/V-아도/어도",
+            meaning: "Dù có... đến đâu / đến mấy đi nữa thì...",
+            explanation: "Phó từ '아무리' kết hợp với ngữ pháp giả định nhượng bộ '-아도/어도' nhằm nhấn mạnh mức độ cực đoan hoặc nỗ lực cao độ của hành động/trạng thái ở vế trước, nhưng vế sau vẫn diễn ra độc lập hoặc không thay đổi kết quả như mong muốn.\n\nThường đi kèm với các biểu hiện phủ định hoặc vô hiệu hóa ở vế sau như: 소용없다 (vô ích), 안 되다 (không được), 어렵다 (khó khăn), 불가능하다 (bất khả thi). Khi kết hợp với Danh từ, cấu trúc có dạng '아무리 N(이)라도'.",
+            conjugation: [
+              { type: "Tính từ/Động từ có nguyên âm cuối là 'ㅏ, ㅗ'", rule: "아무리 + -아도", example: "좋다 → 아무리 좋아도, 가다 → 아무리 가도, 바쁘다 → 아무리 바빠도" },
+              { type: "Tính từ/Động từ có nguyên âm cuối khác 'ㅏ, ㅗ'", rule: "아무리 + -어도", example: "먹다 → 아무리 먹어도, 피곤하다 → 아무리 피곤해도, 어렵다 → 아무리 어려워도" },
+              { type: "Bất quy tắc ㅂ", rule: "ㅂ → 우 + -어도", example: "맵다 → 아무리 매워도, 춥다 → 아무리 추워도" },
+              { type: "Đi với Danh từ (N)", rule: "아무리 + N(이)라도", example: "부자 → 아무리 부자라도, 전문가 → 아무리 전문가라도" }
+            ],
+            notes: "Cấu trúc này mang tính nhấn mạnh mạnh mẽ hơn so với liên từ '-아도/어도' thông thường. '아무리' tạo ra sắc thái: dù có thử mọi cách hay đẩy cường độ lên mức cao nhất thì sự thật/hậu quả vẫn không suy chuyển.",
+            examples: [
+              { ko: "건강을 잃고 나면 아무리 후회해도 소용없어요.", vi: "Một khi đã mất đi sức khỏe thì dù có hối hận đến mấy cũng vô ích." },
+              { ko: "아무리 일이 많아도 건강을 위해서 가끔은 쉬어야 돼요.", vi: "Dù công việc có nhiều đến đâu đi nữa thì vì sức khỏe thỉnh thoảng bạn cũng phải nghỉ ngơi." },
+              { ko: "동생한테 여러 번 말했는데 아무리 말해도 제 말을 안 들어요.", vi: "Tôi đã nói với em tôi nhiều lần rồi nhưng dù có nói đến thế nào nó cũng chẳng thèm nghe." },
+              { ko: "이 코트는 아무리 비싸도 디자인이 너무 마음에 들어서 꼭 사고 싶어요.", vi: "Chiếc áo khoác này dù có đắt đến mấy tôi cũng nhất định muốn mua vì quá thích kiểu dáng." }
+            ],
+            quickQuiz: {
+              question: "Điền vào chỗ trống: '기억을 되살리려고 했지만 [ ________ ] 생각이 안 나요.' (Tôi đã cố nhớ lại nhưng dù có nghĩ thế nào cũng không nhớ ra).",
+              options: [
+                "아무리 생각해도",
+                "생각했어야 했는데",
+                "생각하자고 해도",
+                "생각하잖아요"
+              ],
+              correct: 0,
+              explanation: "Cấu trúc '아무리 생각해도' (dù có suy nghĩ thế nào chăng nữa) kết hợp tự nhiên với vế sau '생각이 안 나요' (cũng không nhớ ra)."
+            }
+          },
+          {
+            id: "ilk4_g4",
+            title: "A/V-잖아요",
+            meaning: "Chẳng phải là... sao / mà (nhắc nhở điều đã biết)",
+            explanation: "Dùng khi người nói muốn nhắc nhở, nhấn mạnh hoặc xác nhận lại một sự việc, lý do mà người nói tin rằng người nghe cũng đã biết, hoặc đó là một thực tế hiển nhiên.\n\nHay dùng trong khẩu ngữ hàng ngày để giải thích lý do, an ủi, hoặc phản hồi nhẹ nhàng thắc mắc của đối phương. Tương đương tiếng Việt: '...mà', 'chẳng phải... sao'.",
+            conjugation: [
+              { type: "Động từ / Tính từ (Hiện tại)", rule: "+ -잖아요", example: "가다 → 가잖아요, 많다 → 많잖아요, 알다 → 알잖아요, 피곤하다 → 피곤하잖아요" },
+              { type: "Thì Quá khứ", rule: "+ -았/었잖아요", example: "갔다 → 갔잖아요, 먹었다 → 먹었잖아요, 아까 말하다 → 아까 말했잖아요" },
+              { type: "Danh từ (Hiện tại)", rule: "+ -잖아요 / -이잖아요", example: "친구 → 친구잖아요, 학생 → 학생이잖아요, 주말 → 주말이잖아요" },
+              { type: "Danh từ (Quá khứ)", rule: "+ -였잖아요 / -이었잖아요", example: "의사 → 의사였잖아요, 학생 → 학생이었잖아요" }
+            ],
+            notes: "Cần chú ý ngữ điệu khi nói. Nếu dùng với giọng gắt gỏng, '-잖아요' có thể mang sắc thái trách móc ('Tôi đã bảo rồi mà không chịu nghe!'). Vì vậy khi giao tiếp với người lớn tuổi hoặc bối cảnh trang trọng nên dùng các đuôi câu kính ngữ khác như '-지 않습니까?', '-지요?'.",
+            examples: [
+              { ko: "시험공부를 못 했어요. 어떡하죠? — 아직 시험까지 며칠 시간이 있잖아요. 너무 걱정하지 마세요.", vi: "Tôi chưa ôn thi được chữ nào. Làm sao bây giờ? — Vẫn còn vài ngày nữa mới thi mà. Đừng quá lo lắng!" },
+              { ko: "이제 괜찮아? 아까 머리 아프다고 했잖아.", vi: "Bây giờ cậu đã đỡ hơn chưa? Lúc nãy cậu bảo đau đầu mà." },
+              { ko: "다쿠야 씨, 부산 갈 때 KTX를 타는 게 어때요? 값은 좀 비싸지만 시간을 아낄 수 있잖아요.", vi: "Anh Takuya, khi đi Busan sao không đi tàu KTX? Giá hơi đắt một chút nhưng chẳng phải là tiết kiệm được thời gian sao." },
+              { ko: "저 두 사람은 정말 친한 것 같아요. — 두 사람이 어렸을 때부터 한동네 친구였잖아요.", vi: "Hai người kia thân nhau thật đấy. — Chẳng phải họ là bạn bè cùng xóm từ thuở bé sao." }
+            ],
+            quickQuiz: {
+              question: "A: '오늘 왜 이렇게 두꺼운 패딩을 입었어요?' — B: '오늘 기온이 영하 10도까지 [ ________ ].'",
+              options: [
+                "내려갔잖아요",
+                "내려갔어야 했는데",
+                "내려가자고 했어요",
+                "아무리 내려가도"
+              ],
+              correct: 0,
+              explanation: "B dùng '-잖아요' (cụ thể là thì quá khứ 내려갔잖아요) để giải thích lý do hiển nhiên cho A: 'Chẳng phải hôm nay nhiệt độ đã hạ xuống âm 10 độ rồi sao mà'."
+            }
+          }
+        ],
+
+        // --- 2. TỪ VỰNG THEO CHỦ ĐỀ & FLASHCARD ---
+        vocabulary: [
+          // 1과 어휘: 기회와 아쉬움
+          {
+            ko: "망설이다",
+            vi: "do dự, chần chừ, lưỡng lự",
+            hanja: "Không có",
+            type: "Động từ",
+            category: "Tâm lý & Hành động",
+            example: "좋은 기회가 왔을 때 망설이지 말고 도전해야 합니다.",
+            exampleVi: "Khi cơ hội tốt đến, đừng do dự mà hãy dũng cảm thử sức.",
+            syn: "주저하다, 결정을 못 내리다",
+            ant: "결단하다, 밀어붙이다"
+          },
+          {
+            ko: "기회를 놓치다",
+            vi: "bỏ lỡ cơ hội, để tuột mất cơ hội",
+            hanja: "機會 (Kơ Hội)",
+            type: "Cụm biểu hiện",
+            category: "Cơ hội & Tiếc nuối",
+            example: "준비가 안 되어 있으면 눈앞에 온 좋은 기회를 놓치기 쉽습니다.",
+            exampleVi: "Nếu không chuẩn bị kỹ lưỡng thì rất dễ bỏ lỡ cơ hội tốt ngay trước mắt.",
+            syn: "때를 놓치다",
+            ant: "기회를 잡다, 기회를 얻다"
+          },
+          {
+            ko: "포기하다",
+            vi: "từ bỏ, bỏ cuộc",
+            hanja: "抛棄 (Phao Khí)",
+            type: "Động từ",
+            category: "Tâm lý & Hành động",
+            example: "저는 어렸을 때 물이 무서워서 수영 배우는 것을 포기했어요.",
+            exampleVi: "Hồi nhỏ vì sợ nước nên tôi đã từ bỏ việc học bơi.",
+            syn: "그만두다, 손을 떼다",
+            ant: "끝까지 해내다, 지속하다"
+          },
+          {
+            ko: "후회하다",
+            vi: "hối hận, ăn năn, tiếc nuối",
+            hanja: "後悔 (Hậu Hối)",
+            type: "Động từ",
+            category: "Cảm xúc & Tâm lý",
+            example: "그때 친구들과 더 많은 추억을 쌓지 못한 것을 깊이 후회하고 있어요.",
+            exampleVi: "Tôi đang vô cùng hối hận vì lúc đó đã không cùng bạn bè tạo nên nhiều kỷ niệm hơn.",
+            syn: "가슴을 치다, 뉘우치다",
+            ant: "만족하다, 보람을 느끼다"
+          },
+          {
+            ko: "아쉽다",
+            vi: "tiếc nuối, chưa thỏa lòng, không nỡ",
+            hanja: "Thuần Hàn",
+            type: "Tính từ",
+            category: "Cảm xúc & Tâm lý",
+            example: "한국을 떠날 날이 다가오니까 해보지 못한 일들이 너무 아쉬워요.",
+            exampleVi: "Ngày phải rời Hàn Quốc đang đến gần khiến tôi cảm thấy vô cùng tiếc nuối những việc mình chưa kịp làm.",
+            syn: "서운하다, 섭섭하다",
+            ant: "홀가분하다, 후련하다"
+          },
+          {
+            ko: "깜박",
+            vi: "chốc lát, thoáng chốc (quên bẵng)",
+            hanja: "Từ tượng hình",
+            type: "Phó từ",
+            category: "Thói quen & Trí nhớ",
+            example: "오늘 동생 생일이었는데 축하 전화를 깜박 잊어버렸어요.",
+            exampleVi: "Hôm nay là sinh nhật em tôi mà tôi lại quên bẵng mất việc gọi điện chúc mừng.",
+            syn: "깜빡, 깜빡깜빡",
+            ant: "또렷하게, 분명하게"
+          },
+          {
+            ko: "새벽",
+            vi: "sáng sớm tinh mơ, rạng đông",
+            hanja: "Thuần Hàn",
+            type: "Danh từ",
+            category: "Thời gian & Sinh hoạt",
+            example: "새벽에 일찍 일어나서 운동을 꾸준히 하는 사람이 많습니다.",
+            exampleVi: "Có rất nhiều người kiên trì dậy từ sáng sớm tinh mơ để tập thể dục.",
+            syn: "이른 아침, 동틀 녘",
+            ant: "심야, 늦은 밤"
+          },
+          {
+            ko: "키우다",
+            vi: "nuôi dưỡng, phát triển (thú cưng/khả năng)",
+            hanja: "Thuần Hàn",
+            type: "Động từ",
+            category: "Đời sống",
+            example: "외로울 때 반려동물을 키우면 큰 위로가 되기도 합니다.",
+            exampleVi: "Những lúc cô đơn, việc nuôi thú cưng đôi khi mang lại sự an ủi rất lớn.",
+            syn: "기르다, 양육하다",
+            ant: ""
+          },
+          {
+            ko: "인턴",
+            vi: "thực tập sinh, chương trình thực tập",
+            hanja: "Gốc tiếng Anh (Intern)",
+            type: "Danh từ",
+            category: "Học tập & Việc làm",
+            example: "방학 동안 글로벌 IT 기업에서 인턴으로 일하면서 실무를 배웠어요.",
+            exampleVi: "Trong kỳ nghỉ hè, tôi đã làm thực tập sinh tại một tập đoàn IT toàn cầu và học được nhiều nghiệp vụ thực tế.",
+            syn: "수습사원",
+            ant: "정규직, 베테랑"
+          },
+          {
+            ko: "성적",
+            vi: "thành tích, điểm số",
+            hanja: "成績 (Thành Tích)",
+            type: "Danh từ",
+            category: "Học tập & Việc làm",
+            example: "한국어능력시험(TOPIK) 성적이 있어야 취업 비자를 신청할 수 있습니다.",
+            exampleVi: "Phải có bảng điểm kỳ thi Năng lực tiếng Hàn (TOPIK) mới có thể nộp đơn xin visa làm việc.",
+            syn: "점수, 학점, 성과",
+            ant: ""
+          },
+          {
+            ko: "어쩔 수 없다",
+            vi: "không còn cách nào khác, đành chịu",
+            hanja: "Quán dụng ngữ",
+            type: "Cụm biểu hiện",
+            category: "Thái độ & Cuộc sống",
+            example: "이미 지난 일이니 아쉽지만 어쩔 수 없지요. 앞으로 잘하면 돼요.",
+            exampleVi: "Chuyện cũng đã qua rồi nên dù tiếc nuối nhưng cũng đành chịu thôi. Từ nay làm tốt là được.",
+            syn: "도리가 없다, 불가피하다",
+            ant: "방법이 있다"
+          },
+          {
+            ko: "취업 비자",
+            vi: "thị thực làm việc, visa lao động",
+            hanja: "就業 (Tựu Nghiệp) + Visa",
+            type: "Danh từ",
+            category: "Học tập & Việc làm",
+            example: "졸업 후에 한국 회사에 취직해서 정식으로 취업 비자를 발급받았습니다.",
+            exampleVi: "Sau khi tốt nghiệp, tôi xin được việc ở công ty Hàn Quốc và đã được cấp visa lao động chính thức.",
+            syn: "노동 비자",
+            ant: "유학 비자, 관광 비자"
+          },
+          {
+            ko: "분실물 센터",
+            vi: "trung tâm tiếp nhận đồ thất lạc",
+            hanja: "紛失物 (Phân Thất Vật) + Center",
+            type: "Danh từ",
+            category: "Đời sống công cộng",
+            example: "지하철에 가방을 두고 내렸다면 역무실이나 분실물 센터에 문의해 보세요.",
+            exampleVi: "Nếu để quên túi xách trên tàu điện ngầm thì hãy thử liên hệ với phòng quản lý ga hoặc trung tâm đồ thất lạc.",
+            syn: "유실물 센터",
+            ant: ""
+          },
+          {
+            ko: "종점",
+            vi: "trạm cuối, bến cuối cùng",
+            hanja: "終點 (Chung Điểm)",
+            type: "Danh từ",
+            category: "Giao thông",
+            example: "이 버스의 종점에 가면 분실물을 보관하는 사무실이 있습니다.",
+            exampleVi: "Nếu đi đến trạm cuối của tuyến xe buýt này sẽ có văn phòng lưu trữ đồ thất lạc.",
+            syn: "종착역, 종착지",
+            ant: "기점 (Điểm xuất phát)"
+          },
+          {
+            ko: "무음",
+            vi: "chế độ im lặng, không có tiếng",
+            hanja: "無音 (Vô Âm)",
+            type: "Danh từ",
+            category: "Đời sống hiện đại",
+            example: "도서관이나 극장 안에서는 휴대폰을 무음으로 설정해 두어야 합니다.",
+            exampleVi: "Trong thư viện hoặc rạp chiếu phim, bắt buộc phải cài đặt điện thoại ở chế độ im lặng.",
+            syn: "진동 (rung), 묵음",
+            ant: "벨소리 (chuông reo)"
+          },
+
+          // 2과 어휘: 건강, 과도한 습관 & 후회
+          {
+            ko: "과식하다",
+            vi: "ăn quá no, ăn quá mức (bội thực)",
+            hanja: "過食 (Quá Thực)",
+            type: "Động từ",
+            category: "Sức khỏe & Ăn uống",
+            example: "스트레스를 받을 때마다 과식하는 습관은 위 건강에 매우 해롭습니다.",
+            exampleVi: "Thói quen cứ mỗi khi bị căng thẳng lại ăn uống quá độ rất có hại cho dạ dày.",
+            syn: "폭식하다",
+            ant: "소식하다 (ăn ít thanh đạm), 절식하다"
+          },
+          {
+            ko: "과음하다",
+            vi: "uống rượu quá chén, uống quá chén",
+            hanja: "過飮 (Quá Ẩm)",
+            type: "Động từ",
+            category: "Sức khỏe & Ăn uống",
+            example: "어제 회식 자리에서 과음하는 바람에 오늘 하루 종일 속이 안 좋아요.",
+            exampleVi: "Vì uống quá chén trong buổi liên hoan công ty hôm qua nên cả ngày hôm nay bụng tôi cồn cào khó chịu.",
+            syn: "폭음하다",
+            ant: "절주하다 (uống có chừng mực), 금주하다 (kiêng rượu)"
+          },
+          {
+            ko: "과로하다",
+            vi: "làm việc quá sức, lao lực",
+            hanja: "過勞 (Quá Lao)",
+            type: "Động từ",
+            category: "Sức khỏe & Đời sống",
+            example: "프로젝트 마감 때문에 며칠 밤을 새우며 과로했더니 결국 몸살이 났어요.",
+            exampleVi: "Vì hạn chót dự án mà tôi thức trắng mấy đêm làm việc quá sức, rốt cuộc đã bị ốm nằm liệt giường.",
+            syn: "무리하다, 혹사하다",
+            ant: "휴식을 취하다, 안정을 취하다"
+          },
+          {
+            ko: "챙기다",
+            vi: "mang theo, thu xếp, chuẩn bị chu đáo, chăm lo",
+            hanja: "Thuần Hàn",
+            type: "Động từ",
+            category: "Thói quen & Hành động",
+            example: "외출할 때는 우산과 지갑을 반드시 챙겼는지 확인하는 것이 좋아요.",
+            exampleVi: "Khi ra ngoài, bạn nên kiểm tra xem mình đã mang theo ô và ví tiền chưa.",
+            syn: "거두다, 마련하다, 준비하다",
+            ant: "빠뜨리다, 빼놓다"
+          },
+          {
+            ko: "분실하다",
+            vi: "đánh mất, làm thất lạc",
+            hanja: "紛失 (Phân Thất)",
+            type: "Động từ",
+            category: "Đời sống & Thói quen",
+            example: "외국 여행 중에 여권이나 신용카드를 분실하지 않도록 각별히 조심하세요.",
+            exampleVi: "Trong chuyến du lịch nước ngoài, hãy đặc biệt cẩn thận để không làm thất lạc hộ chiếu hay thẻ tín dụng.",
+            syn: "잃어버리다, 빼앗기다",
+            ant: "습득하다 (nhặt được), 찾다"
+          },
+          {
+            ko: "소용없다",
+            vi: "vô ích, chẳng được tích sự gì, không có tác dụng",
+            hanja: "所用 (Sở Dụng) + 없다",
+            type: "Tính từ",
+            category: "Trạng thái & Đánh giá",
+            example: "이미 버스가 떠나 버렸으니 아무리 발을 동동 굴러도 소용없습니다.",
+            exampleVi: "Xe buýt đã chạy mất rồi nên dù bạn có sốt ruột dậm chân thế nào cũng vô ích thôi.",
+            syn: "소용이 없다, 쓸데없다, 헛수고이다",
+            ant: "유용하다, 쓸모 있다, 효과가 있다"
+          },
+          {
+            ko: "헤어지다",
+            vi: "chia tay, tan họp, ly tán",
+            hanja: "Thuần Hàn",
+            type: "Động từ",
+            category: "Mối quan hệ",
+            example: "아무리 화가 나도 홧김에 연인에게 헤어지자고 말하면 후회하게 됩니다.",
+            exampleVi: "Dù có giận đến mấy, nếu lỡ nói lời chia tay với người yêu trong lúc nóng giận thì bạn sẽ phải hối hận.",
+            syn: "이별하다, 갈라서다",
+            ant: "만나다, 결합하다"
+          },
+          {
+            ko: "감기 기운",
+            vi: "triệu chứng chớm cảm, gai người",
+            hanja: "感氣 (Cảm Khí) + 氣運",
+            type: "Danh từ",
+            category: "Sức khỏe",
+            example: "목이 간질간질하고 감기 기운이 있어서 오늘은 일찍 자려고 해요.",
+            exampleVi: "Cổ họng tôi ngứa rát và có dấu hiệu chớm cảm nên hôm nay tôi định đi ngủ sớm.",
+            syn: "초기 감기 증상",
+            ant: ""
+          },
+          {
+            ko: "신경을 쓰다",
+            vi: "để tâm, bận tâm, chú ý chăm chút",
+            hanja: "神經 (Thần Kinh) + 쓰다",
+            type: "Cụm biểu hiện",
+            category: "Tâm lý & Thái độ",
+            example: "학교 성적에만 신경을 쓰느라 건강과 대인 관계를 소홀히 해서는 안 됩니다.",
+            exampleVi: "Không nên chỉ bận tâm đến điểm số ở trường mà lơ là sức khỏe và các mối quan hệ xã hội.",
+            syn: "마음을 쓰다, 관심을 기울이다",
+            ant: "무신경하다, 방관하다"
+          },
+
+          // 읽고 쓰기 & 고급 확장 어휘 (Từ vựng Đọc hiểu & Mở rộng TOPIK II)
+          {
+            ko: "어울리다",
+            vi: "hòa nhập, chơi chung, kết thân; phù hợp (trang phục)",
+            hanja: "Thuần Hàn",
+            type: "Động từ",
+            category: "Mối quan hệ & Đời sống",
+            example: "유학 초기에는 낯선 환경 탓에 현지 친구들과 자주 어울리지 못했어요.",
+            exampleVi: "Giai đoạn đầu mới sang du học, do môi trường xa lạ nên tôi chưa thể hòa nhập và chơi chung thường xuyên với các bạn bản xứ.",
+            syn: "사귀다, 교제하다, 조화되다",
+            ant: "겉돌다 (lạc lõng), 고립되다"
+          },
+          {
+            ko: "귀찮다",
+            vi: "phiền toái, lười biếng, ngán ngẩm",
+            hanja: "Thuần Hàn",
+            type: "Tính từ",
+            category: "Tâm lý & Cảm xúc",
+            example: "주말에 외출하는 것이 귀찮아서 하루 종일 방에만 있었더니 몸이 더 찌뿌둥해요.",
+            exampleVi: "Vì lười ra ngoài vào cuối tuần nên tôi ở lì trong phòng cả ngày, khiến người ngợm càng thêm uể oải.",
+            syn: "성가시다, 번거롭다",
+            ant: "즐겁다, 홀가분하다"
+          },
+          {
+            ko: "도전하다",
+            vi: "thử thách bản thân, dấn thân, chinh phục",
+            hanja: "挑戰 (Khiêu Chiến)",
+            type: "Động từ",
+            category: "Mục tiêu & Cuộc sống",
+            example: "실패를 두려워하지 않고 새로운 분야에 적극적으로 도전하는 자세가 필요합니다.",
+            exampleVi: "Chúng ta cần có thái độ tích cực dấn thân vào những lĩnh vực mới mà không sợ hãi thất bại.",
+            syn: "시도하다, 부딪치다",
+            ant: "안주하다 (an phận), 포기하다"
+          },
+          {
+            ko: "뼈저리게 느끼다",
+            vi: "thấm thía sâu sắc, cảm nhận đến tận xương tủy",
+            hanja: "Quán dụng ngữ (TOPIK Trung-Cao cấp)",
+            type: "Cụm biểu hiện",
+            category: "Biểu hiện TOPIK",
+            example: "큰 병을 앓고 나서야 평소 건강 관리의 소중함을 뼈저리게 느꼈습니다.",
+            exampleVi: "Sau khi trải qua một trận ốm thập tử nhất sinh, tôi mới thấm thía sâu sắc sự quý giá của việc chăm sóc sức khỏe thường ngày.",
+            syn: "절실히 깨닫다, 뼛속 깊이 새기다",
+            ant: ""
+          },
+          {
+            ko: "되돌릴 수 없다",
+            vi: "không thể quay ngược thời gian, không thể cứu vãn",
+            hanja: "Quán dụng ngữ",
+            type: "Cụm biểu hiện",
+            category: "Biểu hiện TOPIK",
+            example: "한 번 흘러간 시간과 내뱉은 말은 다시는 되돌릴 수 없습니다.",
+            exampleVi: "Thời gian một khi đã trôi qua và lời nói một khi đã thốt ra thì không bao giờ có thể quay ngược lại được nữa.",
+            syn: "돌이킬 수 없다, 만회할 수 없다",
+            ant: "회복하다"
+          },
+          {
+            ko: "소 잃고 외양간 고친다",
+            vi: "Mất bò mới lo làm chuồng (thành ngữ)",
+            hanja: "Tục ngữ tiếng Hàn (속담)",
+            type: "Tục ngữ",
+            category: "Biểu hiện TOPIK",
+            example: "사고가 난 뒤에야 안전 점검을 하는 것은 '소 잃고 외양간 고치는' 격입니다.",
+            exampleVi: "Chờ đến khi xảy ra tai nạn rồi mới đi kiểm tra an toàn thì đúng là cảnh 'mất bò mới lo làm chuồng'.",
+            syn: "사후약방문 (死後藥方文)",
+            ant: "유비무환 (有備無患 - cẩn tắc vô ưu)"
+          },
+          {
+            ko: "엎질러진 물",
+            vi: "nước đã đổ khó vớt (chuyện đã rồi, không thể cứu vãn)",
+            hanja: "Quán dụng ngữ (TOPIK)",
+            type: "Cụm biểu hiện",
+            category: "Biểu hiện TOPIK",
+            example: "이미 엎질러진 물이니 지나간 일에 매달려 자책하기보다는 앞으로의 대책을 세워야 해요.",
+            exampleVi: "Mọi sự cũng là nước đã đổ khó vớt, thay vì cứ mãi dằn vặt vào chuyện đã qua thì hãy lập kế hoạch đối phó cho tương lai.",
+            syn: "돌이킬 수 없는 일",
+            ant: ""
+          },
+          {
+            ko: "발등에 불이 떨어지다",
+            vi: "nước đến chân mới nhảy, việc gấp sực tới chân",
+            hanja: "Quán dụng ngữ (TOPIK)",
+            type: "Cụm biểu hiện",
+            category: "Biểu hiện TOPIK",
+            example: "평소에 미리미리 공부하지 않고 시험 전날 발등에 불이 떨어져서야 벼락치기를 했어요.",
+            exampleVi: "Bình thường không chịu học bài từ sớm, đợi đến sát ngày thi nước đến chân mới nhảy rồi thức đêm học vẹt.",
+            syn: "일이 다급해지다",
+            ant: "여유가 있다"
+          },
+          {
+            ko: "건강을 해치다",
+            vi: "làm tổn hại sức khỏe, hủy hoại sức khỏe",
+            hanja: "健康 (Kiện Khang) + 해치다",
+            type: "Cụm biểu hiện",
+            category: "Sức khỏe",
+            example: "무리한 다이어트와 불규칙한 식사는 젊은 층의 건강을 크게 해치는 주원인입니다.",
+            exampleVi: "Ăn kiêng quá mức và ăn uống thất thường là nguyên nhân chính hủy hoại nghiêm trọng sức khỏe của giới trẻ.",
+            syn: "몸을 망치다",
+            ant: "건강을 돌보다, 건강을 유지하다"
+          }
+        ],
+
+        // --- 3. ĐỐI THOẠI & LUYỆN NGHE ---
+        dialogues: [
+          {
+            id: "d1",
+            title: "Đoạn thoại 1: Trượt kỳ thực tập vì thiếu chứng chỉ TOPIK (1과 말하기)",
+            situation: "Thuy thấy Mia vẻ mặt buồn bã trong phòng học nên hỏi thăm lý do. Mia chia sẻ về việc trượt đợt tuyển thực tập hè và hối hận vì trước đây không chịu thi TOPIK cùng bạn bè.",
+            turns: [
+              { speaker: "투이", ko: "미아 씨, 무슨 일 있어요? 기분이 안 좋은 것 같아요.", vi: "Mia, có chuyện gì thế? Trông bạn có vẻ không được vui." },
+              { speaker: "미아", ko: "친구가 방학에 인턴 프로그램에 참가하자고 해서 함께 지원했는데 저만 떨어졌어요.", vi: "Bạn mình rủ cùng tham gia chương trình thực tập vào kỳ nghỉ nên hai đứa cùng nộp hồ sơ, thế nhưng chỉ có mỗi mình bị trượt thôi." },
+              { speaker: "투이", ko: "왜요? 스펙이나 자격증 때문이에요?", vi: "Sao thế bạn? Do hồ sơ năng lực hay vì chứng chỉ gì à?" },
+              { speaker: "미아", ko: "아마 한국어능력시험 성적이 없어서 그런 것 같아요. 친구가 전에 함께 한국어능력시험을 보자고 했을 때 봤어야 했는데…….", vi: "Có lẽ là do mình không có điểm thi năng lực tiếng Hàn (TOPIK). Trước đây lúc bạn ấy rủ cùng đi thi TOPIK đáng lẽ mình phải thi cùng mới phải……" },
+              { speaker: "투이", ko: "좋은 기회를 놓쳐서 아쉽겠어요.", vi: "Bỏ lỡ cơ hội tốt như vậy chắc bạn tiếc lắm." },
+              { speaker: "미아", ko: "네, 아쉽지만 어쩔 수 없지요. 다음 학기에는 꼭 미리 시험을 준비해서 도전할 거예요.", vi: "Ừ, tiếc thật nhưng biết làm sao được. Học kỳ tới mình nhất định sẽ chuẩn bị thi từ sớm để thử sức lại." }
+            ],
+            notes: "Cụm từ '어쩔 수 없지요' rất hay dùng khi chấp nhận một sự việc ngoài ý muốn đã xảy ra trong quá khứ mà bản thân không thể thay đổi được.",
+            comprehensionQuiz: [
+              {
+                question: "미아 씨가 인턴 프로그램에 떨어진 주된 이유는 무엇이라고 생각합니까?",
+                options: [
+                  "한국어능력시험 성적이 없어서",
+                  "지원 마감 날짜를 깜박 잊어버려서",
+                  "친구가 같이 지원하지 말자고 해서",
+                  "인턴 근무 시간이 너무 길어서"
+                ],
+                correct: 0,
+                explanation: "미아 씨는 '아마 한국어능력시험 성적이 없어서 그런 것 같아요'라고 말했습니다."
+              },
+              {
+                question: "대화 내용과 일치하지 않는 것은 무엇입니까?",
+                options: [
+                  "미아 씨의 친구는 인턴 프로그램에 합격했다.",
+                  "미아 씨는 예전에 친구와 함께 한국어능력시험을 보았다.",
+                  "미아 씨는 좋은 기회를 놓쳐서 아쉬워하고 있다.",
+                  "미아 씨는 다음 학기에 시험을 준비할 생각이다."
+                ],
+                correct: 1,
+                explanation: "미아 씨는 예전에 친구가 같이 보자고 했을 때 보지 않았기 때문에 '봤어야 했는데'라며 후회하고 있습니다."
+              }
+            ]
+          },
+          {
+            id: "d2",
+            title: "Đoạn thoại 2: Quá tải làm việc & Vô ích khi sức khỏe mất đi (2과 말하기)",
+            situation: "Jiwoo và Lauren cùng ngồi nghỉ trên ghế đá công viên vào một ngày đẹp trời. Lauren nhắc nhở Jiwoo về tầm quan trọng của việc nghỉ ngơi và không nên để mất sức khỏe.",
+            turns: [
+              { speaker: "지우", ko: "오랜만에 공원에 오니까 좋다!", vi: "Lâu lắm rồi mới ra công viên, thích thật đấy!" },
+              { speaker: "로렌", ko: "이제 괜찮아? 아까 머리 아프다고 했잖아.", vi: "Bây giờ cậu đã đỡ hơn chưa? Lúc nãy cậu bảo đau đầu mà." },
+              { speaker: "지우", ko: "응. 몸이 좀 안 좋았는데 맑은 공기 마시며 쉬니까 괜찮은 것 같아.", vi: "Ừ. Người mình hơi mệt một chút nhưng hít thở không khí trong lành rồi nghỉ ngơi nên thấy đỡ hơn rồi." },
+              { speaker: "로렌", ko: "아무리 일이 많아도 가끔은 쉬어야 돼. 그동안 회사 일 때문에 계속 과로했잖아.", vi: "Dù công việc có nhiều đến đâu thì thi thoảng cũng phải nghỉ ngơi chứ. Suốt thời gian qua cậu liên tục làm việc quá sức rồi mà." },
+              { speaker: "지우", ko: "맞아. 건강을 잃고 나서 아무리 후회해도 소용없지.", vi: "Đúng thế thật. Một khi đã mất đi sức khỏe thì dù có hối hận đến mấy cũng vô ích." },
+              { speaker: "로렌", ko: "우리 시원한 음료수 좀 마실까?", vi: "Chúng mình đi uống chút nước giải khát nhé?" },
+              { speaker: "지우", ko: "좋아. 그런데 서둘러 나올 때 지갑을 안 챙겼어.", vi: "Được đấy. Cơ mà lúc vội đi ra mình quên không mang theo ví tiền rồi." },
+              { speaker: "로렌", ko: "괜찮아. 오늘은 내가 살게!", vi: "Không sao đâu. Hôm nay để mình đãi!" }
+            ],
+            notes: "Cụm '건강을 잃고 나서 아무리 후회해도 소용없다' là một câu khuyên răn kinh điển trong văn hóa Hàn Quốc nhằm đề cao việc gìn giữ sức khỏe (건강 관리).",
+            comprehensionQuiz: [
+              {
+                question: "로렌이 지우에게 충고한 핵심 내용은 무엇입니까?",
+                options: [
+                  "아무리 일이 많아도 건강을 위해 가끔은 쉬어야 한다.",
+                  "외출할 때는 항상 지갑을 잘 챙겨야 한다.",
+                  "머리가 아플 때는 바로 약국에 가야 한다.",
+                  "공원보다는 집에서 푹 쉬는 것이 낫다."
+                ],
+                correct: 0,
+                explanation: "로렌은 '아무리 일이 많아도 가끔은 쉬어야 돼. 그동안 계속 과로했잖아'라고 조언했습니다."
+              },
+              {
+                question: "두 사람이 음료수를 마실 때 지우가 겪은 문제는 무엇입니까?",
+                options: [
+                  "지갑을 챙겨 오지 않았다.",
+                  "근처에 편의점이 없다.",
+                  "로렌이 돈이 전혀 없다.",
+                  "음료수가 다 팔렸다."
+                ],
+                correct: 0,
+                explanation: "지우는 '나올 때 지갑을 안 챙겼어'라고 말했습니다."
+              }
+            ]
+          }
+        ],
+
+        // --- 4. LUYỆN NÓI (SPEAKING) ---
+        speaking: {
+          title: "과거의 일 후회하기 & 친구에게 조언하기",
+          topic: "Bày tỏ điều hối tiếc trong quá khứ và đưa ra lời khuyên cho bạn bè",
+          prompt: "Hãy tưởng tượng bạn đang tâm sự với một người bạn thân về một việc bạn đã làm (hoặc đã không làm) trong quá khứ khiến bạn cảm thấy vô cùng tiếc nuối (ví dụ: mải chơi không học ngoại ngữ, làm việc kiệt sức không chăm lo sức khỏe, không tham gia hoạt động ngoại khóa...). Hãy sử dụng ít nhất hai cấu trúc: '-았어야/었어야 했는데' và '아무리 -아도/어도'.",
+          guide: [
+            "Bước 1: Nêu rõ sự việc đáng tiếc trong quá khứ xảy ra vào thời điểm nào (어렸을 때, 대학교 다닐 때, 한국에 오기 전에).",
+            "Bước 2: Sử dụng ngữ pháp '-았어야/었어야 했는데' để diễn đạt việc lẽ ra bản thân nên làm.",
+            "Bước 3: Nêu hậu quả hiện tại hoặc khó khăn mà bạn đang gặp phải.",
+            "Bước 4: Sử dụng '아무리 -아도/어도' và '-잖아요' để rút ra bài học kinh nghiệm và khuyên nhủ người đối diện."
+          ],
+          sample: "저는 대학교에 다닐 때 전공 공부에만 신경을 쓰느라 외국어 공부를 열심히 하지 않았어요. 그때 방학마다 친구들과 함께 어학연수를 가거나 회화 연습을 좀 더 열심히 했어야 했는데 그 기회를 놓친 것이 지금도 무척 아쉬워요.\n\n졸업하고 취업을 준비할 때 외국어 성적이 부족해서 좋은 기회를 여러 번 놓쳤거든요. 지금 와서 아무리 후회해도 지난 시간은 되돌릴 수 없잖아요. 그래서 요즘은 늦었더라도 매일 아침 일찍 일어나서 꾸준히 한국어를 공부하고 있습니다. 여러분도 후회 없는 하루를 보내셨으면 좋겠어요."
+        },
+
+        // --- 5. ĐỌC HIỂU & VIẾT (READING & WRITING) ---
+        reading: {
+          title: "유학 생활을 돌아보며 (Nhìn lại quãng thời gian du học)",
+          author: "Sách giáo trình I Love Korean 4 (Trang 70)",
+          passage: `이제 한 달 후면 고향으로 돌아가야 한다. 한국을 떠날 생각을 하니까 아쉬운 일이 많다.
+그동안 나는 친구들과 자주 어울리지 못했다. 친구들이 저녁 식사를 같이 하자고 하거나 여행을 가자고 하면 귀찮아서 가지 않았다. 그때는 내가 왜 그랬을까? 친구들과 친하게 지냈어야 했는데…….
+그리고 아르바이트를 해 보지 않은 것도 조금 아쉽다. 나는 아르바이트보다 학교 공부가 중요하다고 생각해서 성적에만 신경을 썼다. 하지만 친구들은 아르바이트 경험이 한국어 공부에도 도움이 많이 되었다고 했다. 나도 아르바이트를 하면서 말하기 연습도 했어야 했는데…….
+하지만 이제는 아무리 후회해도 소용없다. 남은 시간이 길지 않지만 기회가 생기면 망설이지 않고 여러 가지 일에 도전해 보고 싶다.`,
+          translation: `Chỉ còn một tháng nữa thôi là tôi phải trở về quê hương. Nghĩ đến lúc phải rời Hàn Quốc, trong lòng tôi trào dâng bao điều tiếc nuối.
+Suốt thời gian qua, tôi đã không thường xuyên giao lưu chơi đùa cùng bạn bè. Mỗi khi các bạn rủ cùng ăn tối hay rủ đi du lịch, tôi đều thấy phiền toái lười biếng nên không đi. Lúc đó sao tôi lại làm như thế nhỉ? Đáng lẽ ra tôi phải sống chan hòa, thân thiết hơn với bạn bè mới phải……
+Và việc chưa từng thử đi làm thêm cũng khiến tôi có đôi chút tiếc nuối. Tôi từng nghĩ việc học ở trường quan trọng hơn đi làm thêm nên chỉ mải bận tâm đến điểm số. Thế nhưng các bạn tôi lại bảo rằng chính trải nghiệm làm thêm đã giúp ích rất nhiều cho việc học tiếng Hàn của họ. Đáng lẽ ra tôi cũng nên vừa đi làm thêm vừa luyện tập nói tiếng Hàn nữa chứ……
+Thế nhưng giờ đây, dù có hối tiếc đến mấy cũng chẳng còn ích gì nữa. Khoảng thời gian còn lại tuy không nhiều, nhưng hễ có cơ hội đến là tôi sẽ không chần chừ do dự mà nhất định muốn dấn thân thử sức với nhiều điều mới mẻ.`,
+          vocabList: [
+            { ko: "고향으로 돌아가다", vi: "trở về quê hương" },
+            { ko: "떠날 생각", vi: "suy nghĩ rời đi" },
+            { ko: "어울리다", vi: "giao lưu, hòa nhập, chơi chung" },
+            { ko: "귀찮다", vi: "phiền toái, lười" },
+            { ko: "친하게 지내다", vi: "sống thân thiết, chơi thân" },
+            { ko: "아르바이트를 하다", vi: "đi làm thêm" },
+            { ko: "도움이 되다", vi: "có ích, giúp ích" },
+            { ko: "망설이지 않다", vi: "không chần chừ, không do dự" },
+            { ko: "도전하다", vi: "dấn thân, thử thách bản thân" }
+          ],
+          quiz: [
+            {
+              id: "rq1",
+              question: "글쓴이가 유학 생활을 돌아보며 후회하는 것은 무엇입니까? (모두 고르세요)",
+              options: [
+                "친구들과 자주 어울리지 않고 친하게 지내지 못한 것",
+                "아르바이트를 하면서 한국어 말하기 연습을 해보지 않은 것",
+                "학교 수업에 자주 결석하여 학점을 제대로 받지 못한 것",
+                "고향으로 너무 일찍 돌아가게 된 것"
+              ],
+              correct: 0,
+              explanation: "Tác giả nêu rõ 2 điều hối tiếc: không giao lưu thân thiết với bạn bè (친구들과 친하게 지냈어야 했는데) và không đi làm thêm để luyện nói tiếng Hàn (아르바이트를 해보지 않은 것)."
+            },
+            {
+              id: "rq2",
+              question: "본문의 내용과 일치하는 것은 무엇입니까?",
+              options: [
+                "글쓴이는 한 달 뒤에 고향으로 돌아갈 예정이다.",
+                "글쓴이는 유학 생활 동안 친구들과 자주 국내 여행을 다녔다.",
+                "글쓴이는 아르바이트를 하느라 학교 공부에 신경을 쓰지 못했다.",
+                "글쓴이는 남은 시간 동안 아무런 새로운 일도 시도하지 않기로 했다."
+              ],
+              correct: 0,
+              explanation: "Câu mở đầu của bài đọc khẳng định: '이제 한 달 후면 고향으로 돌아가야 한다' (Chỉ còn một tháng nữa là tôi phải trở về quê hương)."
+            },
+            {
+              id: "rq3",
+              question: "글쓴이가 마지막 문단에서 다짐한 결심은 무엇입니까?",
+              options: [
+                "남은 기간 동안 기회가 생기면 망설이지 않고 여러 일에 도전하겠다.",
+                "지금이라도 학교를 휴학하고 한국에 더 머물겠다.",
+                "지나간 일을 계속 반성하며 매일 후회의 일기를 쓰겠다.",
+                "고향에 돌아가서 다시는 한국에 오지 않겠다."
+              ],
+              correct: 0,
+              explanation: "Tác giả kết luận: '남은 시간이 길지 않지만 기회가 생기면 망설이지 않고 여러 가지 일에 도전해 보고 싶다' (Thời gian còn lại tuy không nhiều nhưng hễ có cơ hội tôi sẽ không do dự mà dấn thân thử sức)."
+            }
+          ]
+        },
+
+        // --- 6. LUYỆN VIẾT (WRITING) ---
+        writing: {
+          title: "내가 후회하는 일 (Điều tôi từng hối tiếc nhất)",
+          topic: "Viết đoạn văn ngắn (150 - 250 chữ) chia sẻ về một điều bản thân từng tiếc nuối và bài học rút ra",
+          guide: [
+            "Mở bài: Giới thiệu chung về quyết định hoặc sự việc trong quá khứ mà bạn nhớ nhất (살면서 누구나 크고 작은 후회를 하곤 한다).",
+            "Thân bài: Kể chi tiết sự việc đó diễn ra khi nào, bạn đã lựa chọn như thế nào và đáng lẽ nên làm gì (sử dụng cấu trúc '-았어야/었어야 했는데' hoặc '하지 말았어야 했는데').",
+            "Kết bài: Trình bày bài học bản thân rút ra từ kinh nghiệm đó và thái độ đối với tương lai (dùng '아무리 후회해도 소용없으니...', '앞으로는...')."
+          ],
+          frame: `[Mở bài - Giới thiệu sự việc]:\n살아가면서 우리는 많은 선택을 하지만, 때로는 아쉬운 결정을 내리기도 합니다. 제가 지금까지 가장 후회하는 일은 [ ____________ ]입니다.\n\n[Thân bài - Phân tích điều đáng lẽ nên làm]:\n당시에 저는 [ ____________ ]라고 생각해서 [ ____________ ]지 못했습니다. 그때 좀 더 용기를 내어 [ ____________ ](았/었)어야 했는데, 망설이다가 좋은 기회를 놓치고 말았습니다.\n\n[Kết bài - Bài học & Quyết tâm]:\n하지만 이미 지나간 일은 아무리 후회해도 되돌릴 수 없습니다. 이번 경험을 통해 저는 앞으로 어떤 기회가 오더라도 두려워하지 않고 망설임 없이 도전하기로 결심했습니다.`,
+          sample: `살아가면서 누구나 크고 작은 후회를 하곤 하지만, 제가 지금까지 가장 후회하는 일은 학창 시절에 건강 관리를 소홀히 했던 일입니다.\n\n당시에는 젊다는 이유만으로 며칠씩 밤을 새워 공부하고, 불규칙하게 식사하거나 자주 과식을 일삼았습니다. 아무리 피곤해도 젊으니까 괜찮을 거라고 자만했던 것입니다. 하지만 그렇게 과로한 탓에 결국 큰 위장병을 얻게 되었고 오랜 시간 동안 병원 치료를 받아야 했습니다. 그때 무리하지 말고 제때 밥을 챙겨 먹고 충분히 쉬었어야 했는데 몸을 돌보지 않은 것이 지금도 참 후회스럽습니다.\n\n건강은 한 번 잃고 나면 아무리 후회해도 되돌리기 어렵다는 것을 뼈저리게 느꼈습니다. '소 잃고 외양간 고친다'는 말처럼 뒤늦게 후회하기보다는, 지금부터라도 규칙적인 운동과 올바른 식습관으로 제 건강을 소중히 지켜 나가겠습니다.`
+        }
+      }
+    }
   }
 };

@@ -1370,6 +1370,9 @@
       <div class="course-tabs">
         <button class="btn-pill" id="btnCourse3A">Seoul 3A</button>
         <button class="btn-pill active" id="btnCourse3B">Seoul 3B</button>
+        <button class="btn-pill" id="btnCourseILK4" style="background:#fdf2f8; border-color:#f472b6; color:#9d174d; font-weight:700;">
+          💖 I Love Korean 4
+        </button>
         <button class="btn-pill" id="btnTopikTopics" style="background:#ecfdf5; border-color:#10b981; color:#065f46; font-weight:700;">
           🎯 Chuyên đề TOPIK
         </button>
@@ -1929,6 +1932,7 @@
     const elements = {
       btnCourse3A: document.getElementById('btnCourse3A'),
       btnCourse3B: document.getElementById('btnCourse3B'),
+      btnCourseILK4: document.getElementById('btnCourseILK4'),
       btnAllGrammar: document.getElementById('btnAllGrammar'),
       btnTopikTopics: document.getElementById('btnTopikTopics'),
       btnMyNotes: document.getElementById('btnMyNotes'),
@@ -2095,9 +2099,9 @@
 
     // Get current lesson data
     function getCurrentLesson() {
-      const course = window.KOREAN_COURSES[state.course];
+      const course = window.KOREAN_COURSES[state.course] || window.KOREAN_COURSES['3b'];
       if (!course || !course.lessons) return null;
-      return course.lessons[state.lessonId] || course.lessons['10'] || null;
+      return course.lessons[state.lessonId] || Object.values(course.lessons)[0] || null;
     }
 
     // Get all grammar points across lessons
@@ -2289,12 +2293,18 @@
         elements.btnMyNotes.style.background = '#ede9fe';
         elements.btnMyNotes.style.color = '#5b21b6';
       }
-      if (state.course === '3a') {
-        elements.btnCourse3A.classList.add('active');
-        elements.btnCourse3B.classList.remove('active');
-      } else {
-        elements.btnCourse3B.classList.add('active');
-        elements.btnCourse3A.classList.remove('active');
+      elements.btnCourse3A.classList.toggle('active', state.course === '3a');
+      elements.btnCourse3B.classList.toggle('active', state.course === '3b');
+      if (elements.btnCourseILK4) {
+        const isILK4 = state.course === 'ilk4';
+        elements.btnCourseILK4.classList.toggle('active', isILK4);
+        if (isILK4) {
+          elements.btnCourseILK4.style.background = '#db2777';
+          elements.btnCourseILK4.style.color = '#ffffff';
+        } else {
+          elements.btnCourseILK4.style.background = '#fdf2f8';
+          elements.btnCourseILK4.style.color = '#9d174d';
+        }
       }
     }
 
@@ -2314,6 +2324,11 @@
 
       elements.btnCourse3A.classList.remove('active');
       elements.btnCourse3B.classList.remove('active');
+      if (elements.btnCourseILK4) {
+        elements.btnCourseILK4.classList.remove('active');
+        elements.btnCourseILK4.style.background = '#fdf2f8';
+        elements.btnCourseILK4.style.color = '#9d174d';
+      }
       if (elements.btnTopikTopics) {
         elements.btnTopikTopics.classList.remove('active');
         elements.btnTopikTopics.style.background = '#ecfdf5';
@@ -2345,6 +2360,11 @@
 
       elements.btnCourse3A.classList.remove('active');
       elements.btnCourse3B.classList.remove('active');
+      if (elements.btnCourseILK4) {
+        elements.btnCourseILK4.classList.remove('active');
+        elements.btnCourseILK4.style.background = '#fdf2f8';
+        elements.btnCourseILK4.style.color = '#9d174d';
+      }
       elements.btnAllGrammar.classList.remove('active');
       elements.btnAllGrammar.style.background = '#fef3c7';
       elements.btnAllGrammar.style.color = '#92400e';
@@ -2375,6 +2395,11 @@
 
       elements.btnCourse3A.classList.remove('active');
       elements.btnCourse3B.classList.remove('active');
+      if (elements.btnCourseILK4) {
+        elements.btnCourseILK4.classList.remove('active');
+        elements.btnCourseILK4.style.background = '#fdf2f8';
+        elements.btnCourseILK4.style.color = '#9d174d';
+      }
       elements.btnAllGrammar.classList.remove('active');
       elements.btnAllGrammar.style.background = '#fef3c7';
       elements.btnAllGrammar.style.color = '#92400e';
@@ -3168,7 +3193,10 @@
       Object.values(course.lessons).forEach(lesson => {
         const btn = document.createElement('button');
         btn.className = `btn-pill ${(!state.isAllGrammarView && lesson.id === state.lessonId) ? 'active' : ''}`;
-        btn.textContent = `Bài ${lesson.id}: ${lesson.titleKo}`;
+        const displayTitle = (state.course === 'ilk4' && lesson.titleKo.includes('('))
+          ? lesson.titleKo.split('(')[0].trim()
+          : lesson.titleKo;
+        btn.textContent = `Bài ${lesson.id}: ${displayTitle}`;
         btn.onclick = () => {
           showLessonView();
           state.lessonId = lesson.id;
@@ -3204,7 +3232,11 @@
         elements.heroSummary.textContent = 'Dữ liệu các bài học của khóa học này đang được chuẩn bị.';
         return;
       }
-      elements.heroBadge.textContent = `BÀI ${lesson.id} · 제${lesson.id}과`;
+      if (state.course === 'ilk4') {
+        elements.heroBadge.textContent = `I LOVE KOREAN 4 · ĐƠN VỊ ${lesson.id} (단원 ${lesson.id})`;
+      } else {
+        elements.heroBadge.textContent = `BÀI ${lesson.id} · 제${lesson.id}과`;
+      }
       elements.heroTitleKo.textContent = lesson.titleKo;
       elements.heroTitleVi.textContent = lesson.titleVi;
       elements.heroSummary.textContent = `${lesson.topic} — ${lesson.summary}`;
@@ -4642,11 +4674,19 @@
     elements.btnCourse3B.onclick = () => {
       state.course = '3b';
       state.lessonId = '10';
-      elements.btnCourse3B.classList.add('active');
-      elements.btnCourse3A.classList.remove('active');
+      showLessonView();
       updateURL();
       renderApp();
     };
+    if (elements.btnCourseILK4) {
+      elements.btnCourseILK4.onclick = () => {
+        state.course = 'ilk4';
+        state.lessonId = '4';
+        showLessonView();
+        updateURL();
+        renderApp();
+      };
+    }
 
     // Main Render Function
     function renderApp() {
@@ -4692,9 +4732,19 @@
     if (state.course === '3a') {
       elements.btnCourse3A.classList.add('active');
       elements.btnCourse3B.classList.remove('active');
+      if (elements.btnCourseILK4) elements.btnCourseILK4.classList.remove('active');
+    } else if (state.course === 'ilk4') {
+      if (elements.btnCourseILK4) {
+        elements.btnCourseILK4.classList.add('active');
+        elements.btnCourseILK4.style.background = '#db2777';
+        elements.btnCourseILK4.style.color = '#ffffff';
+      }
+      elements.btnCourse3A.classList.remove('active');
+      elements.btnCourse3B.classList.remove('active');
     } else {
       elements.btnCourse3B.classList.add('active');
       elements.btnCourse3A.classList.remove('active');
+      if (elements.btnCourseILK4) elements.btnCourseILK4.classList.remove('active');
     }
     if (state.isAllGrammarView) {
       showAllGrammarView();
