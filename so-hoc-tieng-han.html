@@ -3500,7 +3500,23 @@
 
       if (!lesson.vocabulary) return;
 
-      lesson.vocabulary.forEach(cat => {
+      // Normalize lesson.vocabulary to handle both array of categories and flat array of words
+      let categories = [];
+      if (Array.isArray(lesson.vocabulary)) {
+        if (lesson.vocabulary.length > 0 && Array.isArray(lesson.vocabulary[0].words)) {
+          categories = lesson.vocabulary;
+        } else {
+          const map = {};
+          lesson.vocabulary.forEach(w => {
+            const catName = w.category || 'Từ vựng trọng tâm';
+            if (!map[catName]) map[catName] = [];
+            map[catName].push(w);
+          });
+          categories = Object.entries(map).map(([category, words]) => ({ category, words }));
+        }
+      }
+
+      categories.forEach(cat => {
         const catBlock = document.createElement('div');
         catBlock.style.marginBottom = '24px';
 
