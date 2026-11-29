@@ -4228,6 +4228,706 @@ Thế nhưng giờ đây, dù có hối tiếc đến mấy cũng chẳng còn �
           frame: `[Mở bài - Giới thiệu sự việc]:\n살아가면서 우리는 많은 선택을 하지만, 때로는 아쉬운 결정을 내리기도 합니다. 제가 지금까지 가장 후회하는 일은 [ ____________ ]입니다.\n\n[Thân bài - Phân tích điều đáng lẽ nên làm]:\n당시에 저는 [ ____________ ]라고 생각해서 [ ____________ ]지 못했습니다. 그때 좀 더 용기를 내어 [ ____________ ](았/었)어야 했는데, 망설이다가 좋은 기회를 놓치고 말았습니다.\n\n[Kết bài - Bài học & Quyết tâm]:\n하지만 이미 지나간 일은 아무리 후회해도 되돌릴 수 없습니다. 이번 경험을 통해 저는 앞으로 어떤 기회가 오더라도 두려워하지 않고 망설임 없이 도전하기로 결심했습니다.`,
           sample: `살아가면서 누구나 크고 작은 후회를 하곤 하지만, 제가 지금까지 가장 후회하는 일은 학창 시절에 건강 관리를 소홀히 했던 일입니다.\n\n당시에는 젊다는 이유만으로 며칠씩 밤을 새워 공부하고, 불규칙하게 식사하거나 자주 과식을 일삼았습니다. 아무리 피곤해도 젊으니까 괜찮을 거라고 자만했던 것입니다. 하지만 그렇게 과로한 탓에 결국 큰 위장병을 얻게 되었고 오랜 시간 동안 병원 치료를 받아야 했습니다. 그때 무리하지 말고 제때 밥을 챙겨 먹고 충분히 쉬었어야 했는데 몸을 돌보지 않은 것이 지금도 참 후회스럽습니다.\n\n건강은 한 번 잃고 나면 아무리 후회해도 되돌리기 어렵다는 것을 뼈저리게 느꼈습니다. '소 잃고 외양간 고친다'는 말처럼 뒤늦게 후회하기보다는, 지금부터라도 규칙적인 운동과 올바른 식습관으로 제 건강을 소중히 지켜 나가겠습니다.`
         }
+      },
+"9": {
+        id: "9",
+        course: "ilk4",
+        titleKo: "꿈 (선생님이 되려고 한국어를 배워요 / 장학금을 받았으면 좋겠어요)",
+        titleVi: "Ước mơ & Hoài bão (Tôi học tiếng Hàn để làm giáo viên / Giá mà tôi nhận được học bổng)",
+        topic: "꿈과 성취, 소원과 응원 (Ước mơ, Thành tựu & Lời động viên)",
+        summary: "Tổng hợp trọn vẹn 단원 9 sách I Love Korean 4 (gồm 1과 & 2과): Học cách diễn đạt mục đích ý định (-(으)려고 V), giả định điều kiện tưởng tượng (-다면), giải thích lý do người nghe chưa biết (-거든요), và gửi gắm hy vọng ước muốn (-았으면/었으면 좋겠다).",
+
+        // --- 1. NGỮ PHÁP TRỌNG TÂM ---
+        grammar: [
+          {
+            id: "ilk9_g1",
+            title: "V-(으)려고 V",
+            meaning: "Để / Nhằm... làm gì (chỉ mục đích, ý định)",
+            explanation: "Dùng để biểu thị mục đích hoặc ý định thực hiện một hành động nào đó ở vế sau. Vế trước là mục đích (điều muốn làm), vế sau là hành động cụ thể để hiện thực hóa mục đích đó.\n\nKhác với '-(으)러' (chỉ kết hợp được với các động từ di chuyển như 가다, 오다, 다니다), cấu trúc '-(으)려고' có thể kết hợp với HẦU HẾT mọi động từ ở vế sau. Tuy nhiên, vế sau của '-(으)려고' KHÔNG ĐƯỢC dùng câu mệnh lệnh (-(으)세요) hay rủ rê (-(으)ㅂ시다 / -자).",
+            conjugation: [
+              { type: "Gốc động từ kết thúc bằng Nguyên âm hoặc phụ âm 'ㄹ'", rule: "+ -려고", example: "가다 → 가려고, 사다 → 사려고, 만들다 → 만들려고, 살다 → 살려고" },
+              { type: "Gốc động từ kết thúc bằng Phụ âm (có patchim)", rule: "+ -으려고", example: "먹다 → 먹으려고, 찾다 → 찾으려고, 읽다 → 읽으려고, 찍다 → 찍으려고" },
+              { type: "Bất quy tắc ㄷ, ㅂ, ㅅ", rule: "Biến đổi gốc trước khi gắn", example: "듣다 → 들으려고, 돕다 → 도우려고, 짓다 → 지으려고" },
+              { type: "Lưu ý đuôi câu vế sau", rule: "KHÔNG dùng câu mệnh lệnh / rủ rê", example: "교과서 사려고 서점에 가자 (X) → 교과서 사러 서점에 가자 (O)" }
+            ],
+            notes: "Nếu muốn dùng đuôi mệnh lệnh hay rủ rê khi diễn đạt mục đích, hãy dùng '-(으)려면' (nếu muốn... thì hãy...) hoặc '-(으)러 가다/오다'.",
+            examples: [
+              { ko: "저는 한국어 선생님이 되려고 한국어를 열심히 배우고 있어요.", vi: "Tôi đang chăm chỉ học tiếng Hàn để trở thành giáo viên tiếng Hàn." },
+              { ko: "해외여행을 가려고 미리 여권과 비자를 만들었어요.", vi: "Để đi du lịch nước ngoài, tôi đã làm sẵn hộ chiếu và visa từ trước." },
+              { ko: "좋아하는 가수 콘서트 티켓을 사려고 아침 일찍부터 줄을 섰어요.", vi: "Tôi đã xếp hàng từ sáng sớm tinh mơ để mua vé xem concert của ca sĩ mình yêu thích." },
+              { ko: "졸업 후에 한국 기업에 취직하려고 다양한 자격증을 준비하고 있습니다.", vi: "Tôi đang chuẩn bị nhiều chứng chỉ chuyên môn khác nhau để xin vào doanh nghiệp Hàn Quốc sau khi tốt nghiệp." }
+            ],
+            quickQuiz: {
+              question: "Chọn câu viết ĐÚNG ngữ pháp nhất:",
+              options: [
+                "친구에게 주려고 예쁜 선물을 샀어요.",
+                "점심을 먹으려고 식당에 같이 가자.",
+                "한국어를 배우려고 도서관에 오세요.",
+                "살을 빼려고 매일 운동을 해라."
+              ],
+              correct: 0,
+              explanation: "Vế sau của '-(으)려고' không được dùng câu rủ rê hay mệnh lệnh. Chỉ có câu '친구에게 주려고 예쁜 선물을 샀어요' (Tôi đã mua món quà xinh xắn để tặng bạn) là chia đúng cấu trúc trần thuật."
+            }
+          },
+          {
+            id: "ilk9_g2",
+            title: "A-다면, V-ㄴ다면/는다면, N(이)라면",
+            meaning: "Nếu giả sử... thì... (giả định tình huống ít xảy ra, tưởng tượng)",
+            explanation: "Dùng để giả định một tình huống, điều kiện mà người nói cho rằng có xác suất xảy ra rất thấp trong thực tế, không có thật, hoặc là một giả định tưởng tượng mang tính giả thuyết. Thường kết hợp với các phó từ '만약(에)', '만일(에)' (giả sử, vạn nhất).\n\nKhác với '-(으)면' (dùng cho các điều kiện đời thường, khả năng xảy ra cao), cấu trúc '-다면' nhấn mạnh vào tính chất 'giả định / ước chừng'. Vế sau thường chia dạng suy đoán hoặc nguyện vọng như '-(으)ㄹ 것이다 / -(으)ㄹ 텐데 / -(으)ㄹ 텐데요'.",
+            conjugation: [
+              { type: "Tính từ (A)", rule: "+ -다면", example: "비싸다 → 비싸다면, 좋다 → 좋다면, 바쁘다 → 바쁘다면" },
+              { type: "Động từ (V) không patchim hoặc patchim 'ㄹ'", rule: "+ -ㄴ다면", example: "가다 → 간다면, 살다 → 산다면, 성공하다 → 성공한다면" },
+              { type: "Động từ (V) có patchim", rule: "+ -는다면", example: "먹다 → 먹는다면, 받다 → 받는다면, 읽다 → 읽는다면" },
+              { type: "Danh từ (N)", rule: "+ -라면 / -이라면", example: "학생 → 학생이라면, 친구 → 친구라면, 주말 → 주말이라면" },
+              { type: "Quá khứ giả định", rule: "+ -았/었다면", example: "공부했다면, 다치지 않았다면, 미리 알았다면" }
+            ],
+            notes: "Ví dụ kinh điển: '복권에 당첨된다면' (Nếu giả sử trúng số độc đắc), '10년 전으로 돌아간다면' (Nếu được quay lại 10 năm trước), '내가 새라면' (Nếu tôi là một chú chim).",
+            examples: [
+              { ko: "만약 복권에 당첨된다면 부모님께 집을 사 드리고 세계 여행을 떠나고 싶어요.", vi: "Nếu giả sử trúng vé số độc đắc, tôi muốn mua nhà tặng bố mẹ và lên đường đi du lịch vòng quanh thế giới." },
+              { ko: "여러분, 나이 때문에 포기하지 마세요. 끝까지 도전한다면 반드시 꿈을 이룰 수 있을 거예요.", vi: "Mọi người ơi, đừng vì tuổi tác mà bỏ cuộc. Nếu kiên trì thử thách đến cùng, nhất định các bạn sẽ chạm tay tới ước mơ." },
+              { ko: "내가 만약 너라면 그렇게 힘든 일은 거절했을 거야.", vi: "Nếu giả sử tôi là bạn thì tôi đã từ chối công việc vất vả dường ấy rồi." },
+              { ko: "고등학교 때 다치지 않았다면 지금쯤 축구 선수가 되었을 텐데요.", vi: "Nếu hồi cấp 3 tôi không bị chấn thương thì có lẽ bây giờ tôi đã trở thành một cầu thủ bóng đá rồi." }
+            ],
+            quickQuiz: {
+              question: "Điền dạng chia đúng của động từ '받다' (nhận): '만약 이번 학기에 장학금을 [ ________ ] 부모님의 학비 부담을 덜어 드릴 수 있을 텐데.'",
+              options: [
+                "받는다면",
+                "받으려고",
+                "받거든요",
+                "받았어야 했는데"
+              ],
+              correct: 0,
+              explanation: "Động từ 받다 có patchim, khi dùng trong cấu trúc giả định điều kiện tương lai mang tính hy vọng kết hợp thành '받는다면'."
+            }
+          },
+          {
+            id: "ilk9_g3",
+            title: "A/V-거든요",
+            meaning: "Vì... đấy ạ / mà (giải thích lý do người nghe chưa biết)",
+            explanation: "Dùng trong văn nói hàng ngày khi người nói muốn cung cấp một lý do, sự thật, hoặc thông tin nền tảng mà người nghe CHƯA BIẾT, để giải thích cho hành động/thái độ vừa được nhắc tới.\n\nKhác với '-잖아요' (nhắc lại điều người nghe ĐÃ BIẾT hoặc là sự thật hiển nhiên), '-거든요' luôn mang thông tin MỚI đối với người nghe.",
+            conjugation: [
+              { type: "Động từ / Tính từ (Hiện tại)", rule: "+ -거든요", example: "가다 → 가거든요, 예쁘다 → 예쁘거든요, 바쁘다 → 바쁘거든요, 좋아하다 → 좋아하거든요" },
+              { type: "Thì Quá khứ", rule: "+ -았/었거든요", example: "갔다 → 갔거든요, 먹었다 → 먹었거든요, 봤다 → 봤거든요, 잊어버렸다 → 잊어버렸거든요" },
+              { type: "Danh từ (Hiện tại)", rule: "+ -(이)거든요", example: "학생 → 학생이거든요, 의사 → 의사거든요, 비밀 → 비밀이거든요" },
+              { type: "Danh từ (Quá khứ)", rule: "+ -였거든요 / -이었거든요", example: "선생님 → 선생님이었거든요, 가수 → 가수였거든요" }
+            ],
+            notes: "Cấu trúc này rất tự nhiên khi trả lời câu hỏi '왜?' (Tại sao?) hoặc khi mở đầu câu chuyện để tạo sự tò mò, giải thích tâm trạng vui/buồn của bản thân.",
+            examples: [
+              { ko: "기분이 아주 좋아 보이네요. 무슨 좋은 일 있어요? — 내일부터 휴가라서 유럽으로 여행을 가거든요.", vi: "Trông bạn có vẻ rất vui. Có chuyện gì tốt lành à? — Vì ngày mai tôi bắt đầu được nghỉ phép đi du lịch châu Âu đấy mà." },
+              { ko: "어제 운전면허 시험 떨어졌어요. 시험 볼 때 너무 떨려서 출발할 때 실수를 했거든요.", vi: "Hôm qua tôi thi trượt bằng lái xe rồi. Lúc thi vì run quá nên tôi đã mắc lỗi ngay lúc xuất phát đấy ạ." },
+              { ko: "이 식당에 왜 이렇게 줄이 길어요? — 유명한 가수의 부모님이 운영하시는 식당이거든요.", vi: "Sao quán ăn này người ta xếp hàng dài thế? — Vì đây là quán ăn do bố mẹ một ca sĩ nổi tiếng mở đấy." },
+              { ko: "저는 수학 문제 푸는 것을 제일 좋아해요. 숫자는 거짓말을 안 하거든요.", vi: "Tôi thích nhất là giải các bài toán. Bởi vì các con số chẳng bao giờ biết nói dối cả." }
+            ],
+            quickQuiz: {
+              question: "A: '오늘 점심 같이 안 먹어요?' — B: '네, 아침을 늦게 [ ________ ] 아직 배가 안 고파요.'",
+              options: [
+                "먹었거든요",
+                "먹는다면",
+                "먹으려고",
+                "먹었으면 좋겠어요"
+              ],
+              correct: 0,
+              explanation: "B đưa ra lý do mới mà A chưa biết (vì sáng nay ăn muộn) nên dùng thì quá khứ của '-거든요' là '먹었거든요'."
+            }
+          },
+          {
+            id: "ilk9_g4",
+            title: "A/V-았으면/었으면 좋겠다",
+            meaning: "Ước gì / Giá mà / Nếu... thì tốt biết bao (bày tỏ hy vọng, mong ước)",
+            explanation: "Dùng để diễn tả một ước muốn, hy vọng hoặc mong ước tha thiết của người nói về một trạng thái, hành động chưa xảy ra trong hiện tại, hoặc hy vọng một điều tốt đẹp sẽ diễn ra trong tương lai.\n\nTương đương tiếng Việt: 'ước gì...', 'giá mà...', 'nếu... thì tốt quá'. Trong văn nói, có thể dùng dạng linh hoạt như '-았으면/었으면 해요' hoặc '-았으면/었으면 좋겠어요'.",
+            conjugation: [
+              { type: "Gốc kết thúc bằng nguyên âm 'ㅏ, ㅗ'", rule: "+ -았으면 좋겠다", example: "가다 → 갔으면 좋겠다, 받다 → 받았으면 좋겠다, 살다 → 살았으면 좋겠다" },
+              { type: "Gốc kết thúc bằng nguyên âm khác 'ㅏ, ㅗ'", rule: "+ -었으면 좋겠다", example: "먹다 → 먹었으면 좋겠다, 크다 → 컸으면 좋겠다, 넓다 → 넓었으면 좋겠다" },
+              { type: "Động từ kết thúc bằng '하다'", rule: "+ -했으면 좋겠다", example: "합격하다 → 합격했으면 좋겠다, 성공하다 → 성공했으면 좋겠다, 행복하다 → 행복했으면 좋겠다" },
+              { type: "Danh từ", rule: "+ -이었으면/였으면 좋겠다", example: "휴일 → 휴일이었으면 좋겠다, 방학 → 방학이었으면 좋겠다" }
+            ],
+            notes: "Khác với '-고 싶다' (chỉ dùng cho mong muốn hành động của bản thân: 'Tôi muốn làm...'), '-았으면/었으면 좋겠다' có thể dùng cho mong muốn của ngôi thứ ba, thời tiết, hoặc các hiện tượng khách quan (ví dụ: '내일 비가 안 왔으면 좋겠어요' - Ước gì ngày mai trời không mưa).",
+            examples: [
+              { ko: "이번 학기에는 장학금을 꼭 받았으면 좋겠어요. 그동안 열심히 공부했거든요.", vi: "Kỳ này ước gì tôi nhận được học bổng. Suốt thời gian qua tôi đã học tập rất chăm chỉ mà." },
+              { ko: "친구의 취업 면접이 잘 풀려서 이번에는 꼭 합격했으면 좋겠습니다.", vi: "Mong rằng buổi phỏng vấn xin việc của bạn tôi diễn ra suôn sẻ và lần này bạn ấy sẽ đỗ." },
+              { ko: "우리 가족 모두 아프지 않고 언제나 건강하고 행복하게 살았으면 좋겠어요.", vi: "Tôi ước gì tất cả thành viên trong gia đình mình không ai bị ốm đau, luôn sống thật khỏe mạnh và hạnh phúc." },
+              { ko: "주말에는 날씨가 맑아서 친구들과 한강에 피크닉을 갈 수 있었으면 좋겠어요.", vi: "Ước gì cuối tuần thời tiết đẹp trời để tôi có thể cùng bạn bè đi dã ngoại ở sông Hàn." }
+            ],
+            quickQuiz: {
+              question: "Muốn bày tỏ lời chúc thi đỗ cho bạn bè: '시험에 꼭 [ ________ ]!'",
+              options: [
+                "붙었으면 좋겠어",
+                "붙으려고 해",
+                "붙는다면 어때",
+                "붙었거든요"
+              ],
+              correct: 0,
+              explanation: "Cụm '붙었으면 좋겠어' (Ước gì / Mong rằng cậu sẽ đỗ) là lời chúc và nguyện vọng chân thành gửi tới bạn bè."
+            }
+          }
+        ],
+
+        // --- 2. TỪ VỰNG THEO CHỦ ĐỀ & FLASHCARD ---
+        vocabulary: [
+          // 1과 어휘: 꿈과 성취
+          {
+            ko: "꿈을 가지다",
+            vi: "nuôi dưỡng ước mơ, ấp ủ hoài bão",
+            hanja: "Thuần Hàn + 가지다",
+            type: "Cụm biểu hiện",
+            category: "Ước mơ & Hoài bão",
+            example: "어떤 환경에 처하든 자신만의 확고한 꿈을 가지는 것이 삶의 원동력입니다.",
+            exampleVi: "Dù ở trong bất kỳ hoàn cảnh nào, việc ấp ủ một ước mơ kiên định của riêng mình chính là động lực sống.",
+            syn: "꿈을 품다",
+            ant: "꿈을 잃다"
+          },
+          {
+            ko: "꿈을 이루다",
+            vi: "thực hiện được ước mơ, chạm tay tới ước mơ",
+            hanja: "Thuần Hàn + 이루다",
+            type: "Cụm biểu hiện",
+            category: "Ước mơ & Hoài bão",
+            example: "포기하지 않고 묵묵히 노력한 끝에 마침내 오랜 꿈을 이루었습니다.",
+            exampleVi: "Sau bao nỗ lực âm thầm không từ bỏ, cuối cùng tôi đã hiện thực hóa được ước mơ bấy lâu.",
+            syn: "꿈을 실현하다",
+            ant: "꿈을 접다"
+          },
+          {
+            ko: "최선을 다하다",
+            vi: "nỗ lực hết mình, dốc toàn tâm toàn lực",
+            hanja: "最善 (Tối Thiện) + 다하다",
+            type: "Cụm biểu hiện",
+            category: "Nỗ lực & Ý chí",
+            example: "결과에 상관없이 매 순간 최선을 다했다면 후회는 남지 않을 것입니다.",
+            exampleVi: "Bất kể kết quả ra sao, nếu mỗi phút giây bạn đều dốc hết sức mình thì sẽ không còn gì phải nuối tiếc.",
+            syn: "전력을 다하다, 온 힘을 쏟다",
+            ant: "대충하다, 소홀히 하다"
+          },
+          {
+            ko: "성공하다",
+            vi: "thành công, đạt được thành tựu",
+            hanja: "成功 (Thành Công)",
+            type: "Động từ",
+            category: "Mục tiêu & Thành tựu",
+            example: "수많은 실패를 딛고 일어선 사람만이 진정한 의미의 성공을 거둘 수 있습니다.",
+            exampleVi: "Chỉ những ai biết đứng dậy sau muôn vàn thất bại mới có thể gặt hái được thành công đích thực.",
+            syn: "승리하다, 출세하다",
+            ant: "실패하다"
+          },
+          {
+            ko: "실패하다",
+            vi: "thất bại, không thành công",
+            hanja: "失敗 (Thất Bại)",
+            type: "Động từ",
+            category: "Mục tiêu & Thành tựu",
+            example: "실패는 성공의 어머니라는 말처럼, 실수를 두려워하지 않는 자세가 중요합니다.",
+            exampleVi: "Đúng như câu nói 'thất bại là mẹ thành công', thái độ không sợ hãi sai lầm là điều vô cùng quan trọng.",
+            syn: "낙방하다, 좌절하다",
+            ant: "성공하다"
+          },
+          {
+            ko: "모으다",
+            vi: "gom góp, tích lũy, tiết kiệm (tiền, thông tin)",
+            hanja: "Thuần Hàn",
+            type: "Động từ",
+            category: "Hành động & Đời sống",
+            example: "아르바이트를 하며 한 푼 두 푼 돈을 모아서 학비와 어학연수 비용을 마련했어요.",
+            exampleVi: "Vừa đi làm thêm tôi vừa chắt chiu dành dụm từng đồng để trang trải học phí và chi phí du học ngôn ngữ.",
+            syn: "저축하다, 수집하다",
+            ant: "쓰다, 낭비하다"
+          },
+          {
+            ko: "복권에 당첨되다",
+            vi: "trúng vé số, trúng xổ số",
+            hanja: "福券 (Phúc Khoán) + 當籤되다",
+            type: "Cụm biểu hiện",
+            category: "May mắn & Vận mệnh",
+            example: "만약 복권에 당첨된다면 어려운 이웃을 돕는 장학 재단을 설립하고 싶어요.",
+            exampleVi: "Nếu giả sử trúng vé số, tôi muốn thành lập một quỹ học bổng giúp đỡ những hoàn cảnh khó khăn.",
+            syn: "로또에 당첨되다",
+            ant: "낙첨되다 (trượt vé số)"
+          },
+          {
+            ko: "투명 인간",
+            vi: "người vô hình, người tàng hình",
+            hanja: "透明人間 (Thấu Minh Nhân Gian)",
+            type: "Danh từ",
+            category: "Tưởng tượng & Đời sống",
+            example: "어렸을 때는 하루만이라도 투명 인간이 되어 마음껏 돌아다니고 싶다는 상상을 하곤 했어요.",
+            exampleVi: "Hồi bé tôi thường tưởng tượng giá như được làm người vô hình chỉ một ngày để tự do bay nhảy khắp nơi.",
+            syn: "보이지 않는 사람",
+            ant: ""
+          },
+          {
+            ko: "공모전",
+            vi: "cuộc thi sáng tác, triển lãm dự thi",
+            hanja: "公募展 (Công Mộ Triển)",
+            type: "Danh từ",
+            category: "Học tập & Sự nghiệp",
+            example: "작가가 되기 위해 해마다 신춘문예 공모전에 끊임없이 작품을 출품했습니다.",
+            exampleVi: "Để trở thành nhà văn, năm nào tôi cũng không ngừng gửi tác phẩm tham dự các cuộc thi sáng tác văn học mùa xuân.",
+            syn: "경진대회, 콘테스트",
+            ant: ""
+          },
+          {
+            ko: "연기하다",
+            vi: "diễn xuất, đóng phim, đóng kịch",
+            hanja: "演技 (Diễn Kỹ)",
+            type: "Động từ",
+            category: "Nghệ thuật & Nghề nghiệp",
+            example: "그 배우는 주인공의 복잡한 내면 심리를 완벽하게 연기해서 찬사를 받았습니다.",
+            exampleVi: "Nam diễn viên ấy đã nhận được vô vàn lời khen ngợi nhờ diễn xuất hoàn hảo tâm lý nội tâm phức tạp của nhân vật chính.",
+            syn: "역할을 맡다",
+            ant: ""
+          },
+          {
+            ko: "출연하다",
+            vi: "xuất hiện, tham gia diễn xuất (phim, kịch, show)",
+            hanja: "出演 (Xuất Diễn)",
+            type: "Động từ",
+            category: "Nghệ thuật & Truyền thông",
+            example: "인기 예능 프로그램에 게스트로 출연하면서 대중적인 인지도를 크게 높였어요.",
+            exampleVi: "Bằng việc xuất hiện với tư cách khách mời trong chương trình giải trí ăn khách, anh ấy đã nâng cao đáng kể độ nhận diện trong công chúng.",
+            syn: "등장하다, 나오다",
+            ant: "하차하다 (rút khỏi show)"
+          },
+          {
+            ko: "오디션",
+            vi: "buổi thử giọng, thi tuyển diễn viên (Audition)",
+            hanja: "Gốc tiếng Anh (Audition)",
+            type: "Danh từ",
+            category: "Nghệ thuật & Nghề nghiệp",
+            example: "아이돌 가수가 되기 위해 수십 번의 오디션을 보며 춤과 노래를 갈고닦았습니다.",
+            exampleVi: "Để trở thành ca sĩ thần tượng, cô ấy đã tham gia hàng chục buổi thử giọng và ngày đêm rèn giũa vũ đạo cùng giọng hát.",
+            syn: "선발 심사",
+            ant: ""
+          },
+          {
+            ko: "마라톤",
+            vi: "chạy marathon, cuộc đua bền bỉ",
+            hanja: "Gốc tiếng Anh (Marathon)",
+            type: "Danh từ",
+            category: "Thể thao & Rèn luyện",
+            example: "인생은 100미터 단거리 달리기가 아니라 42.195km를 달리는 마라톤과 같습니다.",
+            exampleVi: "Đời người không phải cuộc chạy nước rút 100 mét mà giống như một chặng đua marathon dài 42,195 km bền bỉ.",
+            syn: "장거리 경주",
+            ant: "단거리 달리기"
+          },
+
+          // 2과 어휘: 소원, 운 & 응원
+          {
+            ko: "소원을 빌다",
+            vi: "cầu nguyện, ước điều ước",
+            hanja: "所願 (Sở Nguyện) + 빌다",
+            type: "Cụm biểu hiện",
+            category: "Tâm linh & Hy vọng",
+            example: "추석날 밤 하늘에 뜬 둥근 보름달을 바라보며 가족의 평안을 비는 소원을 빌었습니다.",
+            exampleVi: "Vào đêm Trung thu, ngắm vầng trăng tròn vành vạnh trên bầu trời, tôi đã chắp tay cầu chúc cho gia đình luôn bình an.",
+            syn: "기도하다, 염원하다",
+            ant: ""
+          },
+          {
+            ko: "기대되다",
+            vi: "được mong đợi, đầy háo hức, trông đợi",
+            hanja: "期待 (Kỳ Đãi) + 되다",
+            type: "Động từ",
+            category: "Tâm lý & Cảm xúc",
+            example: "새로운 학기가 시작되면 어떤 좋은 친구들을 만나게 될지 무척 기대돼요.",
+            exampleVi: "Khi học kỳ mới bắt đầu, tôi cảm thấy vô cùng háo hức mong chờ xem mình sẽ được gặp những người bạn tuyệt vời nào.",
+            syn: "손꼽아 기다리다, 설레다",
+            ant: "실망스럽다"
+          },
+          {
+            ko: "떨리다",
+            vi: "run rẩy, hồi hộp, bồn chồn (tim, giọng, chân tay)",
+            hanja: "Thuần Hàn",
+            type: "Động từ",
+            category: "Tâm lý & Thể chất",
+            example: "수백 명의 관중 앞에서 첫 발표를 하려니 가슴이 쿵쾅쿵쾅 뛰고 다리가 떨렸어요.",
+            exampleVi: "Đứng trước hàng trăm khán giả để chuẩn bị thuyết trình bài đầu tiên, tim tôi đập thình thịch và chân tay run bắn lên.",
+            syn: "긴장되다, 가슴이 떨리다",
+            ant: "태연하다, 침착하다"
+          },
+          {
+            ko: "부럽다",
+            vi: "ngưỡng mộ, thèm muốn, ghen tị (tích cực)",
+            hanja: "Thuần Hàn",
+            type: "Tính từ",
+            category: "Cảm xúc & Thái độ",
+            example: "자신의 꿈을 일찍 발견하고 흔들림 없이 나아가는 친구의 모습이 정말 부러워요.",
+            exampleVi: "Tôi thực sự rất ngưỡng mộ hình ảnh người bạn sớm tìm thấy ước mơ của mình và vững bước tiến lên không chút dao động.",
+            syn: "선망하다",
+            ant: "안쓰럽다"
+          },
+          {
+            ko: "운이 좋다",
+            vi: "may mắn, số đỏ, gặp vận may",
+            hanja: "運 (Vận) + 좋다",
+            type: "Cụm biểu hiện",
+            category: "Vận mệnh & May mắn",
+            example: "어려운 시험이었지만 평소 열심히 복습했던 부분에서 문제가 많이 나와서 운이 좋았어요.",
+            exampleVi: "Dù là một bài thi khó nhưng tôi rất may mắn vì đề ra trúng ngay vào những phần mình ôn tập kỹ lưỡng.",
+            syn: "행운이 따르다, 재수가 좋다",
+            ant: "운이 나쁘다, 불운하다"
+          },
+          {
+            ko: "장학금을 받다",
+            vi: "nhận học bổng",
+            hanja: "奬學金 (Tưởng Học Kim) + 받다",
+            type: "Cụm biểu hiện",
+            category: "Học tập & Thành tích",
+            example: "지난 학기 학점 관리를 잘해서 이번에 성적 우수 장학금을 받게 되었습니다.",
+            exampleVi: "Nhờ duy trì điểm số tốt trong học kỳ trước mà đợt này tôi đã vinh dự nhận được học bổng xuất sắc.",
+            syn: "장학생으로 선발되다",
+            ant: ""
+          },
+          {
+            ko: "바리스타",
+            vi: "chuyên gia pha chế cà phê (Barista)",
+            hanja: "Gốc Ý (Barista)",
+            type: "Danh từ",
+            category: "Nghề nghiệp & Đời sống",
+            example: "커피 향을 사랑해서 전문 바리스타 자격증을 취득한 뒤 나만의 아늑한 카페를 열었어요.",
+            exampleVi: "Vì yêu hương thơm cà phê nên sau khi thi đỗ chứng chỉ barista chuyên nghiệp, tôi đã mở một quán cà phê ấm cúng của riêng mình.",
+            syn: "커피 조리사",
+            ant: ""
+          },
+          {
+            ko: "자격증을 따다",
+            vi: "thi lấy bằng, đạt chứng chỉ chuyên môn",
+            hanja: "資格證 (Tư Cách Chứng) + 따다",
+            type: "Cụm biểu hiện",
+            category: "Học tập & Sự nghiệp",
+            example: "취업 준비생들은 어학 성적뿐만 아니라 전공 관련 국가 공인 자격증을 따려고 애씁니다.",
+            exampleVi: "Các bạn sinh viên chuẩn bị đi làm không chỉ dốc sức lấy điểm ngoại ngữ mà còn cố thi lấy các chứng chỉ quốc gia liên quan đến chuyên ngành.",
+            syn: "자격증을 취득하다",
+            ant: ""
+          },
+          {
+            ko: "속상하다",
+            vi: "đau lòng, buồn bực, rầu rĩ",
+            hanja: "Thuần Hàn",
+            type: "Tính từ",
+            category: "Cảm xúc & Tâm lý",
+            example: "열심히 준비한 면접에서 떨어져서 속상하겠지만 훌훌 털고 다시 일어나길 바라요.",
+            exampleVi: "Dù biết bạn rất buồn lòng vì trượt phỏng vấn đã chuẩn bị bao ngày, nhưng mong bạn sớm gạt bỏ nỗi buồn để đứng dậy bước tiếp.",
+            syn: "마음이 상하다, 답답하다",
+            ant: "후련하다, 기쁘다"
+          },
+
+          // 읽고 쓰기 & 고급 확장 어휘 (Từ vựng Đọc hiểu & Biểu hiện TOPIK II)
+          {
+            ko: "한국학",
+            vi: "ngành Hàn Quốc học",
+            hanja: "韓國學 (Hàn Quốc Học)",
+            type: "Danh từ",
+            category: "Học thuật & Giáo dục",
+            example: "외국인 유학생으로서 한국학을 전공하여 본국과 한국 간의 가교 역할을 하고 싶습니다.",
+            exampleVi: "Là một du học sinh quốc tế theo học chuyên ngành Hàn Quốc học, tôi mong muốn trở thành chiếc cầu nối giữa quê hương và Hàn Quốc.",
+            syn: "한국 연구",
+            ant: ""
+          },
+          {
+            ko: "마치다",
+            vi: "hoàn thành, kết thúc, xong xuôi",
+            hanja: "Thuần Hàn",
+            type: "Động từ",
+            category: "Hành động & Thời gian",
+            example: "한국에서 어학 과정을 무사히 마치고 나면 대학원에 진학해 연구를 이어갈 예정입니다.",
+            exampleVi: "Sau khi hoàn thành thuận lợi khóa đào tạo ngôn ngữ tại Hàn Quốc, tôi dự định học tiếp lên cao học để tiếp tục nghiên cứu.",
+            syn: "끝내다, 수료하다, 완료하다",
+            ant: "시작하다"
+          },
+          {
+            ko: "거짓말",
+            vi: "lời nói dối, sự giả dối",
+            hanja: "Thuần Hàn",
+            type: "Danh từ",
+            category: "Giao tiếp & Đạo đức",
+            example: "수학과 과학의 세계에서는 오직 객관적인 데이터만이 진실을 말할 뿐 거짓말이 통하지 않습니다.",
+            exampleVi: "Trong thế giới toán học và khoa học, chỉ có dữ liệu khách quan mới phản ánh sự thật chứ lời nói dối không bao giờ có chỗ đứng.",
+            syn: "거짓, 허위",
+            ant: "진실, 참말"
+          },
+          {
+            ko: "분야",
+            vi: "lĩnh vực, mảng chuyên môn",
+            hanja: "分野 (Phân Dã)",
+            type: "Danh từ",
+            category: "Học thuật & Nghề nghiệp",
+            example: "자신이 가장 열정을 느낄 수 있는 전문 분야를 찾아 깊이 있게 파고들어야 전문가가 됩니다.",
+            exampleVi: "Phải tìm ra được lĩnh vực chuyên môn mà bản thân say mê nhất để nghiên cứu sâu thì mới trở thành chuyên gia được.",
+            syn: "영역, 부문",
+            ant: ""
+          },
+          {
+            ko: "현실",
+            vi: "hiện thực, thực tế",
+            hanja: "現實 (Hiện Thực)",
+            type: "Danh từ",
+            category: "Xã hội & Đời sống",
+            example: "꿈과 이상을 좇는 것도 좋지만, 냉혹한 현실을 직시하는 지혜도 반드시 병행되어야 합니다.",
+            exampleVi: "Theo đuổi ước mơ và lý tưởng là điều tốt, nhưng trí tuệ biết đối diện thẳng thắn với hiện thực khắc nghiệt cũng bắt buộc phải song hành.",
+            syn: "실제, 현주소",
+            ant: "이상 (lý tưởng), 꿈"
+          },
+          {
+            ko: "평범하다",
+            vi: "bình dị, bình thường, khiêm nhường",
+            hanja: "平凡 (Bình Phàm)",
+            type: "Tính từ",
+            category: "Tính chất & Đời sống",
+            example: "매일 반복되는 평범한 일상 속에서도 소소한 행복을 발견하는 사람이 진정 지혜로운 사람입니다.",
+            exampleVi: "Người biết tìm thấy niềm hạnh phúc giản đơn ngay trong cuộc sống thường nhật lặp đi lặp lại mới thực là người thông tuệ.",
+            syn: "보통이다, 무난하다",
+            ant: "비범하다 (phi phàm), 특별하다"
+          },
+          {
+            ko: "뜻이 있는 곳에 길이 있다",
+            vi: "Nơi nào có ý chí, nơi đó có con đường (tục ngữ)",
+            hanja: "Tục ngữ tiếng Hàn (속담)",
+            type: "Tục ngữ",
+            category: "Biểu hiện TOPIK",
+            example: "'뜻이 있는 곳에 길이 있다'는 속담처럼, 간절한 목표가 있다면 험난한 장애물도 헤쳐 나갈 수 있습니다.",
+            exampleVi: "Đúng như câu tục ngữ 'nơi nào có ý chí nơi đó có con đường', hễ có mục tiêu tha thiết thì chướng ngại vật hiểm trở mấy cũng vượt qua.",
+            syn: "유지자사경성 (有志者事竟成)",
+            ant: ""
+          },
+          {
+            ko: "시작이 반이다",
+            vi: "Vạn sự khởi đầu nan / Bắt đầu là đã xong một nửa (tục ngữ)",
+            hanja: "Tục ngữ tiếng Hàn (속담)",
+            type: "Tục ngữ",
+            category: "Biểu hiện TOPIK",
+            example: "망설이지 말고 첫 발걸음을 떼세요. 옛말에 '시작이 반이다'라고 하잖아요.",
+            exampleVi: "Đừng do dự mà hãy bước bước chân đầu tiên đi. Các cụ xưa chẳng phải bảo 'bắt đầu là đã xong một nửa' sao.",
+            syn: "첫걸음이 중요하다",
+            ant: ""
+          },
+          {
+            ko: "천 리 길도 한 걸음부터",
+            vi: "Đường dài ngàn dặm bắt đầu từ một bước chân (tục ngữ)",
+            hanja: "Tục ngữ tiếng Hàn (속담)",
+            type: "Tục ngữ",
+            category: "Biểu hiện TOPIK",
+            example: "원대한 목표일수록 조급해하지 말고 매일 작은 실천을 쌓아야 해요. '천 리 길도 한 걸음부터'입니다.",
+            exampleVi: "Mục tiêu càng vĩ đại thì càng không được nóng vội mà phải tích lũy từng hành động nhỏ mỗi ngày. 'Đường dài ngàn dặm bắt đầu từ một bước chân'.",
+            syn: "티끌 모아 태산",
+            ant: ""
+          },
+          {
+            ko: "고진감래",
+            vi: "Khổ tận cam lai (Hết khổ ải sẽ đến ngày gặt hái ngọt bùi)",
+            hanja: "苦盡甘來 (Khổ Tận Cam Lai)",
+            type: "Thành ngữ 4 chữ",
+            category: "Biểu hiện TOPIK",
+            example: "고진감래라더니, 오랜 인내와 고난의 시간을 견뎌낸 끝에 드디어 꿈꾸던 무대에 서게 되었습니다.",
+            exampleVi: "Đúng là khổ tận cam lai, sau bao năm kiên trì chịu đựng gian khó, cuối cùng tôi đã được đứng trên sân khấu mơ ước.",
+            syn: "인내는 쓰나 그 열매는 달다",
+            ant: ""
+          },
+          {
+            ko: "결실을 맺다",
+            vi: "đơm hoa kết trái, gặt hái quả ngọt (thành công)",
+            hanja: "結實 (Kết Thực) + 맺다",
+            type: "Cụm biểu hiện",
+            category: "Biểu hiện TOPIK",
+            example: "여러분의 땀과 정성이 담긴 노력이 이번 시험에서 값진 결실을 맺기를 진심으로 기원합니다.",
+            exampleVi: "Tôi chân thành cầu chúc cho những nỗ lực chan chứa mồ hôi và tâm huyết của các bạn sẽ đơm hoa kết trái ngọt ngào trong kỳ thi lần này.",
+            syn: "성과를 거두다, 열매를 맺다",
+            ant: "수포로 돌아가다 (thành công cốc)"
+          },
+          {
+            ko: "날개를 달다",
+            vi: "chắp thêm đôi cánh, tạo bước đà phát triển vượt bậc",
+            hanja: "Quán dụng ngữ (TOPIK)",
+            type: "Cụm biểu hiện",
+            category: "Biểu hiện TOPIK",
+            example: "유창한 외국어 구사 능력은 여러분의 꿈에 날개를 달아 줄 것입니다.",
+            exampleVi: "Khả năng sử dụng ngoại ngữ lưu loát sẽ chắp thêm đôi cánh cho ước mơ của các bạn bay cao.",
+            syn: "호랑이에 날개를 달다 (như hổ mọc thêm cánh)",
+            ant: ""
+          }
+        ],
+
+        // --- 3. ĐỐI THOẠI & LUYỆN NGHE ---
+        dialogues: [
+          {
+            id: "d1",
+            title: "Đoạn thoại 1: Phỏng vấn nhà văn Yu-jin & Không từ bỏ vì tuổi tác (1과 말하기)",
+            situation: "Người dẫn chương trình trò chuyện cùng nhà văn Yu-jin — người bắt đầu viết văn ở tuổi 40 sau nhiều lần thất bại nhưng cuối cùng đã thành công rực rỡ và trở thành tấm gương truyền cảm hứng.",
+            turns: [
+              { speaker: "사회자", ko: "오늘은 베스트셀러 작가 유진 씨와 함께 이야기를 나누고 있는데요. 유진 씨는 다소 늦은 나이에 작가가 되셨지요?", vi: "Hôm nay chúng ta đang có cuộc trò chuyện cùng tác giả sách bán chạy Yu-jin. Chị Yu-jin, nghe nói chị chạm ngõ văn chương và trở thành nhà văn ở độ tuổi khá muộn phải không ạ?" },
+              { speaker: "유진", ko: "네, 일반 회사에 평범하게 다니다가 40대부터 글을 쓰기 시작했어요.", vi: "Vâng, trước đây tôi đi làm công sở bình thường, mãi đến khi bước sang tuổi 40 tôi mới bắt đầu đặt bút viết văn." },
+              { speaker: "사회자", ko: "처음 문단에 데뷔하실 때는 많이 힘들었다고 들었습니다.", vi: "Tôi nghe nói thời gian đầu khi mới chập chững bước vào giới văn nghệ, chị đã gặp rất nhiều khó khăn." },
+              { speaker: "유진", ko: "네, 작가가 되려고 다양한 신춘문예 공모전에 참가했지만 몇 년 동안 계속 실패했거든요.", vi: "Vâng, để trở thành nhà văn, tôi đã nộp tác phẩm dự thi rất nhiều cuộc thi sáng tác nhưng suốt mấy năm liền đều liên tục bị đánh trượt đấy ạ." },
+              { speaker: "사회자", ko: "하지만 결코 굴하지 않고 결국 성공해서 지금은 가장 주목받는 작가가 되셨네요. 미래의 작가를 꿈꾸는 후배들에게 조언 한 말씀 부탁드립니다.", vi: "Thế nhưng chị đã kiên cường không chịu khuất phục và rốt cuộc đã thành công, trở thành một nhà văn sáng giá. Xin chị gửi gắm đôi lời khuyên tới các bạn trẻ đang ấp ủ ước mơ trở thành nhà văn." },
+              { speaker: "유진", ko: "여러분, 나이나 주변의 시선 때문에 꿈을 포기하지 마세요. 실패를 두려워하지 않고 계속 도전한다면 언젠가 반드시 꿈을 이룰 수 있을 거예요.", vi: "Các bạn ơi, xin đừng vì tuổi tác hay ánh nhìn của những người xung quanh mà buông xuôi ước mơ. Nếu không sợ hãi thất bại và kiên trì thử thách đến cùng, nhất định một ngày nào đó các bạn sẽ chạm tay tới ước mơ của đời mình." }
+            ],
+            notes: "Câu nói '계속 도전한다면 꿈을 이룰 수 있을 거예요' sử dụng cấu trúc '-ㄴ다면' để truyền tải niềm tin vững chắc vào sự kiên trì nỗ lực.",
+            comprehensionQuiz: [
+              {
+                question: "유진 씨에 대한 설명으로 맞는 것은 무엇입니까?",
+                options: [
+                  "회사에 다니다가 40대부터 글을 쓰기 시작했다.",
+                  "어렸을 때부터 공모전에 나가서 바로 1등을 했다.",
+                  "처음부터 유명한 작가가 되어 전혀 힘들지 않았다.",
+                  "젊은 나이에 이미 모든 꿈을 이루고 은퇴했다."
+                ],
+                correct: 0,
+                explanation: "유진 씨는 '회사에 다니다가 40대부터 글을 쓰기 시작했어요'라고 답변했습니다."
+              },
+              {
+                question: "유진 씨가 후배들에게 전한 핵심 메시지는 무엇입니까?",
+                options: [
+                  "나이 때문에 포기하지 말고 끝까지 도전하라.",
+                  "작가가 되려면 글보다 회사업무를 먼저 배워라.",
+                  "실패를 한 번이라도 겪으면 진로를 바꿔야 한다.",
+                  "유명해지기 전까지는 공모전에 나가지 마라."
+                ],
+                correct: 0,
+                explanation: "유진 씨는 '여러분, 나이 때문에 포기하지 마세요. 계속 도전한다면 꿈을 이룰 수 있을 거예요'라고 격려했습니다."
+              }
+            ]
+          },
+          {
+            id: "d2",
+            title: "Đoạn thoại 2: Thi bằng lái xe, sự run sợ & Lời an ủi động viên (2과 말하기)",
+            situation: "Min-jun hỏi thăm Eva về kết quả kỳ thi sát hạch lái xe ngày hôm qua. Eva tiếc nuối vì trượt do quá run, Min-jun chia sẻ về sự may mắn của bản thân và gửi lời động viên chân thành tới bạn.",
+            turns: [
+              { speaker: "민준", ko: "에바, 어제 운전면허 도로주행 시험 봤지? 합격했어?", vi: "Eva, hôm qua cậu thi sát hạch lái xe ngoài đường trường đúng không? Có đỗ không?" },
+              { speaker: "에바", ko: "아니, 안타깝게도 떨어졌어. 시험 볼 때 너무 떨려서 출발할 때 실수를 했거든.", vi: "Không, tiếc là mình trượt rồi. Lúc thi run quá nên ngay lúc xuất phát mình đã mắc lỗi đấy mà." },
+              { speaker: "민준", ko: "주말마다 연습 많이 했는데 떨어져서 정말 속상하겠다.", vi: "Cuối tuần nào cậu cũng dày công tập luyện thế mà bị trượt chắc buồn lắm." },
+              { speaker: "에바", ko: "응, 좀 아쉬워. 그런데 너도 어제 운전면허 시험 봤다고 했지? 넌 어떻게 됐어? 합격했어?", vi: "Ừ, mình thấy hơi tiếc. Cơ mà cậu cũng bảo hôm qua đi thi bằng lái xe nhỉ? Kết quả thế nào rồi? Cậu có đỗ không?" },
+              { speaker: "민준", ko: "응, 난 운이 좀 좋았어. 평소 연습할 때는 T자 주차를 잘 못했는데 그날은 이상하게 잘 됐거든.", vi: "Ừ, mình gặp may một chút. Bình thường lúc luyện tập mình lùi đỗ xe chữ T kém lắm, thế mà hôm thi chẳng hiểu sao lại làm ngon ơ." },
+              { speaker: "에바", ko: "우와, 정말 부럽다! 나도 다음 시험에는 꼭 한 번에 붙었으면 좋겠어.", vi: "Oa, ghen tị với cậu quá đi! Ước gì lần thi tới mình cũng đỗ ngay từ lần đầu." },
+              { speaker: "민준", ko: "너무 걱정하지 마. 넌 실력이 충분하니까 다음에는 긴장만 덜하면 반드시 붙을 거야!", vi: "Đừng lo lắng quá. Kỹ năng của cậu vững lắm rồi, lần tới chỉ cần bớt căng thẳng là nhất định sẽ đỗ thôi!" }
+            ],
+            notes: "Cụm '속상하겠다' là cách an ủi thấu hiểu tâm lý kinh điển trong tiếng Hàn, dịch là 'chắc bạn buồn lòng/khó chịu lắm'.",
+            comprehensionQuiz: [
+              {
+                question: "에바가 운전면허 시험에서 떨어진 이유는 무엇입니까?",
+                options: [
+                  "너무 떨려서 출발할 때 실수를 해서",
+                  "연습을 전혀 하지 않고 시험장에 가서",
+                  "차가 고장 나서 주행을 못 해서",
+                  "시험 날짜와 시간을 착각해서"
+                ],
+                correct: 0,
+                explanation: "에바는 '너무 떨려서 출발할 때 실수를 했거든'이라고 이유를 밝혔습니다."
+              },
+              {
+                question: "민준이가 시험에 합격할 수 있었던 비결은 무엇입니까?",
+                options: [
+                  "운이 좋아서 평소 못하던 주차가 잘 되었다.",
+                  "에바보다 운전 학원을 1년 더 오래 다녔다.",
+                  "감독관이 출발할 때 옆에서 도와주었다.",
+                  "시험을 여러 번 봐서 익숙해졌다."
+                ],
+                correct: 0,
+                explanation: "민준은 '난 운이 좀 좋았어. 연습할 때는 주차를 잘 못했는데 그날은 잘 됐거든'이라고 말했습니다."
+              }
+            ]
+          }
+        ],
+
+        // --- 4. LUYỆN NÓI (SPEAKING) ---
+        speaking: {
+          title: "나의 소중한 꿈 소개하기 & 친구에게 따뜻한 응원 건네기",
+          topic: "Giới thiệu về ước mơ tương lai của bản thân và gửi lời động viên tới bạn bè",
+          prompt: "Hãy chuẩn bị một bài nói ngắn (khoảng 1-2 phút) chia sẻ về: 1) Ước mơ lớn nhất của bạn trong tương lai là gì? 2) Bạn đang làm gì ở hiện tại để hiện thực hóa ước mơ đó (sử dụng cấu trúc 'V-(으)려고')? 3) Giả sử bạn đạt được ước mơ đó thì cuộc sống sẽ thay đổi ra sao (dùng cấu trúc '-다면')? 4) Gửi lời chúc hoặc ước nguyện tốt lành tới mọi người xung quanh (dùng '-았으면/었으면 좋겠다').",
+          guide: [
+            "Mở đầu: Nêu rõ ước mơ của bạn (저는 장래에 한국과 베트남을 잇는 무역 전문가 / 통역사가 되는 것이 꿈입니다).",
+            "Hiện tại: Nêu kế hoạch hành động cụ thể với '-(으)려고' (꿈을 이루려고 매일 단어를 외우고 경제 뉴스를 읽고 있습니다).",
+            "Giả định: Dùng '-다면' để phác họa bức tranh tương lai tươi đẹp (만약 전문가가 된다면 양국 기업 간의 교류에 크게 기여하고 싶습니다).",
+            "Kết bài: Lời chúc chân thành với '-았으면 좋겠습니다' (모두가 꿈을 향해 나아가는 과정에서 지치지 않고 힘을 냈으면 좋겠습니다)."
+          ],
+          sample: "여러분, 안녕하세요? 제 오랜 꿈은 한국과 베트남 양국의 문화와 경제를 잇는 훌륭한 통역사가 되는 것입니다.\n\n이 꿈을 이루려고 저는 매일 아침 일찍 일어나서 한국어 뉴스를 듣고 고급 어휘를 꾸준히 암기하고 있거든요. 혼자 공부하다 보면 지치거나 포기하고 싶을 때도 있지만, '뜻이 있는 곳에 길이 있다'는 속담을 되새기며 마음을 다잡곤 합니다.\n\n만약 제가 앞으로 능력을 인정받는 전문 통역사가 된다면, 단순히 말을 옮기는 것에 그치지 않고 두 나라 사람들의 마음을 따뜻하게 이어 주는 진정한 가교가 되고 싶어요. 그리고 저뿐만 아니라 지금 각자의 자리에서 최선을 다하고 있는 우리 친구들 모두가 소망하는 꿈을 멋지게 이루었으면 좋겠습니다. 감사합니다!"
+        },
+
+        // --- 5. ĐỌC HIỂU & VIẾT (READING & WRITING) ---
+        reading: {
+          title: "당신은 어떤 꿈을 가지고 있나요? (Bạn đang ấp ủ ước mơ gì?)",
+          author: "Sách giáo trình I Love Korean 4 (Trang 140)",
+          passage: `사람들은 저마다 가슴속에 자신만의 소중한 꿈을 품고 살아갑니다. 여기 서로 다른 배경과 목표를 가진 세 젊은이의 이야기를 소개합니다.
+
+[아딜라 (22세, 말레이시아)]
+"고등학교 때 룸메이트가 한국 사람이었어요. 그래서 한국에 관심을 갖게 되었고 잠깐 여행하러 왔다가 대학교에 입학해서 한국학을 전공하고 있어요. 한국에 대해 더 많이 알고 싶어졌거든요. 공부를 마치고 고향에 돌아가면 대학에서 학생들에게 한국어를 가르쳤으면 좋겠어요."
+
+[미아 (21세, 독일)]
+"저는 대학교에서 수학을 공부하고 있어요. 친구들은 왜 그렇게 골치 아프고 어려운 수학을 공부하느냐고 묻지만, 전 복잡한 문제를 풀 때 세상에서 제일 행복해요. 숫자는 절대 거짓말을 안 하거든요. 대학을 졸업한 후에도 대학원에 진학해서 평생 계속 이 분야를 연구하고 싶어요."
+
+[김민준 (23세, 한국)]
+"“꿈을 가진 사람만이 꿈을 이룰 수 있다.” 저는 이 격언을 참 좋아해요. 사람에게는 간절히 생각하는 것을 현실로 만들어 내는 위대한 힘이 있으니까요. 하지만 꿈이 꼭 거창하고 클 필요는 없다고 생각해요. 작고 평범한 꿈도 다 나름대로 소중한 의미가 있기 때문이죠. 그래서 저는 그냥 성실하게 일하는 평범한 회사원이 되고 싶어요. 그리고 우리 가족 모두 아프지 않고 건강하고 행복하게 살았으면 좋겠어요."`,
+          translation: `Mỗi người chúng ta đều sống và ấp ủ trong tim những ước mơ trân quý của riêng mình. Dưới đây là câu chuyện của ba bạn trẻ với những hoàn cảnh và đích đến khác nhau:
+
+[Adilah (22 tuổi, Malaysia)]
+"Hồi học cấp ba, bạn cùng phòng ký túc xá của tôi là một người bạn Hàn Quốc. Nhờ đó mà tôi bắt đầu dành sự quan tâm đặc biệt cho xứ sở kim chi. Ban đầu tôi chỉ sang đây du lịch ngắn ngày, thế rồi cơ duyên đưa đẩy khiến tôi nộp đơn thi đỗ vào đại học và hiện đang theo học chuyên ngành Hàn Quốc học. Bởi vì tôi ngày càng muốn tìm hiểu sâu sắc hơn về đất nước và con người nơi đây mà. Sau khi hoàn thành việc học và trở về quê hương, ước gì tôi có thể đứng trên giảng đường đại học để giảng dạy tiếng Hàn cho các thế hệ sinh viên tiếp theo."
+
+[Mia (21 tuổi, Đức)]
+"Hiện tại tôi đang theo học ngành Toán học tại trường đại học. Bạn bè xung quanh ai cũng thắc mắc tại sao tôi lại đâm đầu vào ngành toán vừa hóc búa vừa nhức đầu đến thế, nhưng thú thật mỗi khi tự tay giải được một bài toán hóc búa là khoảnh khắc tôi cảm thấy hạnh phúc nhất trên đời. Bởi vì các con số chẳng bao giờ biết dối lừa cả. Sau khi tốt nghiệp đại học, tôi tha thiết muốn học tiếp lên bậc cao học để gắn bó trọn đời với công việc nghiên cứu trong lĩnh vực này."
+
+[Kim Min-jun (23 tuổi, Hàn Quốc)]
+"“Chỉ những ai dám ước mơ mới có thể chạm tay tới ước mơ.” Tôi vô cùng tâm đắc câu danh ngôn này. Bởi lẽ bên trong mỗi con người luôn tiềm ẩn một nguồn sức mạnh kỳ diệu giúp biến những khát khao cháy bỏng thành hiện thực. Thế nhưng, tôi lại cho rằng ước mơ đâu nhất thiết cứ phải to tát, vĩ đại. Những ước mơ bình dị, nhỏ bé cũng đều mang trong mình những giá trị và ý nghĩa vô giá. Chính vì vậy, ước mơ của tôi chỉ đơn giản là trở thành một nhân viên công sở cần mẫn, chăm chỉ. Và giá như tất cả những người thân yêu trong gia đình tôi đều luôn khỏe mạnh, không ốm đau và cùng nhau sống một đời thật an yên hạnh phúc."`,
+          vocabList: [
+            { ko: "한국학을 전공하다", vi: "theo học chuyên ngành Hàn Quốc học" },
+            { ko: "공부를 마치다", vi: "hoàn thành việc học tập" },
+            { ko: "숫자는 거짓말을 안 하다", vi: "các con số không bao giờ biết nói dối" },
+            { ko: "대학원에 진학하다", vi: "học tiếp lên bậc cao học" },
+            { ko: "분야를 연구하다", vi: "nghiên cứu trong một lĩnh vực" },
+            { ko: "생각하는 것을 현실로 만들다", vi: "biến điều mình suy nghĩ thành hiện thực" },
+            { ko: "거창하다", vi: "to tát, hoành tráng, vĩ đại" },
+            { ko: "평범한 회사원", vi: "nhân viên văn phòng bình thường" },
+            { ko: "행복하게 살다", vi: "sống một cuộc đời hạnh phúc" }
+          ],
+          quiz: [
+            {
+              id: "rq1",
+              question: "본문의 내용으로 보아 빈칸에 들어갈 글 전체의 제목으로 가장 알맞은 것은 무엇입니까?",
+              options: [
+                "당신은 어떤 꿈을 가지고 있나요?",
+                "새해 소원을 빌어 보세요!",
+                "앞으로 기대되는 유망한 직업은 무엇일까요?",
+                "유학 생활에서 실패하지 않는 비결"
+              ],
+              correct: 0,
+              explanation: "Bài đọc tổng hợp chia sẻ của 3 bạn trẻ về ước mơ của họ, do đó tiêu đề chuẩn theo SGK là '당신은 어떤 꿈을 가지고 있나요?' (Bạn đang có ước mơ gì?)."
+            },
+            {
+              id: "rq2",
+              question: "본문의 내용과 일치하지 않는 것은 무엇입니까?",
+              options: [
+                "아딜라는 고향에 돌아가 대학에서 한국어를 가르치고 싶어 한다.",
+                "미아는 숫자가 정직하다고 생각해서 수학 연구를 좋아한다.",
+                "김민준은 모든 사람의 꿈이 반드시 크고 거창해야 한다고 믿는다.",
+                "김민준은 가족의 건강과 행복을 가장 소중하게 바란다."
+              ],
+              correct: 2,
+              explanation: "김민준은 '꿈이 꼭 클 필요는 없다고 생각해요. 작고 평범한 꿈도 다 의미가 있기 때문이죠'라고 말했으므로 3번은 본문과 일치하지 않습니다."
+            },
+            {
+              id: "rq3",
+              question: "아딜라가 한국학을 전공하게 된 최초의 계기는 무엇입니까?",
+              options: [
+                "고등학교 때 룸메이트가 한국 사람이어서 관심을 갖게 되었다.",
+                "대학원 장학금을 받으려고 전공을 바꿨다.",
+                "부모님이 한국어 선생님이 되라고 권유하셨다.",
+                "한국 회사에 취업하기 위해 의무적으로 선택했다."
+              ],
+              correct: 0,
+              explanation: "아딜라는 '고등학교 때 룸메이트가 한국 사람이었어요. 그래서 한국에 관심을 갖게 되었고...'라고 설명했습니다."
+            }
+          ]
+        },
+
+        // --- 6. LUYỆN VIẾT (WRITING) ---
+        writing: {
+          title: "나의 꿈과 미래의 목표 (Ước mơ & Mục tiêu tương lai của tôi)",
+          topic: "Viết đoạn văn ngắn (200 - 300 chữ) giới thiệu về ước mơ của bạn, lý do chọn ước mơ đó, kế hoạch thực hiện và lời nguyện ước tương lai",
+          guide: [
+            "Mở bài: Giới thiệu ước mơ của bạn là gì (누구에게나 삶을 이끌어 주는 소중한 꿈이 있다. 저의 꿈은...)",
+            "Thân bài 1: Nêu lý do ấp ủ ước mơ này (sử dụng '-거든요' hoặc '왜냐하면...').",
+            "Thân bài 2: Nêu những việc bạn đang chuẩn bị hoặc sẽ làm để đạt được ước mơ (sử dụng '-(으)려고' và '-다면').",
+            "Kết bài: Lời khẳng định quyết tâm và mong ước tương lai (dùng '-았으면/었으면 좋겠다' và câu tục ngữ khích lệ)."
+          ],
+          frame: `[Mở bài - Giới thiệu ước mơ]:\n사람들은 저마다 마음속에 이루고 싶은 목표를 품고 살아갑니다. 저의 오랜 꿈은 장래에 [ ____________ ](이)가 되는 것입니다.\n\n[Thân bài - Lý do & Nỗ lực]:\n제가 이 꿈을 갖게 된 계기는 [ ____________ ] 때문입니다. 이 꿈을 이루려고 저는 현재 [ ____________ ](으)려고 매일 부단히 노력하고 있습니다. 만약 제 바람대로 [ ____________ ](ㄴ/는)다면, 사회에 유익한 보탬이 되는 인재로 성장하고 싶습니다.\n\n[Kết bài - Nguyện ước & Quyết tâm]:\n'시작이 반이다'라는 말처럼, 비록 지금은 부족할지라도 포기하지 않고 최선을 다할 것입니다. 머지않은 미래에 제 노력이 값진 결실을 맺어서 [ ____________ ](았/었)으면 좋겠습니다.`,
+          sample: `사람들은 저마다 가슴속에 자신을 움직이게 만드는 소중한 꿈을 품고 살아갑니다. 저의 꿈은 베트남과 한국을 잇는 가교가 되어 양국의 문화 교류와 경제 협력에 기여하는 글로벌 비즈니스 전문가가 되는 것입니다.\n\n제가 이러한 꿈을 가지게 된 이유는 한국 기업들과 일하면서 한국 사람들의 열정적인 업무 태도와 우수한 문화에 깊은 감명을 받았기 때문이거든요. 그래서 저는 이 꿈을 이루려고 매일 아침 일찍 일어나 한국어 신문을 읽고 고급 비즈니스 어휘와 TOPIK 시험을 빈틈없이 준비하고 있습니다.\n\n만약 제가 앞으로 한국 기업에서 역량을 발휘할 기회를 얻는다면, 양국 간의 신뢰를 다지고 서로 윈-윈(Win-Win)할 수 있는 훌륭한 프로젝트들을 성공적으로 이끌고 싶습니다. '뜻이 있는 곳에 길이 있다'는 속담이 있듯이, 어떠한 난관에 부딪히더라도 포기하지 않고 꿋꿋하게 전진할 것입니다. 제 땀방울과 노력이 머지않아 탐스러운 결실을 맺어 부모님께 자랑스러운 자식이 되었으면 좋겠습니다.`
+        }
       }
     }
   }
