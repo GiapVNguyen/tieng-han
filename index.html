@@ -1821,7 +1821,7 @@
                 <th style="width:120px;">Từ loại (품사)</th>
                 <th style="width:260px;">Từ vựng / Biểu hiện (한국어)</th>
                 <th>Nghĩa tiếng Việt (베트남어)</th>
-                <th style="width:100px; text-align:center;">Phát âm</th>
+                <th style="width:100px; text-align:center;">Lưu sổ tay</th>
               </tr>
             </thead>
             <tbody id="topikVocabTableBody"></tbody>
@@ -2653,12 +2653,12 @@
         </div>
       `;
       document.getElementById('btnLaunchTopikFc').onclick = () => {
-        state.flashcardAllList = getAllTopikWords(topic);
-        state.flashcardList = [...state.flashcardAllList];
-        state.flashcardIndex = 0;
         showLessonView();
         state.activeTab = 'vocabulary';
         renderApp();
+        state.flashcardAllList = getAllTopikWords(topic);
+        state.flashcardList = [...state.flashcardAllList];
+        state.flashcardIndex = 0;
         switchVocabView('flashcard');
       };
     }
@@ -2673,12 +2673,12 @@
         </div>
       `;
       document.getElementById('btnLaunchTopikQuiz').onclick = () => {
-        state.flashcardAllList = getAllTopikWords(topic);
-        state.flashcardList = [...state.flashcardAllList];
-        state.flashcardIndex = 0;
         showLessonView();
         state.activeTab = 'vocabulary';
         renderApp();
+        state.flashcardAllList = getAllTopikWords(topic);
+        state.flashcardList = [...state.flashcardAllList];
+        state.flashcardIndex = 0;
         switchVocabView('quiz');
       };
     }
