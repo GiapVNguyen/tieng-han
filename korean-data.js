@@ -3554,6 +3554,1108 @@ window.KOREAN_COURSES = {
   "name": "I Love Korean 4",
   "description": "Giáo trình Tiếng Hàn I Love Korean 4 (Đại học Quốc gia Seoul - SNU LEI)",
   "lessons": {
+    "3": {
+      "id": "3",
+      "course": "ilk4",
+      "titleKo": "소비 (인터넷으로 사면 얼마나 편리한데요 / 이 티셔츠는 하얀색밖에 없는데요)",
+      "titleVi": "Tiêu dùng & Mua sắm (Mua trên mạng tiện lợi biết bao / Chiếc áo phông này chỉ có màu trắng thôi)",
+      "topic": "소비 생활과 쇼핑 습관 (Đời sống tiêu dùng & Thói quen mua sắm)",
+      "summary": "Tổng hợp trọn vẹn 단원 3 sách I Love Korean 4 (gồm 1과 & 2과): Học cách truyền đạt câu mệnh lệnh gián tiếp (-(으)라고 하다), nhấn mạnh mức độ cảm thán (얼마나 -(으)ㄴ/는데요), đuôi câu cảm thán khẩu ngữ (A-다!, V-ㄴ/는다!, N(이)다!), và biểu hiện giới hạn duy nhất (N밖에 + phủ định).",
+      "grammar": [
+        {
+          "id": "ilk3_g1",
+          "title": "V-(으)라고 하다, V-지 말라고 하다",
+          "meaning": "Bảo / Yêu cầu (ai đó) làm gì (hoặc đừng làm gì)... (Gián tiếp câu mệnh lệnh)",
+          "explanation": "Dùng để truyền đạt lại một mệnh lệnh, yêu cầu hoặc lời khuyên bảo (명령문) từ người nói khác hoặc chính mình tới đối phương. Tương đương tiếng Việt: '...bảo làm gì', '...bảo đừng làm gì'.\\n\\nDạng phủ định là 'V-지 말라고 하다'. Khi chủ thể ra lệnh là người lớn tuổi, bề trên, ta dùng dạng kính ngữ '-(으)라고 하시다'.\\n\\nĐặc biệt lưu ý: Khi mệnh lệnh ban đầu yêu cầu làm việc gì đó vì lợi ích của CHÍNH NGƯỜI NÓI (vd: '나를 도와줘') thì khi tường thuật lại đổi '주다' thành '달라고 하다' (vd: '도와 달라고 했어요'). Ngược lại, nếu làm việc đó cho NGƯỜI THỨ BA thì vẫn giữ nguyên '주라고 하다'.",
+          "conjugation": [
+            {
+              "type": "Gốc động từ kết thúc bằng Nguyên âm hoặc phụ âm 'ㄹ'",
+              "rule": "+ -라고 하다",
+              "example": "사다 → 사라고 하다, 가다 → 가라고 하다, 만들다 → 만들라고 하다"
+            },
+            {
+              "type": "Gốc động từ kết thúc bằng Phụ âm (có patchim)",
+              "rule": "+ -으라고 하다",
+              "example": "먹다 → 먹으라고 하다, 읽다 → 읽으라고 하다, 찾다 → 찾으라고 하다"
+            },
+            {
+              "type": "Bất quy tắc ㄷ, ㅂ, ㅅ",
+              "rule": "Biến đổi gốc trước khi gắn",
+              "example": "듣다 → 들으라고 하다, 돕다 → 도우라고 하다, 짓다 → 지으라고 하다"
+            },
+            {
+              "type": "Dạng phủ định (Bảo đừng làm)",
+              "rule": "+ -지 말라고 하다",
+              "example": "늦다 → 늦지 말라고 하다, 열다 → 열지 말라고 하다, 충동구매하다 → 충동구매하지 말라고 하다"
+            }
+          ],
+          "notes": "Phân biệt: '-(으)라고 하다' (tường thuật mệnh lệnh: A bảo B làm), '-자고 하다' (tường thuật rủ rê: A rủ B cùng làm), '-다고 하다' (tường thuật trần thuật: A nói rằng...).",
+          "examples": [
+            {
+              "ko": "엄마가 저한테 노트북 가격 좀 인터넷으로 알아보라고 하셨어요.",
+              "vi": "Mẹ bảo tôi tra cứu giá máy tính xách tay trên mạng xem sao."
+            },
+            {
+              "ko": "친구가 중요한 약속 시간에 늦지 말라고 신신당부했어요.",
+              "vi": "Bạn tôi đã dặn dò tha thiết rằng đừng đến trễ vào giờ hẹn quan trọng."
+            },
+            {
+              "ko": "의사 선생님께서 위 건강을 위해서 술을 마시지 말라고 하셨어요.",
+              "vi": "Bác sĩ dặn tôi vì sức khỏe của dạ dày nên đừng uống rượu bia nữa."
+            },
+            {
+              "ko": "수미 씨가 너무 바쁘다면서 저한테 서류 정리를 좀 도와 달라고 했어요.",
+              "vi": "Sumi bảo dạo này bận quá nên đã nhờ tôi phụ giúp sắp xếp lại giấy tờ tài liệu."
+            }
+          ],
+          "quickQuiz": {
+            "question": "Chuyển câu mệnh lệnh trực tiếp sau sang gián tiếp: 선생님께서 '수업 시간에 떠들지 마세요!'라고 말씀하셨습니다.",
+            "options": [
+              "선생님께서 수업 시간에 떠들지 말라고 하셨습니다.",
+              "선생님께서 수업 시간에 떠들자고 하셨습니다.",
+              "선생님께서 수업 시간에 떠들라고 하셨습니다.",
+              "선생님께서 수업 시간에 떠든다고 하셨습니다."
+            ],
+            "correct": 0,
+            "explanation": "Câu mệnh lệnh phủ định '떠들지 마세요' (Đừng làm ồn) khi chuyển sang câu gián tiếp trở thành '떠들지 말라고 하다'."
+          }
+        },
+        {
+          "id": "ilk3_g2",
+          "title": "얼마나 A-(으)ㄴ데요, 얼마나 V-는데요",
+          "meaning": "...biết bao nhiêu / vô cùng... (nhấn mạnh mức độ, cảm thán)",
+          "explanation": "Dùng trong khẩu ngữ để nhấn mạnh mức độ rất cao của một trạng thái hoặc hành động nào đó. Người nói dùng cấu trúc này để giãi bày cảm xúc cảm thán, ngạc nhiên hoặc khẳng định một sự thật vượt ngoài tưởng tượng của người nghe.\\n\\nTương đương tiếng Việt: '...biết bao', 'vô cùng...', 'không biết là... dường nào'. Thường kết hợp với các phó từ chỉ mức độ như '잘', '많이' khi đi với động từ.",
+          "conjugation": [
+            {
+              "type": "Tính từ (A) không có patchim",
+              "rule": "얼마나 + A-ㄴ데요",
+              "example": "싸다 → 얼마나 싼데요, 예쁘다 → 얼마나 예쁜데요, 편하다 → 얼마나 편한데요"
+            },
+            {
+              "type": "Tính từ (A) có patchim",
+              "rule": "얼마나 + A-은데요",
+              "example": "좋다 → 얼마나 좋은데요, 많다 → 얼마나 많은데요, 작다 → 얼마나 작은데요"
+            },
+            {
+              "type": "Động từ (V) hiện tại",
+              "rule": "얼마나 + V-는데요",
+              "example": "잘하다 → 얼마나 잘하는데요, 사다 → 얼마나 사는데요, 먹다 → 얼마나 먹는데요"
+            },
+            {
+              "type": "Thì Quá khứ",
+              "rule": "얼마나 + -았/었는데요",
+              "example": "추웠다 → 얼마나 추웠는데요, 기다렸다 → 얼마나 기다렸는데요"
+            }
+          ],
+          "notes": "Ngữ điệu khi phát âm cấu trúc này thường ngân dài ở '얼마나' và hạ giọng nhấn ở đuôi '-데요' để tăng hiệu quả biểu cảm.",
+          "examples": [
+            {
+              "ko": "인터넷 쇼핑몰에서 사면 가격도 싸고 집 앞까지 배송되니까 얼마나 편리한데요.",
+              "vi": "Mua sắm ở các trang thương mại điện tử giá vừa rẻ lại được giao tận cửa nhà nên tiện lợi biết bao nhiêu."
+            },
+            {
+              "ko": "저 가수가 콘서트에서 노래를 얼마나 감동적으로 잘 부르는데요.",
+              "vi": "Ca sĩ ấy hát trong buổi biểu diễn trực tiếp hay và truyền cảm biết dường nào."
+            },
+            {
+              "ko": "어제 날씨가 얼마나 추웠는데요. 바람이 너무 불어서 밖으로 나갈 수가 없었어요.",
+              "vi": "Hôm qua trời lạnh buốt biết bao nhiêu. Gió thổi dữ dội đến mức chẳng thể bước chân ra ngoài."
+            },
+            {
+              "ko": "우리 어머니는 손재주가 좋으셔서 음식을 얼마나 맛있게 만드시는데요.",
+              "vi": "Mẹ tôi khéo tay lắm, nấu món gì cũng ngon lành biết bao."
+            }
+          ],
+          "quickQuiz": {
+            "question": "A: '주말에 등산 다녀왔어요? 힘들지 않았어요?' — B: '정상에서 내려다본 경치가 [ ________ ].'",
+            "options": [
+              "얼마나 아름다웠는데요",
+              "아름답지 말라고 했어요",
+              "아름다운 것밖에 없어요",
+              "아름답다고 했어요"
+            ],
+            "correct": 0,
+            "explanation": "B dùng cấu trúc quá khứ cảm thán '얼마나 아름다웠는데요' (Đẹp biết bao nhiêu) để nhấn mạnh cảnh sắc tuyệt vời nhìn từ đỉnh núi."
+          }
+        },
+        {
+          "id": "ilk3_g3",
+          "title": "A-다!, V-ㄴ다/는다!, N(이)다!",
+          "meaning": "...quá!, ...rồi này! (đuôi câu cảm thán khẩu ngữ)",
+          "explanation": "Dùng trong khẩu ngữ thân mật khi người nói đột nhiên nhìn thấy, cảm nhận hoặc chứng kiến một sự việc trước mắt và thốt lên lời cảm thán hoặc reo vui. Thường đứng một mình hoặc đi sau các thán từ như: 와! (Oa!), 어! (Ơ!), 아이고! (Trời ơi!).\\n\\nĐây thực chất là hình thức câu trần thuật dạng 반말 (nói trống không) nhưng khi dùng với ngữ điệu cảm thán nâng cao thì trở thành câu bộc lộ cảm xúc tức thời.",
+          "conjugation": [
+            {
+              "type": "Tính từ (A)",
+              "rule": "+ -다!",
+              "example": "예쁘다 → 예쁘다!, 좋다 → 좋다!, 춥다 → 춥다!, 맛있다 → 맛있다!"
+            },
+            {
+              "type": "Động từ (V) không patchim hoặc patchim 'ㄹ'",
+              "rule": "+ -ㄴ다!",
+              "example": "가다 → 간다!, 오다 → 온다!, 날다 → 난다!"
+            },
+            {
+              "type": "Động từ (V) có patchim",
+              "rule": "+ -는다!",
+              "example": "먹다 → 먹는다!, 읽다 → 읽는다!, 웃다 → 웃는다!"
+            },
+            {
+              "type": "Danh từ (N)",
+              "rule": "+ -(이)다!",
+              "example": "선물 → 선물이다!, 버스 → 버스다!, 떡볶이 → 떡볶이다!"
+            }
+          ],
+          "notes": "Chỉ dùng với bản thân (tự nói một mình) hoặc với bạn bè thân thiết, người nhỏ tuổi hơn. Không được dùng trực tiếp với người lớn tuổi hoặc cấp trên.",
+          "examples": [
+            {
+              "ko": "와, 저 매장에 진열된 가방 디자인 정말 예쁘다!",
+              "vi": "Oa, mẫu túi xách trưng bày trong cửa hàng kia đẹp quá chừng!"
+            },
+            {
+              "ko": "어, 밖을 봐! 드디어 첫눈이 온다!",
+              "vi": "Ơ, nhìn ra ngoài kìa! Cuối cùng tuyết đầu mùa cũng rơi rồi!"
+            },
+            {
+              "ko": "저기 우리가 기다리던 버스 온다! 빨리 타자.",
+              "vi": "Kìa, chiếc xe buýt chúng mình đang đợi tới rồi! Mau lên xe thôi."
+            },
+            {
+              "ko": "와, 떡볶이다! 냄새만 맡아도 정말 맛있겠다.",
+              "vi": "Oa, bánh gạo cay tteokbokki kìa! Mới ngửi mùi thôi đã thấy ngon tuyệt cú mèo rồi."
+            }
+          ],
+          "quickQuiz": {
+            "question": "Khi nhìn thấy bạn mình vẽ một bức tranh tuyệt đẹp, câu cảm thán tự nhiên nhất là:",
+            "options": [
+              "와, 그림 정말 잘 그린다!",
+              "와, 그림 정말 그리라고 한다!",
+              "와, 그림밖에 없다!",
+              "와, 그림을 그려야 했는데!"
+            ],
+            "correct": 0,
+            "explanation": "Động từ '그리다' kết thúc bằng nguyên âm, kết hợp đuôi cảm thán '-ㄴ다!' thành '잘 그린다!' (Vẽ đẹp quá!)."
+          }
+        },
+        {
+          "id": "ilk3_g4",
+          "title": "N밖에",
+          "meaning": "Chỉ... / ngoài... ra không còn gì khác (luôn đi với phủ định)",
+          "explanation": "Gắn sau danh từ để biểu thị sự giới hạn duy nhất, mang hàm ý rằng ngoài đối tượng hoặc số lượng đó ra thì không còn sự lựa chọn, phương án hoặc khả năng nào khác.\\n\\nQUY TẮC BẮT BUỘC: Đuôi câu phía sau của 'N밖에' PHẢI LUÔN LÀ DẠNG PHỦ ĐỊNH, phổ biến nhất là: 안, 못, 없다, 모르다.\\n\\nSo sánh với 'N만':\\n- 'N만' dùng được trong cả câu khẳng định lẫn phủ định (vd: '사과만 샀어요' [O], '사과만 안 샀어요' [O]).\\n- 'N밖에' bắt buộc phải đi với phủ định, mang sắc thái tiếc nuối, thiếu thốn, ít ỏi hơn mong đợi (vd: '사과밖에 안 샀어요' [O], '사과밖에 샀어요' [X]).",
+          "conjugation": [
+            {
+              "type": "Danh từ có patchim hay không có patchim",
+              "rule": "+ 밖에 + đuôi phủ định (안, 못, 없다, 모르다)",
+              "example": "하얀색 → 하얀색밖에 없다, 너 → 너밖에 없다, 물 → 물밖에 안 마시다"
+            },
+            {
+              "type": "Số lượng / Thời gian",
+              "rule": "+ 밖에 + phủ định",
+              "example": "하나 → 하나밖에 없다, 10분 → 10분밖에 안 걸리다, 세 시간 → 세 시간밖에 못 자다"
+            }
+          ],
+          "notes": "Trong khẩu ngữ: '너밖에 없어' nghĩa là 'Trên đời này anh/em chỉ có mỗi mình em/anh thôi' (thể hiện sự quý giá, duy nhất).",
+          "examples": [
+            {
+              "ko": "손님, 죄송하지만 이 셔츠는 현재 하얀색밖에 안 남아 있습니다.",
+              "vi": "Thưa quý khách, rất tiếc là mẫu áo sơ mi này hiện chỉ còn sót lại duy nhất màu trắng thôi ạ."
+            },
+            {
+              "ko": "요즘 과제를 하느라 어젯밤에도 잠을 세 시간밖에 못 잤어요.",
+              "vi": "Dạo này bận làm bài tập lớn nên đêm qua tôi cũng chỉ chợp mắt được vỏn vẹn ba tiếng đồng hồ."
+            },
+            {
+              "ko": "지갑을 열어 보니까 천 원짜리 지폐 한 장밖에 없네요.",
+              "vi": "Mở ví ra xem thì chỉ còn trơ trọi đúng một tờ tiền một nghìn won thôi."
+            },
+            {
+              "ko": "주말에 시간이 없어서 가까운 인천밖에 못 다녀왔어요.",
+              "vi": "Cuối tuần không có nhiều thời gian nên tôi chỉ đi được mỗi Incheon gần đây thôi."
+            }
+          ],
+          "quickQuiz": {
+            "question": "Chọn câu sử dụng '밖에' ĐÚNG ngữ pháp:",
+            "options": [
+              "냉장고 안에 물밖에 없어요.",
+              "편의점에서 우유밖에 샀어요.",
+              "교실에 학생이 열 명밖에 왔어요.",
+              "시간이 조금밖에 있어요."
+            ],
+            "correct": 0,
+            "explanation": "'N밖에' bắt buộc phải đi với từ phủ định '없다' (Không có gì ngoài nước / Chỉ có mỗi nước). Các câu khác dùng khẳng định (샀어요, 왔어요, 있어요) là sai ngữ pháp."
+          }
+        }
+      ],
+      "vocabulary": [
+        {
+          "category": "인터넷 쇼핑 & 결제 (Mua sắm trực tuyến & Thanh toán)",
+          "words": [
+            {
+              "ko": "할인",
+              "hanja": "割引 (Cát Dẫn)",
+              "en": "discount",
+              "vi": "sự giảm giá, chiết khấu",
+              "examples": [
+                {
+                  "ko": "신규 회원으로 가입하면 전 품목 10% 추가 할인을 받을 수 있습니다.",
+                  "vi": "Nếu đăng ký thành viên mới, bạn sẽ được giảm giá thêm 10% cho toàn bộ sản phẩm."
+                },
+                {
+                  "ko": "연말 세일 기간에는 최대 50%까지 대폭 할인해서 팔아요.",
+                  "vi": "Trong đợt xả hàng cuối năm, người ta giảm giá cực mạnh lên tới 50%."
+                }
+              ],
+              "syn": "세일, 디스카운트",
+              "ant": "인상 (tăng giá), 할증"
+            },
+            {
+              "ko": "배송비",
+              "hanja": "配送費 (Phối Tống Phí)",
+              "en": "shipping fee",
+              "vi": "phí giao hàng, tiền ship",
+              "examples": [
+                {
+                  "ko": "3만 원 이상 구매하시면 전국 어디나 배송비가 무료입니다.",
+                  "vi": "Nếu mua đơn hàng từ 30.000 won trở lên, bạn sẽ được miễn phí giao hàng trên toàn quốc."
+                },
+                {
+                  "ko": "물건 가격은 싼데 배송비가 너무 비싸서 구매를 망설였어요.",
+                  "vi": "Giá món đồ thì rẻ mà phí ship đắt quá khiến tôi ngần ngại không muốn mua."
+                }
+              ],
+              "syn": "택배비, 운송비",
+              "ant": "무료 배송"
+            },
+            {
+              "ko": "장바구니",
+              "hanja": "Thuần Hàn",
+              "en": "shopping cart",
+              "vi": "giỏ hàng (trên web hoặc siêu thị)",
+              "examples": [
+                {
+                  "ko": "마음에 드는 상품을 일단 장바구니에 넣어 두고 나중에 비교해 보세요.",
+                  "vi": "Trước mắt bạn hãy cứ cho những món đồ ưng ý vào giỏ hàng rồi sau đó so sánh lại nhé."
+                },
+                {
+                  "ko": "장바구니에 담긴 물건들의 총금액을 확인하고 결제를 진행했습니다.",
+                  "vi": "Tôi đã kiểm tra tổng số tiền của các mặt hàng trong giỏ rồi tiến hành thanh toán."
+                }
+              ],
+              "syn": "쇼핑카트",
+              "ant": ""
+            },
+            {
+              "ko": "구매하다",
+              "hanja": "購買 (Cấu Mãi)",
+              "en": "to purchase",
+              "vi": "mua, mua sắm",
+              "examples": [
+                {
+                  "ko": "온라인 쇼핑몰에서 상품평을 꼼꼼히 읽고 나서 가방을 구매했어요.",
+                  "vi": "Sau khi đọc kỹ phần đánh giá sản phẩm trên trang mua sắm, tôi mới quyết định mua chiếc túi xách."
+                },
+                {
+                  "ko": "직접 매장에 가지 않고 스마트폰 앱으로 손쉽게 식료품을 구매할 수 있습니다.",
+                  "vi": "Không cần đến tận cửa hàng, bạn vẫn có thể mua thực phẩm dễ dàng qua ứng dụng điện thoại."
+                }
+              ],
+              "syn": "구입하다, 사다",
+              "ant": "판매하다 (bán), 팔다"
+            },
+            {
+              "ko": "결제하다",
+              "hanja": "決濟 (Quyết Tế)",
+              "en": "to pay",
+              "vi": "thanh toán (tiền mặt, thẻ, ví điện tử)",
+              "examples": [
+                {
+                  "ko": "신용카드로 결제하면 무이자 할부 혜택을 받을 수 있어요.",
+                  "vi": "Nếu thanh toán bằng thẻ tín dụng, bạn sẽ nhận được ưu đãi trả góp không lãi suất."
+                },
+                {
+                  "ko": "간편 결제 서비스를 등록해 두면 비밀번호 하나로 바로 결제할 수 있습니다.",
+                  "vi": "Nếu đăng ký dịch vụ thanh toán tiện lợi, bạn có thể thanh toán tức thì chỉ bằng một mật khẩu."
+                }
+              ],
+              "syn": "계산하다, 돈을 치르다",
+              "ant": ""
+            },
+            {
+              "ko": "검색하다",
+              "hanja": "檢索 (Kiểm Tác)",
+              "en": "to search",
+              "vi": "tìm kiếm, tra cứu thông tin",
+              "examples": [
+                {
+                  "ko": "구매하기 전에 포털 사이트에서 최저가 상품을 먼저 검색해 보세요.",
+                  "vi": "Trước khi mua, hãy thử tìm kiếm sản phẩm có mức giá rẻ nhất trên cổng thông tin trước nhé."
+                },
+                {
+                  "ko": "상품 후기를 검색해 보니까 실제 사용자들의 만족도가 아주 높았어요.",
+                  "vi": "Tra cứu các bài đánh giá sản phẩm, tôi thấy mức độ hài lòng của người dùng thực tế rất cao."
+                }
+              ],
+              "syn": "찾아보다, 조회하다",
+              "ant": ""
+            },
+            {
+              "ko": "용돈",
+              "hanja": "用 (Dụng) + 돈",
+              "en": "allowance, pocket money",
+              "vi": "tiền tiêu vặt",
+              "examples": [
+                {
+                  "ko": "누나가 필요한 거 있으면 사라고 하면서 넉넉하게 용돈을 주었어요.",
+                  "vi": "Chị gái bảo nếu có gì cần mua thì cứ mua đi và cho tôi một khoản tiền tiêu vặt xông xênh."
+                },
+                {
+                  "ko": "매달 받는 용돈을 아껴 써서 부모님 생신 선물을 마련했습니다.",
+                  "vi": "Tôi chắt chiu dành dụm tiền tiêu vặt hàng tháng để chuẩn bị quà sinh nhật cho bố mẹ."
+                }
+              ],
+              "syn": "체재비",
+              "ant": ""
+            },
+            {
+              "ko": "이어폰",
+              "hanja": "Gốc tiếng Anh (Earphones)",
+              "en": "earphones",
+              "vi": "tai nghe",
+              "examples": [
+                {
+                  "ko": "지하철에서 음악을 듣거나 동영상 강의를 보려면 무선 이어폰이 필수예요.",
+                  "vi": "Để nghe nhạc hay xem bài giảng video trên tàu điện ngầm thì tai nghe không dây là vật bất ly thân."
+                },
+                {
+                  "ko": "새로 산 이어폰은 주변 소음을 잘 차단해 줘서 공부할 때 아주 유용해요.",
+                  "vi": "Chiếc tai nghe mới mua chống ồn xung quanh rất tốt nên cực kỳ hữu ích khi học bài."
+                }
+              ],
+              "syn": "헤드폰, 이어셋",
+              "ant": ""
+            },
+            {
+              "ko": "비교하다",
+              "hanja": "比較 (Bỉ Khảo)",
+              "en": "to compare",
+              "vi": "so sánh, đối chiếu",
+              "examples": [
+                {
+                  "ko": "물건을 살 때는 여러 쇼핑몰의 가격과 품질을 꼼꼼하게 비교해 보고 사야 낭비하지 않아요.",
+                  "vi": "Khi mua đồ phải so sánh kỹ lưỡng giá cả và chất lượng giữa nhiều trang mua sắm thì mới không bị lãng phí."
+                },
+                {
+                  "ko": "화면 크기와 배터리 성능을 비교한 끝에 이 모델로 결정했습니다.",
+                  "vi": "Sau khi so sánh kích thước màn hình và dung lượng pin, tôi đã chốt chọn mẫu máy này."
+                }
+              ],
+              "syn": "대조하다, 견주다",
+              "ant": ""
+            },
+            {
+              "ko": "상품평",
+              "hanja": "商品評 (Thương Phẩm Bình)",
+              "en": "product review",
+              "vi": "đánh giá sản phẩm, nhận xét khách hàng",
+              "examples": [
+                {
+                  "ko": "인터넷 쇼핑을 할 때는 사진만 믿지 말고 실제 구매자들의 상품평을 꼭 읽어 보세요.",
+                  "vi": "Khi mua sắm trên mạng, đừng chỉ tin vào hình ảnh quảng cáo mà hãy đọc kỹ đánh giá của người mua thực tế."
+                },
+                {
+                  "ko": "배송이 빠르고 품질이 좋다는 상품평이 많아서 믿고 주문했어요.",
+                  "vi": "Có rất nhiều nhận xét khen giao hàng nhanh và chất lượng tốt nên tôi rất an tâm đặt mua."
+                }
+              ],
+              "syn": "사용 후기, 리뷰",
+              "ant": ""
+            },
+            {
+              "ko": "상담",
+              "hanja": "相談 (Tương Đàm)",
+              "en": "consultation",
+              "vi": "tư vấn, trao đổi giải đáp thắc mắc",
+              "examples": [
+                {
+                  "ko": "제품 하자로 인해 반품을 원하시면 1:1 고객 상담 게시판에 글을 남겨 주세요.",
+                  "vi": "Nếu muốn đổi trả do lỗi sản phẩm, quý khách vui lòng để lại lời nhắn trên bảng tư vấn khách hàng 1:1."
+                },
+                {
+                  "ko": "사이즈 선택이 어려울 때는 고객센터 상담원과 실시간 상담을 받아 보세요.",
+                  "vi": "Những khi khó chọn size quần áo, bạn hãy thử nhận tư vấn trực tiếp với nhân viên chăm sóc khách hàng."
+                }
+              ],
+              "syn": "문의, 자문",
+              "ant": ""
+            },
+            {
+              "ko": "작성자",
+              "hanja": "作成者 (Tác Thành Giả)",
+              "en": "writer, author",
+              "vi": "người viết, người tạo bài đăng",
+              "examples": [
+                {
+                  "ko": "게시판의 글을 수정하거나 삭제하려면 작성자 본인의 비밀번호가 필요합니다.",
+                  "vi": "Muốn sửa đổi hoặc xóa bài viết trên bảng tin thì cần có mật khẩu của chính người viết."
+                },
+                {
+                  "ko": "작성자의 이메일 주소로 교환 및 반품 절차 안내문이 발송되었습니다.",
+                  "vi": "Bản hướng dẫn quy trình đổi trả hàng đã được gửi tới hòm thư điện tử của người viết bài."
+                }
+              ],
+              "syn": "글쓴이",
+              "ant": ""
+            },
+            {
+              "ko": "답변",
+              "hanja": "答辯 (Đáp Biện)",
+              "en": "response, answer",
+              "vi": "câu trả lời, phản hồi giải đáp",
+              "examples": [
+                {
+                  "ko": "문의하신 내용에 대해 담당 부서에서 확인 후 빠른 답변을 드릴 예정입니다.",
+                  "vi": "Bộ phận phụ trách sẽ kiểm tra nội dung quý khách hỏi và phản hồi giải đáp trong thời gian sớm nhất."
+                },
+                {
+                  "ko": "고객센터의 친절하고 정확한 답변 덕분에 교환 절차를 쉽게 마쳤어요.",
+                  "vi": "Nhờ câu trả lời tận tình và chính xác của trung tâm khách hàng mà tôi đã hoàn tất thủ tục đổi hàng một cách dễ dàng."
+                }
+              ],
+              "syn": "대답, 응답",
+              "ant": "질문 (câu hỏi), 문의"
+            }
+          ]
+        },
+        {
+          "category": "소비 생활 & 쇼핑 습관 (Đời sống tiêu dùng & Thói quen mua sắm)",
+          "words": [
+            {
+              "ko": "교환하다",
+              "hanja": "交換 (Giao Hoán)",
+              "en": "to exchange",
+              "vi": "đổi hàng, đổi sang sản phẩm khác",
+              "examples": [
+                {
+                  "ko": "사이즈가 생각보다 작아서 영수증을 챙겨 매장에 가서 한 치수 큰 옷으로 교환했어요.",
+                  "vi": "Kích cỡ nhỏ hơn tôi nghĩ nên tôi đã mang theo hóa đơn ra cửa hàng để đổi lấy cỡ to hơn một số."
+                },
+                {
+                  "ko": "구입 후 7일 이내에 제품에 하자가 있는 경우 무상으로 교환이 가능합니다.",
+                  "vi": "Trong vòng 7 ngày kể từ khi mua, nếu sản phẩm có lỗi bạn sẽ được đổi mới miễn phí."
+                }
+              ],
+              "syn": "바꾸다",
+              "ant": ""
+            },
+            {
+              "ko": "환불하다",
+              "hanja": "還拂 (Hoàn Phất)",
+              "en": "to refund",
+              "vi": "hoàn tiền, trả lại tiền",
+              "examples": [
+                {
+                  "ko": "주문한 물건이 품절되는 바람에 전액 환불받았습니다.",
+                  "vi": "Vì món hàng đã đặt bị hết sạch nên tôi đã được hoàn lại toàn bộ số tiền."
+                },
+                {
+                  "ko": "단순 변심으로 인한 환불은 결제 취소까지 며칠 시간이 걸릴 수 있어요.",
+                  "vi": "Hoàn tiền do đổi ý thông thường có thể mất vài ngày để hủy giao dịch thanh toán."
+                }
+              ],
+              "syn": "돈을 돌려받다",
+              "ant": ""
+            },
+            {
+              "ko": "반품하다",
+              "hanja": "返品 (Phản Phẩm)",
+              "en": "to return a product",
+              "vi": "trả hàng, gửi trả lại sản phẩm",
+              "examples": [
+                {
+                  "ko": "인터넷 화면에서 본 색상과 실제 색상이 너무 달라서 반품하기로 결심했어요.",
+                  "vi": "Màu sắc thực tế quá khác so với màu nhìn trên màn hình nên tôi đã quyết định trả lại hàng."
+                },
+                {
+                  "ko": "제품 상자를 뜯지 않은 상태여야만 반품 접수가 정상 처리됩니다.",
+                  "vi": "Sản phẩm phải còn nguyên đai nguyên kiện chưa bóc hộp thì mới được xử lý trả hàng bình thường."
+                }
+              ],
+              "syn": "물건을 물려주다",
+              "ant": ""
+            },
+            {
+              "ko": "낭비하다",
+              "hanja": "浪費 (Lãng Phí)",
+              "en": "to waste",
+              "vi": "lãng phí, hoang phí tiền của / thời gian",
+              "examples": [
+                {
+                  "ko": "비슷한 옷이 집에 여러 벌 있는데 또 사는 것은 명백한 돈 낭비입니다.",
+                  "vi": "Ở nhà đã có mấy bộ quần áo tương tự rồi mà lại mua thêm thì rõ ràng là lãng phí tiền bạc."
+                },
+                {
+                  "ko": "세일이라고 해서 불필요한 물건을 마구 사들이면 소중한 자원을 낭비하게 됩니다.",
+                  "vi": "Cứ thấy giảm giá là mua sắm vô tội vạ những thứ không cần thiết thì sẽ gây lãng phí tài nguyên quý giá."
+                }
+              ],
+              "syn": "허비하다, 탕진하다",
+              "ant": "절약하다 (tiết kiệm), 아끼다"
+            },
+            {
+              "ko": "아끼다",
+              "hanja": "Thuần Hàn",
+              "en": "to save, conserve",
+              "vi": "tiết kiệm, dành dụm, nâng niu gìn giữ",
+              "examples": [
+                {
+                  "ko": "다음 달에 이사를 가야 하니까 당분간 외식을 줄이고 돈을 아껴야 해요.",
+                  "vi": "Tháng sau phải chuyển nhà rồi nên tạm thời tôi phải bớt ăn ngoài và tiết kiệm tiền nong."
+                },
+                {
+                  "ko": "어릴 때부터 물건을 소중히 아껴 쓰는 습관을 기르는 것이 중요합니다.",
+                  "vi": "Việc rèn luyện thói quen biết nâng niu gìn giữ đồ đạc từ thuở ấu thơ là vô cùng quan trọng."
+                }
+              ],
+              "syn": "절약하다, 모으다",
+              "ant": "낭비하다, 헤프게 쓰다"
+            },
+            {
+              "ko": "충동구매",
+              "hanja": "衝動購買 (Xung Động Cấu Mãi)",
+              "en": "impulse purchase",
+              "vi": "mua sắm bốc đồng, mua theo cảm tính",
+              "examples": [
+                {
+                  "ko": "할인 문구에 현혹되어 계획에 없던 물건을 사는 충동구매를 조심해야 합니다.",
+                  "vi": "Phải cẩn thận trước những màn mua sắm bốc đồng ngoài kế hoạch chỉ vì bị mê hoặc bởi biển hiệu giảm giá."
+                },
+                {
+                  "ko": "쇼핑하러 가기 전에 꼭 필요한 물품 목록을 미리 메모해 가면 충동구매를 막을 수 있어요.",
+                  "vi": "Nếu ghi chép sẵn danh sách những thứ thực sự cần trước khi đi mua sắm, bạn sẽ ngăn được thói quen mua bốc đồng."
+                }
+              ],
+              "syn": "지름신 (tiếng lóng mua sắm)",
+              "ant": "계획 소비 (tiêu dùng có kế hoạch)"
+            },
+            {
+              "ko": "원피스",
+              "hanja": "Gốc tiếng Anh (One-piece)",
+              "en": "one-piece dress",
+              "vi": "váy liền thân, đầm",
+              "examples": [
+                {
+                  "ko": "친구 결혼식에 입고 갈 단정하고 우아한 원피스를 한 벌 장만했어요.",
+                  "vi": "Tôi đã sắm một chiếc đầm liền trang nhã và thanh lịch để mặc đi dự đám cưới bạn thân."
+                },
+                {
+                  "ko": "여름철에는 통풍이 잘되고 시원한 린넨 원피스가 제일 인기가 많아요.",
+                  "vi": "Vào mùa hè, những chiếc đầm vải lanh thoáng mát và thông thoáng khí luôn là món đồ ăn khách nhất."
+                }
+              ],
+              "syn": "드레스",
+              "ant": "투피스 (áo váy rời)"
+            },
+            {
+              "ko": "체크무늬",
+              "hanja": "Check + 무늬",
+              "en": "checkered pattern",
+              "vi": "họa tiết kẻ ca-rô",
+              "examples": [
+                {
+                  "ko": "캐주얼한 느낌을 주는 체크무늬 셔츠는 청바지와 아주 잘 어울려요.",
+                  "vi": "Những chiếc áo sơ mi họa tiết kẻ ca-rô mang phong cách trẻ trung năng động rất hợp khi mặc với quần bò."
+                },
+                {
+                  "ko": "가을이 되면 클래식한 체크무늬 코트가 유행하기 시작합니다.",
+                  "vi": "Mỗi độ thu về, những chiếc áo khoác họa tiết kẻ ca-rô cổ điển lại bắt đầu lên ngôi thành xu hướng."
+                }
+              ],
+              "syn": "격자무늬",
+              "ant": "민무늬 (vải trơn)"
+            },
+            {
+              "ko": "끈",
+              "hanja": "Thuần Hàn",
+              "en": "strap, string",
+              "vi": "quai xách, dây đeo, sợi dây",
+              "examples": [
+                {
+                  "ko": "가방 끈의 길이가 너무 짧아서 어깨에 멨을 때 몹시 불편했어요.",
+                  "vi": "Dây đeo của chiếc túi xách quá ngắn nên khi đeo lên vai tôi thấy vô cùng khó chịu."
+                },
+                {
+                  "ko": "운동화 끈이 풀리면 넘어질 수 있으니 단단하게 묶으세요.",
+                  "vi": "Dây giày thể thao mà tuột ra là dễ bị ngã lắm đấy nên bạn hãy buộc cho thật chặt vào nhé."
+                }
+              ],
+              "syn": "줄, 띠",
+              "ant": ""
+            },
+            {
+              "ko": "영수증",
+              "hanja": "領收證 (Lãnh Thu Chứng)",
+              "en": "receipt",
+              "vi": "hóa đơn, biên lai thu tiền",
+              "examples": [
+                {
+                  "ko": "물건을 교환하거나 환불받으려면 결제 당시 발급받은 영수증을 반드시 지참해야 합니다.",
+                  "vi": "Muốn đổi hoặc hoàn lại tiền sản phẩm, quý khách bắt buộc phải mang theo hóa đơn được cấp lúc thanh toán."
+                },
+                {
+                  "ko": "종이 영수증 대신 환경 보호를 위해 스마트폰 전자 영수증을 신청했어요.",
+                  "vi": "Thay vì lấy hóa đơn giấy, tôi đã đăng ký nhận hóa đơn điện tử trên điện thoại để bảo vệ môi trường."
+                }
+              ],
+              "syn": "계산서, 전표",
+              "ant": ""
+            },
+            {
+              "ko": "벌",
+              "hanja": "Thuần Hàn (Lượng từ)",
+              "en": "unit noun for clothes",
+              "vi": "bộ, chiếc (lượng từ dùng cho quần áo)",
+              "examples": [
+                {
+                  "ko": "면접을 볼 때 입을 정장 한 벌을 새로 맞추려고 백화점에 들렀습니다.",
+                  "vi": "Tôi đã ghé trung tâm thương mại để may đo một bộ âu phục mới chuẩn bị đi phỏng vấn xin việc."
+                },
+                {
+                  "ko": "옷장에 옷이 수십 벌이나 걸려 있는데도 막상 외출할 때 입을 옷이 없어요.",
+                  "vi": "Dù trong tủ treo đến cả mấy chục bộ quần áo nhưng cứ hễ chuẩn bị đi ra ngoài là lại thấy chẳng có gì để mặc."
+                }
+              ],
+              "syn": "착 (着)",
+              "ant": ""
+            }
+          ]
+        },
+        {
+          "category": "Đọc hiểu & Biểu hiện TOPIK II (읽고 쓰기 & 고급 확장)",
+          "words": [
+            {
+              "ko": "과소비하다",
+              "hanja": "過消費 (Quá Tiêu Phí)",
+              "en": "to overspend",
+              "vi": "tiêu dùng quá độ, vung tay quá trán",
+              "examples": [
+                {
+                  "ko": "소득 수준을 고려하지 않고 무분별하게 신용카드를 긁는 과소비는 빚을 부르게 됩니다.",
+                  "vi": "Thói quen tiêu xài quá độ quẹt thẻ tín dụng bừa bãi không màng mức thu nhập sẽ dẫn đến cảnh nợ nần."
+                },
+                {
+                  "ko": "물가가 가파르게 오르는 시기일수록 과소비를 줄이고 합리적으로 지출해야 합니다.",
+                  "vi": "Thời kỳ bão giá tăng vọt thì càng phải cắt giảm tiêu xài quá tay và chi tiêu sao cho hợp lý."
+                }
+              ],
+              "syn": "낭비하다, 헤프게 쓰다",
+              "ant": "절약하다, 알뜰하다"
+            },
+            {
+              "ko": "알뜰하다",
+              "hanja": "Thuần Hàn",
+              "en": "to be frugal, thrifty",
+              "vi": "tiết kiệm, vén khéo, chi tiêu thông minh",
+              "examples": [
+                {
+                  "ko": "할인 쿠폰과 포인트를 알뜰하게 챙겨서 생활비를 크게 절약했습니다.",
+                  "vi": "Nhờ chắt chiu tận dụng vén khéo các mã giảm giá và điểm thưởng tích lũy mà tôi đã tiết kiệm được khoản lớn chi phí sinh hoạt."
+                },
+                {
+                  "ko": "알뜰한 살림꾼들은 불필요한 지출을 철저히 막고 가계부를 꼼꼼히 적습니다.",
+                  "vi": "Những người nội trợ biết vén khéo luôn triệt để ngăn các khoản chi không cần thiết và ghi chép sổ chi tiêu cẩn thận."
+                }
+              ],
+              "syn": "검소하다, 알뜰살뜰하다",
+              "ant": "낭비가 심하다, 사치스럽다"
+            },
+            {
+              "ko": "합리적인 소비",
+              "hanja": "合理的 (Hợp Lý Đích) + 消費",
+              "en": "rational consumption",
+              "vi": "tiêu dùng hợp lý, mua sắm thông thái",
+              "examples": [
+                {
+                  "ko": "자신의 소득 범위 내에서 꼭 필요한 물건만을 선별해 구매하는 것이 합리적인 소비입니다.",
+                  "vi": "Việc chỉ chọn mua những món đồ thực sự cần thiết trong phạm vi thu nhập của bản thân chính là tiêu dùng hợp lý."
+                },
+                {
+                  "ko": "가격 대비 품질과 활용도를 꼼꼼히 따져 보는 것은 합리적인 소비 습관의 첫걸음입니다.",
+                  "vi": "So sánh cẩn thận chất lượng và tính ứng dụng tương xứng với giá tiền là bước đầu của thói quen tiêu dùng thông thái."
+                }
+              ],
+              "syn": "현명한 지출",
+              "ant": "충동구매, 과소비"
+            },
+            {
+              "ko": "가성비",
+              "hanja": "價性比 (Giá Tính Tỷ)",
+              "en": "cost-effectiveness",
+              "vi": "tỷ lệ chất lượng trên giá tiền (ngon-bổ-rẻ, p/p)",
+              "examples": [
+                {
+                  "ko": "이 노트북은 가격은 저렴하지만 성능이 뛰어나서 학생들 사이에서 가성비 최고로 꼽힙니다.",
+                  "vi": "Chiếc máy tính xách tay này giá cả rất phải chăng nhưng cấu hình mạnh mẽ nên được sinh viên tôn là số một về độ ngon-bổ-rẻ."
+                },
+                {
+                  "ko": "브랜드 네임보다는 가성비를 꼼꼼하게 따지는 실속파 소비자들이 늘고 있어요.",
+                  "vi": "Ngày càng có nhiều người tiêu dùng thông thái ưu tiên chọn đồ ngon-bổ-rẻ thay vì chạy theo tên tuổi thương hiệu."
+                }
+              ],
+              "syn": "가격 대비 성능",
+              "ant": ""
+            },
+            {
+              "ko": "배보다 배꼽이 더 크다",
+              "hanja": "Tục ngữ tiếng Hàn (속담)",
+              "en": "the belly button is bigger than the belly",
+              "vi": "Tiền gà quá tiền thóc / Phụ phí đắt hơn tiền gốc",
+              "examples": [
+                {
+                  "ko": "천 원짜리 물건 하나 사는데 배송비가 3천 원이라니 '배보다 배꼽이 더 크다'는 말이 딱 맞네요.",
+                  "vi": "Mua món đồ có một nghìn won mà tiền ship mất tận ba nghìn won thì đúng là cảnh 'tiền gà quá tiền thóc'."
+                },
+                {
+                  "ko": "수리 비용이 새 제품 가격보다 더 많이 나와서 배보다 배꼽이 더 큰 격이었어요.",
+                  "vi": "Chi phí sửa chữa thậm chí còn đắt hơn cả tiền mua máy mới, đúng thật là tiền gà quá tiền thóc."
+                }
+              ],
+              "syn": "주객전도 (Chủ khách điên đảo)",
+              "ant": ""
+            },
+            {
+              "ko": "싼 게 비지떡",
+              "hanja": "Tục ngữ tiếng Hàn (속담)",
+              "en": "you get what you pay for",
+              "vi": "Của rẻ là của ôi / Tiền nào của nấy",
+              "examples": [
+                {
+                  "ko": "길거리에서 싸다고 산 이어폰이 이틀 만에 고장 났어요. 역시 '싼 게 비지떡'인가 봐요.",
+                  "vi": "Chiếc tai nghe mua rẻ ngoài vỉa hè dùng có hai hôm đã tậm tịt hỏng, đúng là 'của rẻ là của ôi'."
+                },
+                {
+                  "ko": "너무 싼 물건만 고집하기보다는 오랫동안 튼튼하게 쓸 수 있는 질 좋은 제품을 골라야 합니다.",
+                  "vi": "Thay vì cứ khư khư ham đồ quá rẻ tiền, ta nên chọn sản phẩm chất lượng tốt để có thể sử dụng bền lâu."
+                }
+              ],
+              "syn": "싸구려 물건",
+              "ant": "값어치를 하다 (đáng đồng tiền bát gạo)"
+            },
+            {
+              "ko": "티끌 모아 태산",
+              "hanja": "Tục ngữ tiếng Hàn (속담)",
+              "en": "dust gathered makes a great mountain",
+              "vi": "Tích tiểu thành đại / Góp gió thành bão",
+              "examples": [
+                {
+                  "ko": "매일 커피 한 잔 값을 아껴 저축했더니 제법 큰돈이 모였어요. '티끌 모아 태산'입니다.",
+                  "vi": "Mỗi ngày bớt đi một ly cà phê để bỏ ống heo thế mà cũng gom được khoản tiền khá, đúng là 'tích tiểu thành đại'."
+                },
+                {
+                  "ko": "작은 푼돈이라도 가볍게 여기지 말고 알뜰하게 모으는 습관을 들이세요.",
+                  "vi": "Đừng xem nhẹ những đồng tiền lẻ mà hãy rèn thói quen tích cóp chắt chiu từng chút một."
+                }
+              ],
+              "syn": "적소성대 (積小成大)",
+              "ant": ""
+            },
+            {
+              "ko": "지갑을 열다",
+              "hanja": "Quán dụng ngữ (TOPIK)",
+              "en": "to open one's wallet",
+              "vi": "mở hầu bao, chi tiền, chịu rút tiền túi",
+              "examples": [
+                {
+                  "ko": "소비자들의 지갑을 열기 위해 기업들은 파격적인 할인 프로모션을 기획합니다.",
+                  "vi": "Để khiến người tiêu dùng chịu mở hầu bao, các doanh nghiệp đã lên kế hoạch cho những đợt khuyến mãi giảm giá chấn động."
+                },
+                {
+                  "ko": "불경기가 지속되면서 서민들이 꼭 필요한 생필품 외에는 지갑을 잘 열지 않아요.",
+                  "vi": "Khi kinh tế suy thoái kéo dài, người dân bình dân rất hiếm khi chịu rút hầu bao ngoại trừ những nhu yếu phẩm thực sự cấp thiết."
+                }
+              ],
+              "syn": "돈을 쓰다, 소비하다",
+              "ant": "지갑을 닫다 (thắt lưng buộc bụng)"
+            },
+            {
+              "ko": "주머니 사정이 가볍다",
+              "hanja": "Quán dụng ngữ (TOPIK)",
+              "en": "one's pockets are light",
+              "vi": "hầu bao eo hẹp, túi tiền cạn kiệt, cháy túi",
+              "examples": [
+                {
+                  "ko": "월말이라 주머니 사정이 가벼워져서 친구들과 비싼 식당에 가지 못했어요.",
+                  "vi": "Vì cuối tháng túi tiền đã cạn kiệt nên tôi không thể đi ăn nhà hàng sang trọng cùng bạn bè."
+                },
+                {
+                  "ko": "학생들의 가벼운 주머니 사정을 고려해 저렴하고 푸짐한 백반을 파는 식당이 인기입니다.",
+                  "vi": "Các quán ăn thấu hiểu túi tiền eo hẹp của sinh viên mà bán những suất cơm vừa rẻ vừa đầy đặn rất được ưa chuộng."
+                }
+              ],
+              "syn": "돈이 부족하다, 지갑이 얇다",
+              "ant": "주머니 사정이 넉넉하다"
+            },
+            {
+              "ko": "눈 깜짝할 사이에",
+              "hanja": "Quán dụng ngữ (TOPIK)",
+              "en": "in the blink of an eye",
+              "vi": "trong chớp mắt, thoắt một cái",
+              "examples": [
+                {
+                  "ko": "인기 아이돌의 한정판 굿즈가 판매 개시와 동시에 눈 깜짝할 사이에 매진되었습니다.",
+                  "vi": "Món đồ lưu niệm phiên bản giới hạn của thần tượng vừa mở bán là thoắt một cái đã hết veo trong chớp mắt."
+                },
+                {
+                  "ko": "월급날이 지나자마자 카드 대금이 빠져나가서 눈 깜짝할 사이에 잔고가 바닥났어요.",
+                  "vi": "Vừa qua ngày nhận lương là tiền thẻ trừ vèo một phát, tài khoản cạn sạch trong chớp mắt."
+                }
+              ],
+              "syn": "순식간에, 찰나에",
+              "ant": ""
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "d1",
+          "title": "Đoạn thoại 1: Mua tai nghe qua mạng & So sánh giá (1과 말하기)",
+          "situation": "Eva thấy Yangyang nét mặt vui vẻ rạng rỡ nên bắt chuyện. Yangyang khoe được chị gái cho tiền tiêu vặt dặn mua đồ cần thiết, và Yangyang định lên mạng so sánh giá để mua tai nghe yêu thích.",
+          "turns": [
+            {
+              "speaker": "에바",
+              "ko": "양양 씨, 얼굴이 아주 밝아 보여요. 무슨 좋은 일 있어요?",
+              "vi": "Yangyang ơi, trông nét mặt bạn rạng rỡ thế. Có chuyện gì vui à?"
+            },
+            {
+              "speaker": "양양",
+              "ko": "네! 누나가 한국에 와서 필요한 거 있으면 사라고 하면서 넉넉하게 용돈을 줬어요.",
+              "vi": "Vâng! Chị gái bảo em sang Hàn Quốc nếu có thứ gì cần thì cứ mua đi và cho em một khoản tiền tiêu vặt xông xênh."
+            },
+            {
+              "speaker": "에바",
+              "ko": "우와, 정말 좋겠어요! 그런데 그 돈으로 뭘 제일 사고 싶어요?",
+              "vi": "Oa, thích thế còn gì bằng! Mà với số tiền đó em muốn mua món gì nhất nào?"
+            },
+            {
+              "speaker": "양양",
+              "ko": "무선 이어폰 사려고요.",
+              "vi": "Em định mua tai nghe không dây ạ."
+            },
+            {
+              "speaker": "에바",
+              "ko": "이어폰요? 기존에 쓰던 게 고장 났어요?",
+              "vi": "Tai nghe á? Cái cũ em đang dùng bị hỏng rồi à?"
+            },
+            {
+              "speaker": "양양",
+              "ko": "네. 그리고 제가 노이즈 캔슬링 기능이 있는 이어폰을 얼마나 사고 싶었는데요! 인터넷 쇼핑몰에서 가격을 꼼꼼히 비교해 보고 살 거예요.",
+              "vi": "Vâng ạ. Với cả em ao ước có một chiếc tai nghe chống ồn biết bao nhiêu! Em sẽ lên các trang thương mại điện tử so sánh giá thật kỹ rồi mới chốt mua."
+            },
+            {
+              "speaker": "에바",
+              "ko": "좋은 생각이에요. 가격만 비교하지 말고 결제하기 전에 다른 구매자들의 상품평도 꼭 읽어 보면 좋아요.",
+              "vi": "Ý kiến hay đấy. Cơ mà đừng chỉ so sánh giá không thôi, trước khi thanh toán em nhớ đọc kỹ cả đánh giá của những người mua trước nữa nhé."
+            }
+          ],
+          "notes": "Cấu trúc '얼마나 사고 싶었는데요' diễn tả khát khao mãnh liệt trong quá khứ một cách đầy biểu cảm.",
+          "comprehensionQuiz": [
+            {
+              "question": "양양이 용돈으로 사고 싶어 하는 물건은 무엇입니까?",
+              "options": [
+                "이어폰",
+                "노트북",
+                "가방",
+                "원피스"
+              ],
+              "correct": 0,
+              "explanation": "양양은 '무선 이어폰 사려고요'라고 명확히 대답했습니다."
+            },
+            {
+              "question": "에바가 양양에게 상품을 구매하기 전에 권한 조언은 무엇입니까?",
+              "options": [
+                "구매하기 전에 상품평을 꼼꼼히 읽어 보라.",
+                "백화점에 직접 가서 정가로 구매하라.",
+                "돈을 쓰지 말고 은행에 전부 저축하라.",
+                "누나에게 먼저 허락을 다시 받아라."
+              ],
+              "correct": 0,
+              "explanation": "에바는 '가격만 비교하지 말고 결제하기 전에 상품평도 꼭 읽어 보면 좋아요'라고 조언했습니다."
+            }
+          ]
+        },
+        {
+          "id": "d2",
+          "title": "Đoạn thoại 2: Ngắm váy trên tivi & Lời khuyên chống mua sắm bốc đồng (2과 말하기)",
+          "situation": "Jiwoo và Lauren cùng xem chương trình thời trang trên tivi trong phòng khách. Jiwoo định mua thêm chiếc đầm mới nhưng Lauren đã can ngăn và đưa ra lời khuyên thiết thực để tiết kiệm tiền chuyển nhà.",
+          "turns": [
+            {
+              "speaker": "지우",
+              "ko": "로렌, 저 화면에 나오는 원피스 어때? 디자인이 참 세련됐다! 하나 살까?",
+              "vi": "Lauren ơi, chiếc đầm liền chiếu trên màn hình kia cậu thấy thế nào? Thiết kế thanh lịch quá chừng! Hay mình mua một chiếc nhỉ?"
+            },
+            {
+              "speaker": "로렌",
+              "ko": "와, 정말 예쁘다! 색감도 아주 화사하고. 그런데 너 저런 체크무늬 디자인 이미 있지 않아?",
+              "vi": "Oa, đẹp thật đấy! Màu sắc cũng tươi tắn nữa. Cơ mà chẳng phải cậu đã có chiếc đầm họa tiết kẻ ca-rô như thế rồi sao?"
+            },
+            {
+              "speaker": "지우",
+              "ko": "응, 비슷한 게 있긴 하지만 까만색밖에 없어. 저건 밝은 베이지색이잖아.",
+              "vi": "Ừ, mình có chiếc tương tự nhưng chỉ có mỗi màu đen thôi. Chiếc kia là màu be sáng mà."
+            },
+            {
+              "speaker": "로렌",
+              "ko": "그래도 이미 비슷한 옷이 있는데 또 사는 건 낭비인 것 같아. 옷장에 옷이 가득하잖아.",
+              "vi": "Nhưng mà đã có đồ tương tự rồi mà lại mua tiếp thì lãng phí lắm. Tủ quần áo của cậu đã chật ních rồi mà."
+            },
+            {
+              "speaker": "지우",
+              "ko": "듣고 보니 그렇네. 다음 달에 큰 원룸으로 이사해야 하니까 돈을 좀 아끼는 게 좋겠지?",
+              "vi": "Cậu nói nghe cũng có lý. Tháng sau mình phải chuyển sang căn phòng lớn hơn nên việc tiết kiệm tiền nong là đúng đắn nhỉ?"
+            },
+            {
+              "speaker": "로렌",
+              "ko": "응, 맞아! 이사하면 보증금에 가구까지 돈 쓸 일이 얼마나 많은데. 그러니까 충동구매 하지 마.",
+              "vi": "Ừ, đúng thế đấy! Chuyển nhà phát sinh bao nhiêu khoản từ tiền cọc đến sắm sửa đồ đạc, tốn kém biết bao nhiêu. Thế nên đừng có mua sắm bốc đồng theo cảm tính nhé."
+            }
+          ],
+          "notes": "Lauren sử dụng cụm '돈 쓸 일이 얼마나 많은데' kết hợp '-는데' để cảnh báo một thực tế tốn kém hiển nhiên, khuyên bạn không nên '충동구매' (mua sắm bốc đồng).",
+          "comprehensionQuiz": [
+            {
+              "question": "로렌이 지우의 원피스 구매를 반대한 주된 이유는 무엇입니까?",
+              "options": [
+                "이미 비슷한 옷이 있고 다음 달에 이사해야 해서",
+                "원피스의 색깔이 지우에게 전혀 어울리지 않아서",
+                "옷의 가격이 백만 원이 넘을 정도로 너무 비싸서",
+                "해당 쇼핑몰의 배송 기간이 너무 오래 걸려서"
+              ],
+              "correct": 0,
+              "explanation": "로렌은 비슷한 디자인이 이미 있고 다음 달 이사할 때 돈 쓸 일이 많으므로 낭비이자 충동구매라고 말했습니다."
+            },
+            {
+              "question": "지우가 가지고 있는 옷의 색상은 무엇입니까?",
+              "options": [
+                "까만색밖에 없다.",
+                "하얀색과 베이지색이 있다.",
+                "체크무늬가 전혀 없다.",
+                "밝은 분홍색만 있다."
+              ],
+              "correct": 0,
+              "explanation": "지우는 '비슷한 게 있긴 하지만 까만색밖에 없어'라고 말했습니다."
+            }
+          ]
+        }
+      ],
+      "speaking": {
+        "title": "쇼핑 습관 조언하기 & 충동구매 방지하기",
+        "topic": "Đưa ra lời khuyên về thói quen mua sắm thông thái và ngăn chặn hành vi mua sắm bốc đồng",
+        "prompt": "Hãy tưởng tượng bạn của bạn đang chuẩn bị mua một món đồ đắt tiền (quần áo, điện thoại, máy tính) theo cảm tính chỉ vì thấy đang giảm giá. Bạn hãy đưa ra lời khuyên giúp bạn mình cân nhắc kỹ lưỡng, sử dụng các cấu trúc: 'V-(으)라고 하다 / 하지 말라고 하다', '얼마나 A/V-(으)ㄴ/는데요', và 'N밖에'.",
+        "guide": [
+          "Bước 1: Nêu tình huống người bạn đang bị lôi cuốn bởi giảm giá hoặc vẻ bề ngoài (세일 문구에 현혹되다).",
+          "Bước 2: Sử dụng '얼마나 -는데요' để nhắc nhở việc kiếm tiền và chi tiêu vất vả, khó khăn biết bao.",
+          "Bước 3: Dùng 'N밖에 없다' để chỉ ra tài chính hiện tại còn hạn hẹp hoặc đồ ở nhà vẫn còn dùng tốt.",
+          "Bước 4: Sử dụng '-지 말라고 하다' để đúc kết lời khuyên chân thành ngăn bạn mua sắm bốc đồng (충동구매를 하지 말라고 조언하다)."
+        ],
+        "sample": "친구야, 저 가방이 50% 세일 중이라서 눈길이 가는 건 충분히 이해해. 디자인도 얼마나 세련됐는데! 하지만 너 지난달에도 비슷한 크기의 가방을 샀잖아. 지금 네 통장 잔고를 확인해 봐. 이번 달 생활비가 10만 원밖에 안 남았어.\\n\\n부모님께서도 늘 계획에 없는 충동구매는 절대 하지 말라고 말씀하셨잖아. 돈을 모으는 게 얼마나 힘든데 그렇게 순간적인 기분으로 쓰면 안 돼. 일단 장바구니에 담아 두고 일주일 동안 꼭 필요한지 더 고민해 보자. 정말 필요하다면 다음 달에 사도 늦지 않아!"
+      },
+      "reading": {
+        "title": "1:1 상담 게시판: 반품 및 교환 문의 (Bảng tư vấn 1:1: Khiếu nại đổi trả hàng)",
+        "author": "Sách giáo trình I Love Korean 4 (Trang 56)",
+        "passage": "[1:1 상담 게시판]\n제목: 반품/교환 문의\n작성자: 아딜라 (adl0723@seoul.net)\n\n안녕하세요?\n지난 수요일에 이 쇼핑몰에서 가방을 주문했는데 오늘 낮에 택배로 받았습니다.\n그런데 막상 상자를 열어 보니 컴퓨터 화면에서 본 것보다 색깔이 훨씬 어둡습니다. 그리고 가방에 달린 어깨끈도 너무 짧아서 어깨에 메면 몹시 불편합니다. 그래서 다른 상품으로 교환하거나 반품하고 싶습니다.\n제가 평일에는 아르바이트와 수업 때문에 바빠서 주말밖에 시간이 없는데, 택배 기사님이 주말에 방문해서 물건을 가져가실 수 있나요?\n그리고 구매할 때 배송비를 냈는데, 반품할 때에도 배송비를 또 내야 하나요? 만약 반품 배송비를 내야 한다면 계좌이체 외에 카드로도 결제할 수 있는지 궁금합니다.\n반품하는 구체적인 절차와 방법을 알려 주세요.\n빠른 답변 부탁드립니다.",
+        "translation": "[Bảng tư vấn khách hàng 1:1]\nTiêu đề: Thắc mắc về việc đổi / trả sản phẩm\nNgười gửi: Adilah (adl0723@seoul.net)\n\nXin chào trung tâm chăm sóc khách hàng,\nVào thứ Tư tuần trước tôi có đặt mua một chiếc túi xách trên trang mua sắm của quý công ty và vừa nhận được bưu kiện vào trưa nay.\nThế nhưng khi mở hộp ra, màu sắc thực tế của chiếc túi lại tối hơn rất nhiều so với hình ảnh hiển thị trên màn hình máy tính. Thêm vào đó, phần dây quai gắn trên túi lại quá ngắn khiến cho việc đeo lên vai vô cùng bất tiện, khó chịu. Do vậy, tôi có nguyện vọng muốn đổi sang sản phẩm khác hoặc làm thủ tục gửi trả lại hàng.\nVào các ngày trong tuần tôi rất bận vì phải đi làm thêm và lên lớp nên tôi chỉ có thời gian rảnh vào mỗi dịp cuối tuần mà thôi. Liệu nhân viên bưu tá giao hàng có thể ghé qua lấy lại bưu phẩm vào cuối tuần được không?\nNgoài ra, lúc đặt mua tôi đã trả phí giao hàng rồi, vậy khi trả lại hàng tôi có phải chịu thêm tiền phí vận chuyển nữa không? Nếu bắt buộc phải nộp phí ship đổi trả thì ngoài chuyển khoản ngân hàng tôi có thể thanh toán bằng thẻ được không?\nRất mong quý công ty hướng dẫn chi tiết quy trình và cách thức hoàn trả sản phẩm.\nXin chân thành cảm ơn và mong sớm nhận được phản hồi.",
+        "vocabList": [
+          {
+            "ko": "1:1 상담 게시판",
+            "vi": "bảng tư vấn trực tuyến 1:1"
+          },
+          {
+            "ko": "반품/교환 문의",
+            "vi": "thắc mắc về việc đổi / trả hàng"
+          },
+          {
+            "ko": "화면에서 본 것보다",
+            "vi": "so với hình ảnh nhìn trên màn hình"
+          },
+          {
+            "ko": "색깔이 어둡다",
+            "vi": "màu sắc bị tối"
+          },
+          {
+            "ko": "어깨끈이 짧다",
+            "vi": "dây quai đeo vai bị ngắn"
+          },
+          {
+            "ko": "주말밖에 시간이 없다",
+            "vi": "chỉ có thời gian rảnh vào cuối tuần"
+          },
+          {
+            "ko": "택배 기사님",
+            "vi": "nhân viên bưu tá, tài xế giao hàng"
+          },
+          {
+            "ko": "반품 배송비",
+            "vi": "phí vận chuyển hoàn trả hàng"
+          },
+          {
+            "ko": "구체적인 절차",
+            "vi": "quy trình, thủ tục cụ thể"
+          },
+          {
+            "ko": "빠른 답변 부탁드립니다",
+            "vi": "kính mong sớm nhận được hồi âm"
+          }
+        ],
+        "quiz": [
+          {
+            "id": "rq1",
+            "question": "아딜라 씨가 1:1 상담 게시판에 이 글을 작성한 핵심 목적은 무엇입니까?",
+            "options": [
+              "주문한 가방의 색상과 끈 길이 문제로 반품/교환 방법을 문의하기 위해",
+              "가방 배송이 너무 늦어져서 배송 지연에 대해 항의하기 위해",
+              "추가로 신용카드를 발급받아 가방을 한 개 더 주문하기 위해",
+              "쇼핑몰의 우수 고객으로 선정되어 감사 인사를 전하기 위해"
+            ],
+            "correct": 0,
+            "explanation": "글쓴이는 화면에서 본 것보다 색상이 어둡고 어깨끈이 짧아 불편하다며 반품/교환 절차를 문의했습니다."
+          },
+          {
+            "id": "rq2",
+            "question": "본문의 내용과 일치하는 것은 무엇입니까?",
+            "options": [
+              "아딜라 씨는 평일에는 바빠서 주말에만 택배 수거를 희망한다.",
+              "아딜라 씨는 가방을 구매할 때 배송비를 전혀 내지 않았다.",
+              "가방의 실제 색상은 컴퓨터 화면에서 본 것보다 훨씬 밝았다.",
+              "아딜라 씨는 반품 배송비를 반드시 현금으로만 내겠다고 했다."
+            ],
+            "correct": 0,
+            "explanation": "아딜라는 '제가 평일에는 바빠서 주말밖에 시간이 없는데 주말에 가져가실 수 있나요?'라고 명시했습니다."
+          },
+          {
+            "id": "rq3",
+            "question": "아딜라 씨가 상품에 대해 불만을 느낀 두 가지 이유는 무엇입니까?",
+            "options": [
+              "색상이 화면보다 어둡고 어깨끈이 너무 짧아서",
+              "가방 크기가 너무 크고 지퍼가 고장 나서",
+              "가방에서 냄새가 나고 배송 상자가 찢어져서",
+              "가죽 재질이 마음에 안 들고 가격이 너무 비싸서"
+            ],
+            "correct": 0,
+            "explanation": "본문에 '화면에서 본 것보다 색깔이 어둡습니다'와 '끈도 너무 짧아서 어깨에 메면 불편합니다'라고 적혀 있습니다."
+          }
+        ]
+      },
+      "writing": {
+        "title": "쇼핑몰 반품/교환 요청서 작성하기 (Viết thư khiếu nại yêu cầu đổi trả hàng)",
+        "topic": "Đóng vai khách hàng viết bài đăng trên bảng tư vấn trực tuyến (1:1 게시판) để yêu cầu đổi hoặc trả lại một món đồ đã mua qua mạng do gặp lỗi hoặc không vừa ý",
+        "guide": [
+          "Tiêu đề & Lời chào: Nêu rõ mã đơn hàng hoặc tên sản phẩm kèm lời chào lịch sự (안녕하세요? 주문한 상품 교환/반품 문의드립니다).",
+          "Lý do: Miêu tả chi tiết tình trạng sản phẩm thực tế khác với hình ảnh trên mạng ra sao (dùng '화면에서 본 것과 달리...', '생각보다...').",
+          "Yêu cầu & Điều kiện: Nêu rõ muốn đổi lấy size/màu khác hay hoàn lại tiền, hỏi về chi phí vận chuyển (dùng 'N밖에', 'V-(으)려고 하다').",
+          "Kết thư: Lời cảm ơn và mong đợi phản hồi sớm (빠른 확인과 답변 부탁드립니다)."
+        ],
+        "frame": "[Tiêu đề]:\\n[주문번호: ______] 상품 교환 및 반품 신청합니다.\\n\\n[Lời chào & Thông tin đơn hàng]:\\n안녕하세요? 지난 [ 날짜 ]에 귀사 쇼핑몰에서 [ 상품명 ]을/를 주문하여 오늘 배송받은 고객입니다.\\n\\n[Lý do khiếu nại]:\\n포장을 뜯고 확인해 보니, 웹사이트 상세 페이지에서 본 것과 달리 [ __________________ ]. 사이즈도 너무 [ ______ ]어서 착용하기가 어렵습니다.\\n\\n[Yêu cầu giải quyết]:\\n따라서 동일한 디자인의 [ 다른 색상 / 한 치수 큰 사이즈 ]로 교환하거나 전액 환불받고 싶습니다. 제가 평일에는 직장 근무 때문에 [ ______ ]밖에 시간이 안 되는데 반품 수거가 언제쯤 가능한지요?\\n\\n[Kết bài]:\\n구체적인 반품 절차와 추가 배송비 결제 방법을 안내해 주시기 바랍니다. 빠른 답변 부탁드립니다. 감사합니다.",
+        "sample": "[주문번호: 20261129-8472] 신발 사이즈 교환 및 반품 문의드립니다.\\n\\n안녕하세요? 지난 금요일에 귀사 쇼핑몰에서 가을 신상품 스니커즈(240mm)를 주문하여 오늘 배송받은 구매자입니다.\\n\\n배송은 아주 빨라서 감사했습니다만, 막상 상자를 열어 신어 보니 발볼 부분이 생각보다 너무 좁아서 걸을 때 발가락이 몹시 아픕니다. 게다가 신발 옆면의 바느질 마감도 화면에서 보았던 것보다 깔끔하지 않아서 조금 실망스러웠습니다.\\n\\n디자인 자체는 마음에 들기 때문에 가능하다면 한 치수 더 큰 245mm 사이즈로 교환하고 싶습니다. 만약 245mm 재고가 품절이라면 전액 환불을 요청드립니다. 제가 낮에는 회사 근무 때문에 통화가 어렵고 저녁 7시 이후나 주말밖에 연락을 받을 수 없거든요.\\n\\n교환 시 발생하는 왕복 배송비 입금 계좌와 반품 택배 접수 절차를 문자로 자세히 안내해 주시면 감사하겠습니다. 담당자님의 빠른 확인과 답변 부탁드립니다. 감사합니다."
+      }
+    },
     "4": {
       "id": "4",
       "course": "ilk4",

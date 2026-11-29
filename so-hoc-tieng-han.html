@@ -4697,7 +4697,8 @@
     if (elements.btnCourseILK4) {
       elements.btnCourseILK4.onclick = () => {
         state.course = 'ilk4';
-        state.lessonId = '4';
+        const ilkLessons = (window.KOREAN_COURSES['ilk4'] && window.KOREAN_COURSES['ilk4'].lessons) || {};
+        state.lessonId = ilkLessons[state.lessonId] ? state.lessonId : (Object.keys(ilkLessons)[0] || '3');
         showLessonView();
         updateURL();
         renderApp();
