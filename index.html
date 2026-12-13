@@ -1340,6 +1340,250 @@
       color: #991b1b !important;
     }
 
+    /* ==========================================================================
+       ILK4 EXAM TEST MODULE (Pages 18, 24, 32, 59, 106)
+       ========================================================================== */
+    .ilk4test-hero {
+      background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 55%, #fce7f3 100%);
+      border: 1px solid #fda4af;
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+    }
+    .ilk4test-page-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .ilk4test-page-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      background: #ffffff;
+      border: 1px solid #fecdd3;
+      color: #9f1239;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .ilk4test-page-chip:hover {
+      background: #be123c;
+      color: #ffffff;
+      border-color: #be123c;
+      transform: translateY(-1px);
+    }
+    .ilk4test-shell {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    .ilk4test-mode-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-bottom: 1.5px solid #f1f5f9;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+    .ilk4test-mode-btn {
+      padding: 10px 18px;
+      border-radius: 12px;
+      border: 1.5px solid #e2e8f0;
+      background: #f8fafc;
+      color: #334155;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: all 0.18s;
+      font-family: inherit;
+    }
+    .ilk4test-mode-btn:hover {
+      border-color: #fb7185;
+      color: #be123c;
+      background: #fff1f2;
+    }
+    .ilk4test-mode-btn.active {
+      background: #e11d48;
+      border-color: #e11d48;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(225, 29, 72, 0.25);
+    }
+    .ilk4test-page-card {
+      border-radius: 14px;
+      border: 1.5px solid #e2e8f0;
+      padding: 20px 22px;
+      margin-bottom: 20px;
+      background: #ffffff;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+    .ilk4test-rule-box {
+      background: #f8fafc;
+      border-left: 4px solid #e11d48;
+      border-radius: 8px;
+      padding: 12px 15px;
+      margin: 12px 0;
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+    .ilk4test-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+    }
+    .ilk4test-filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .ilk4test-pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #475569;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+      font-family: inherit;
+    }
+    .ilk4test-pill.active {
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+    }
+    .ilk4test-q-card {
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      transition: border-color 0.2s;
+    }
+    .ilk4test-q-card.is-correct { border-color: #22c55e; background: #f0fdf4; }
+    .ilk4test-q-card.is-wrong { border-color: #ef4444; background: #fef2f2; }
+    .ilk4test-opt-btn {
+      width: 100%;
+      text-align: left;
+      padding: 11px 15px;
+      margin-bottom: 8px;
+      border-radius: 10px;
+      border: 1.5px solid #cbd5e1;
+      background: #ffffff;
+      color: #1e293b;
+      font-size: 0.94rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: all 0.15s;
+      font-family: inherit;
+    }
+    .ilk4test-opt-btn:hover:not(:disabled) {
+      border-color: #e11d48;
+      background: #fff1f2;
+    }
+    .ilk4test-opt-btn.selected {
+      border-color: #2563eb;
+      background: #eff6ff;
+      font-weight: 700;
+      color: #1d4ed8;
+    }
+    .ilk4test-opt-btn.correct {
+      border-color: #16a34a !important;
+      background: #dcfce7 !important;
+      color: #15803d !important;
+      font-weight: 700;
+    }
+    .ilk4test-opt-btn.wrong {
+      border-color: #ef4444 !important;
+      background: #fee2e2 !important;
+      color: #991b1b !important;
+      font-weight: 700;
+    }
+    .wr-blank-mark {
+      display: inline-block;
+      background: #fef3c7;
+      color: #b45309;
+      font-weight: 800;
+      padding: 1px 8px;
+      border-radius: 6px;
+      border: 1px dashed #f59e0b;
+    }
+    .ilk4test-wr-input {
+      flex: 1;
+      min-width: 220px;
+      padding: 10px 14px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .ilk4test-wr-input:focus {
+      border-color: #e11d48;
+      box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.12);
+    }
+    .ilk4test-scoreboard {
+      position: sticky;
+      top: 68px;
+      z-index: 20;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 12px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.18);
+    }
+    .ilk4test-fc-stage {
+      max-width: 560px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .ilk4test-fc-card {
+      min-height: 240px;
+      border-radius: 18px;
+      border: 2px solid #fda4af;
+      background: linear-gradient(180deg, #ffffff 0%, #fff1f2 100%);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(225, 29, 72, 0.1);
+      transition: transform 0.2s, box-shadow 0.2s;
+      user-select: none;
+    }
+    .ilk4test-fc-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(225, 29, 72, 0.16);
+    }
+    .ilk4test-fc-card.flipped {
+      background: linear-gradient(180deg, #f0fdf4 0%, #dcfce7 100%);
+      border-color: #86efac;
+    }
+
   </style>
 </head>
 <body>
@@ -1372,6 +1616,9 @@
         <button class="btn-pill active" id="btnCourse3B">Seoul 3B</button>
         <button class="btn-pill" id="btnCourseILK4" style="background:#fdf2f8; border-color:#f472b6; color:#9d174d; font-weight:700;">
           💖 I Love Korean 4
+        </button>
+        <button class="btn-pill" id="btnIlk4Test" style="background:#fff1f2; border-color:#fb7185; color:#be123c; font-weight:700;">
+          📝 Test ILK 4 (Tr. 18·24·32·59·106)
         </button>
         <button class="btn-pill" id="btnTopikTopics" style="background:#ecfdf5; border-color:#10b981; color:#065f46; font-weight:700;">
           🎯 Chuyên đề TOPIK
@@ -1749,6 +1996,47 @@
     <!-- Container of grammar cards -->
     <div id="allGrammarListContainer" style="display:flex; flex-direction:column; gap:20px;"></div>
   </div>
+
+  <!-- I Love Korean 4 Dedicated Exam Test Section (Pages 18, 24, 32, 59, 106) -->
+  <div id="ilk4TestSection" style="display:none;">
+    <section class="ilk4test-hero">
+      <span class="hero-badge" style="background:#e11d48;">I LOVE KOREAN 4 · MỤC ÔN THI LỚP TIẾNG HÀN</span>
+      <h1 style="color:#881337; margin-top:8px;">
+        <span>📝 Ôn luyện Kiểm tra (Trang 18 · 24 · 32 · 59 · 106)</span>
+      </h1>
+      <p style="color:#9f1239; font-size:0.95rem; margin-top:6px; line-height:1.55;">
+        Tổng hợp trọn vẹn lý thuyết, mẹo tránh bẫy, bài tập gốc trong sách <b>I Love Korean 4</b> và bộ đề thực chiến (Trắc nghiệm 25 câu + Tự luận gõ tiếng Hàn 18 câu + Flashcard 18 từ vựng).
+      </p>
+      <div class="ilk4test-page-chips">
+        <button class="ilk4test-page-chip" onclick="jumpToIlk4TestPage(18)">📘 Tr. 18: V-고 나서</button>
+        <button class="ilk4test-page-chip" onclick="jumpToIlk4TestPage(24)">📗 Tr. 24: A/V-기 때문에</button>
+        <button class="ilk4test-page-chip" onclick="jumpToIlk4TestPage(32)">📙 Tr. 32: -(으)냐고/-느냐고 하다</button>
+        <button class="ilk4test-page-chip" onclick="jumpToIlk4TestPage(59)">📕 Tr. 59: V-았/었어야 했는데</button>
+        <button class="ilk4test-page-chip" onclick="jumpToIlk4TestPage(106)">🏥 Tr. 106: 어휘 문병 (Y tế)</button>
+      </div>
+    </section>
+
+    <div class="ilk4test-shell">
+      <div class="ilk4test-mode-bar" id="ilk4TestModeBar">
+        <button class="ilk4test-mode-btn active" data-ilk4test-tab="summary">📚 1. Tóm tắt 5 Trang (Cấp tốc)</button>
+        <button class="ilk4test-mode-btn" data-ilk4test-tab="mc">🎯 2. Thi Trắc Nghiệm (25 câu)</button>
+        <button class="ilk4test-mode-btn" data-ilk4test-tab="writing">✍️ 3. Tự luận Điền câu (18 câu)</button>
+        <button class="ilk4test-mode-btn" data-ilk4test-tab="flashcard">🎴 4. Flashcard Từ vựng (18 từ)</button>
+      </div>
+
+      <!-- Panel 1: Summary -->
+      <div id="ilk4TestPanelSummary"></div>
+
+      <!-- Panel 2: Multiple Choice -->
+      <div id="ilk4TestPanelMc" style="display:none;"></div>
+
+      <!-- Panel 3: Writing / Fill-in-the-blank -->
+      <div id="ilk4TestPanelWriting" style="display:none;"></div>
+
+      <!-- Panel 4: Mini Flashcard -->
+      <div id="ilk4TestPanelFlashcard" style="display:none;"></div>
+    </div>
+  </div>
   </main>
 
 
@@ -1892,6 +2180,7 @@
   <!-- Load Data -->
   <script src="korean-data.js"></script>
   <script src="topik-data.js"></script>
+  <script src="ilk4-test-data.js"></script>
 
   <!-- Application Logic -->
   <script>
@@ -1902,6 +2191,22 @@
       activeTab: 'grammar',
       isAllGrammarView: false,
       isTopikView: false,
+      isIlk4TestView: false,
+      ilk4Test: {
+        subTab: 'summary',
+        mcFilter: 'all',
+        mcMode: 'practice', // 'practice' | 'exam'
+        mcAnswers: {},
+        mcSubmitted: false,
+        mcOnlyWrongIds: null,
+        mcCustomOrder: null,
+        wrFilter: 'all',
+        wrStatus: {},
+        fcIndex: 0,
+        fcFlipped: false,
+        fcReverse: false,
+        fcKnown: {}
+      },
       topikTopicId: 'topik_01',
       topikSubTab: 'overview',
       isMyNotesView: false,
@@ -1933,11 +2238,13 @@
       btnCourse3A: document.getElementById('btnCourse3A'),
       btnCourse3B: document.getElementById('btnCourse3B'),
       btnCourseILK4: document.getElementById('btnCourseILK4'),
+      btnIlk4Test: document.getElementById('btnIlk4Test'),
       btnAllGrammar: document.getElementById('btnAllGrammar'),
       btnTopikTopics: document.getElementById('btnTopikTopics'),
       btnMyNotes: document.getElementById('btnMyNotes'),
       notesCountBadge: document.getElementById('notesCountBadge'),
       lessonViewWrapper: document.getElementById('lessonViewWrapper'),
+      ilk4TestSection: document.getElementById('ilk4TestSection'),
       topikSection: document.getElementById('topikSection'),
       myNotesSection: document.getElementById('myNotesSection'),
       allGrammarSection: document.getElementById('allGrammarSection'),
@@ -2095,6 +2402,10 @@
       if (params.get('lesson')) state.lessonId = params.get('lesson');
       if (params.get('tab')) state.activeTab = params.get('tab');
       if (params.get('view') === 'grammar-hub') state.isAllGrammarView = true;
+      if (params.get('view') === 'ilk4-test') {
+        state.course = 'ilk4';
+        state.isIlk4TestView = true;
+      }
     }
 
     // Get current lesson data
@@ -2275,7 +2586,9 @@
       state.isAllGrammarView = false;
       state.isTopikView = false;
       state.isMyNotesView = false;
+      state.isIlk4TestView = false;
       elements.allGrammarSection.style.display = 'none';
+      if (elements.ilk4TestSection) elements.ilk4TestSection.style.display = 'none';
       if (elements.topikSection) elements.topikSection.style.display = 'none';
       if (elements.myNotesSection) elements.myNotesSection.style.display = 'none';
       elements.lessonViewWrapper.style.display = 'block';
@@ -2283,6 +2596,11 @@
       elements.btnAllGrammar.classList.remove('active');
       elements.btnAllGrammar.style.background = '#fef3c7';
       elements.btnAllGrammar.style.color = '#92400e';
+      if (elements.btnIlk4Test) {
+        elements.btnIlk4Test.classList.remove('active');
+        elements.btnIlk4Test.style.background = '#fff1f2';
+        elements.btnIlk4Test.style.color = '#be123c';
+      }
       if (elements.btnTopikTopics) {
         elements.btnTopikTopics.classList.remove('active');
         elements.btnTopikTopics.style.background = '#ecfdf5';
@@ -2308,12 +2626,62 @@
       }
     }
 
+    function showIlk4TestView(targetSubTab) {
+      stopSpeaking();
+      state.course = 'ilk4';
+      state.isAllGrammarView = false;
+      state.isTopikView = false;
+      state.isMyNotesView = false;
+      state.isIlk4TestView = true;
+      if (targetSubTab) state.ilk4Test.subTab = targetSubTab;
+
+      elements.lessonViewWrapper.style.display = 'none';
+      elements.allGrammarSection.style.display = 'none';
+      if (elements.topikSection) elements.topikSection.style.display = 'none';
+      if (elements.myNotesSection) elements.myNotesSection.style.display = 'none';
+      if (elements.ilk4TestSection) elements.ilk4TestSection.style.display = 'block';
+      elements.lessonTabsContainer.style.display = 'flex';
+
+      elements.btnCourse3A.classList.remove('active');
+      elements.btnCourse3B.classList.remove('active');
+      if (elements.btnCourseILK4) {
+        elements.btnCourseILK4.classList.add('active');
+        elements.btnCourseILK4.style.background = '#db2777';
+        elements.btnCourseILK4.style.color = '#ffffff';
+      }
+      if (elements.btnIlk4Test) {
+        elements.btnIlk4Test.classList.add('active');
+        elements.btnIlk4Test.style.background = '#e11d48';
+        elements.btnIlk4Test.style.color = '#ffffff';
+      }
+      elements.btnAllGrammar.classList.remove('active');
+      elements.btnAllGrammar.style.background = '#fef3c7';
+      elements.btnAllGrammar.style.color = '#92400e';
+      if (elements.btnTopikTopics) {
+        elements.btnTopikTopics.classList.remove('active');
+        elements.btnTopikTopics.style.background = '#ecfdf5';
+        elements.btnTopikTopics.style.color = '#065f46';
+      }
+      if (elements.btnMyNotes) {
+        elements.btnMyNotes.classList.remove('active');
+        elements.btnMyNotes.style.background = '#ede9fe';
+        elements.btnMyNotes.style.color = '#5b21b6';
+      }
+
+      renderLessonTabs();
+      renderIlk4TestView();
+      updateURL();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
     function showAllGrammarView() {
       stopSpeaking();
       state.isAllGrammarView = true;
       state.isTopikView = false;
       state.isMyNotesView = false;
+      state.isIlk4TestView = false;
       elements.lessonViewWrapper.style.display = 'none';
+      if (elements.ilk4TestSection) elements.ilk4TestSection.style.display = 'none';
       if (elements.topikSection) elements.topikSection.style.display = 'none';
       if (elements.myNotesSection) elements.myNotesSection.style.display = 'none';
       elements.allGrammarSection.style.display = 'block';
@@ -2328,6 +2696,11 @@
         elements.btnCourseILK4.classList.remove('active');
         elements.btnCourseILK4.style.background = '#fdf2f8';
         elements.btnCourseILK4.style.color = '#9d174d';
+      }
+      if (elements.btnIlk4Test) {
+        elements.btnIlk4Test.classList.remove('active');
+        elements.btnIlk4Test.style.background = '#fff1f2';
+        elements.btnIlk4Test.style.color = '#be123c';
       }
       if (elements.btnTopikTopics) {
         elements.btnTopikTopics.classList.remove('active');
@@ -2348,8 +2721,10 @@
       state.isAllGrammarView = false;
       state.isTopikView = true;
       state.isMyNotesView = false;
+      state.isIlk4TestView = false;
       elements.lessonViewWrapper.style.display = 'none';
       elements.allGrammarSection.style.display = 'none';
+      if (elements.ilk4TestSection) elements.ilk4TestSection.style.display = 'none';
       if (elements.myNotesSection) elements.myNotesSection.style.display = 'none';
       elements.topikSection.style.display = 'block';
       elements.lessonTabsContainer.style.display = 'none';
@@ -2364,6 +2739,11 @@
         elements.btnCourseILK4.classList.remove('active');
         elements.btnCourseILK4.style.background = '#fdf2f8';
         elements.btnCourseILK4.style.color = '#9d174d';
+      }
+      if (elements.btnIlk4Test) {
+        elements.btnIlk4Test.classList.remove('active');
+        elements.btnIlk4Test.style.background = '#fff1f2';
+        elements.btnIlk4Test.style.color = '#be123c';
       }
       elements.btnAllGrammar.classList.remove('active');
       elements.btnAllGrammar.style.background = '#fef3c7';
@@ -2383,8 +2763,10 @@
       state.isAllGrammarView = false;
       state.isTopikView = false;
       state.isMyNotesView = true;
+      state.isIlk4TestView = false;
       elements.lessonViewWrapper.style.display = 'none';
       elements.allGrammarSection.style.display = 'none';
+      if (elements.ilk4TestSection) elements.ilk4TestSection.style.display = 'none';
       if (elements.topikSection) elements.topikSection.style.display = 'none';
       elements.myNotesSection.style.display = 'block';
       elements.lessonTabsContainer.style.display = 'none';
@@ -2400,6 +2782,11 @@
         elements.btnCourseILK4.style.background = '#fdf2f8';
         elements.btnCourseILK4.style.color = '#9d174d';
       }
+      if (elements.btnIlk4Test) {
+        elements.btnIlk4Test.classList.remove('active');
+        elements.btnIlk4Test.style.background = '#fff1f2';
+        elements.btnIlk4Test.style.color = '#be123c';
+      }
       elements.btnAllGrammar.classList.remove('active');
       elements.btnAllGrammar.style.background = '#fef3c7';
       elements.btnAllGrammar.style.color = '#92400e';
@@ -2411,6 +2798,591 @@
 
       renderMyNotes();
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* ==========================================================================
+       ILK4 EXAM TEST MODULE LOGIC (Pages 18, 24, 32, 59, 106)
+       ========================================================================== */
+    function escapeJsStr(str) {
+      return String(str || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/\n/g, ' ');
+    }
+
+    function renderIlk4TestView() {
+      const data = window.ILK4_TEST_DATA;
+      if (!data) return;
+
+      const modeBar = document.getElementById('ilk4TestModeBar');
+      if (modeBar) {
+        modeBar.querySelectorAll('.ilk4test-mode-btn').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.ilk4testTab === state.ilk4Test.subTab);
+          btn.onclick = () => switchIlk4TestTab(btn.dataset.ilk4testTab);
+        });
+      }
+      switchIlk4TestTab(state.ilk4Test.subTab);
+    }
+
+    function switchIlk4TestTab(tabId) {
+      state.ilk4Test.subTab = tabId;
+      const modeBar = document.getElementById('ilk4TestModeBar');
+      if (modeBar) {
+        modeBar.querySelectorAll('.ilk4test-mode-btn').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.ilk4testTab === tabId);
+        });
+      }
+
+      const panelMap = {
+        summary: 'ilk4TestPanelSummary',
+        mc: 'ilk4TestPanelMc',
+        writing: 'ilk4TestPanelWriting',
+        flashcard: 'ilk4TestPanelFlashcard'
+      };
+      Object.keys(panelMap).forEach(k => {
+        const el = document.getElementById(panelMap[k]);
+        if (el) el.style.display = (k === tabId) ? 'block' : 'none';
+      });
+
+      if (tabId === 'summary') renderIlk4TestSummary();
+      else if (tabId === 'mc') renderIlk4TestMc();
+      else if (tabId === 'writing') renderIlk4TestWriting();
+      else if (tabId === 'flashcard') renderIlk4TestFlashcard();
+
+      setTimeout(applyStoredHighlightsToDOM, 60);
+    }
+
+    function jumpToIlk4TestPage(pageNum) {
+      if (state.ilk4Test.subTab === 'summary') {
+        const target = document.getElementById('ilk4PageCard_' + pageNum);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          target.style.boxShadow = '0 0 0 3px #fb7185';
+          setTimeout(() => { target.style.boxShadow = ''; }, 1400);
+        }
+      } else if (state.ilk4Test.subTab === 'mc') {
+        state.ilk4Test.mcFilter = String(pageNum);
+        state.ilk4Test.mcOnlyWrongIds = null;
+        renderIlk4TestMc();
+      } else if (state.ilk4Test.subTab === 'writing') {
+        state.ilk4Test.wrFilter = String(pageNum);
+        renderIlk4TestWriting();
+      } else {
+        switchIlk4TestTab('summary');
+        setTimeout(() => jumpToIlk4TestPage(pageNum), 80);
+      }
+    }
+
+    // --- PANEL 1: SUMMARY OF 5 PAGES ---
+    function renderIlk4TestSummary() {
+      const container = document.getElementById('ilk4TestPanelSummary');
+      const data = window.ILK4_TEST_DATA;
+      if (!container || !data) return;
+
+      container.innerHTML = data.studyPages.map(p => `
+        <div class="ilk4test-page-card" id="ilk4PageCard_${p.page}" style="border-color:${p.borderColor};">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:10px; margin-bottom:10px;">
+            <div>
+              <span style="display:inline-block; background:${p.badgeColor}; color:#fff; font-size:0.78rem; font-weight:800; padding:4px 11px; border-radius:999px; margin-bottom:6px;">
+                TRANG ${p.page} · ${p.unit}
+              </span>
+              <h3 style="margin:0; font-size:1.25rem; color:#0f172a; font-weight:800;">
+                ${p.titleKo}
+                <span style="font-size:0.95rem; font-weight:600; color:${p.badgeColor}; margin-left:6px;">— ${p.titleVi}</span>
+              </h3>
+            </div>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              <button class="btn-text-sm" onclick="state.ilk4Test.mcFilter='${p.page}'; state.ilk4Test.mcOnlyWrongIds=null; switchIlk4TestTab('mc');" style="background:${p.bgTint}; color:${p.badgeColor}; border-color:${p.borderColor};">🎯 Làm 5 câu Trắc nghiệm Tr.${p.page}</button>
+              <button class="btn-text-sm" onclick="state.ilk4Test.wrFilter='${p.page}'; switchIlk4TestTab('writing');" style="background:#f8fafc; color:#334155;">✍️ Luyện viết Tr.${p.page}</button>
+            </div>
+          </div>
+
+          <div class="ilk4test-rule-box" style="background:${p.bgTint}; border-left-color:${p.badgeColor};">
+            <div style="font-weight:700; color:#0f172a; margin-bottom:6px;">📌 Bản chất & Quy tắc ghi nhớ:</div>
+            <div style="color:#334155; margin-bottom:8px;">${p.coreRule}</div>
+            <ul style="margin:0; padding-left:18px; color:#1e293b; display:flex; flex-direction:column; gap:5px;">
+              ${p.conjugation.map(c => `<li><b>${c.label}:</b> ${c.value}</li>`).join('')}
+            </ul>
+          </div>
+
+          <!-- Dialogue in textbook -->
+          <div style="margin-top:14px;">
+            <div style="font-weight:700; color:#334155; font-size:0.92rem; margin-bottom:8px;">💬 Hội thoại mẫu trên trang ${p.page}:</div>
+            <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:12px 14px; display:flex; flex-direction:column; gap:8px;">
+              ${p.dialogue.map(d => `
+                <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:10px;">
+                  <div>
+                    <span style="display:inline-block; min-width:26px; font-weight:800; color:${p.badgeColor};">${d.speaker}:</span>
+                    <span style="font-weight:700; color:#0f172a; font-size:0.98rem;">${d.ko}</span>
+                    <div style="color:#64748b; font-size:0.86rem; padding-left:30px;">${d.vi}</div>
+                  </div>
+                  <button class="btn-audio" style="flex-shrink:0; width:28px; height:28px; font-size:0.8rem;" onclick="speakText('${escapeJsStr(d.ko)}')" title="Nghe phát âm">🔊</button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Textbook Exercises (Collapsible Answers) -->
+          <div style="margin-top:14px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:8px;">
+              <div style="font-weight:700; color:#334155; font-size:0.92rem;">🧩 Bài tập gốc trong sách (Tr. ${p.page}) — Bấm vào từng câu để tự kiểm tra đáp án:</div>
+              <button class="btn-text-sm" onclick="toggleAllIlk4ExAnswers(${p.page})">👁️ Ẩn/Hiện tất cả đáp án</button>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              ${p.bookExercises.map((ex, idx) => `
+                <div style="background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:10px 14px;">
+                  <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+                    <div style="font-size:0.92rem; color:#1e293b;">
+                      <span style="font-weight:800; color:${p.badgeColor}; margin-right:6px;">${ex.num}</span>
+                      <span>${ex.prompt}</span>
+                    </div>
+                    <button class="btn-text-sm" onclick="const el=document.getElementById('ilk4ExAns_${p.page}_${idx}'); el.style.display=el.style.display==='none'?'block':'none';">Xem đáp án</button>
+                  </div>
+                  <div id="ilk4ExAns_${p.page}_${idx}" class="ilk4-ex-ans-p${p.page}" style="display:none; margin-top:8px; padding-top:8px; border-top:1px dashed #cbd5e1;">
+                    <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+                      <div>
+                        <div style="font-weight:700; color:#15803d; font-size:0.96rem;">✅ ${ex.answer}</div>
+                        <div style="color:#475569; font-size:0.85rem; margin-top:2px;">${ex.vi}</div>
+                      </div>
+                      <button class="btn-audio" style="flex-shrink:0; width:26px; height:26px; font-size:0.75rem;" onclick="speakText('${escapeJsStr(ex.answer)}')" title="Nghe đáp án">🔊</button>
+                    </div>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Standard Examples -->
+          <div style="margin-top:14px;">
+            <div style="font-weight:700; color:#334155; font-size:0.92rem; margin-bottom:6px;">✨ Ví dụ chuẩn cần thuộc lòng:</div>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:8px;">
+              ${p.examples.map(ex => `
+                <div style="background:#fafafa; border:1px solid #e2e8f0; border-radius:9px; padding:10px 12px; display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">
+                  <div>
+                    <div style="font-weight:700; color:#0f172a; font-size:0.92rem;">${ex.ko}</div>
+                    <div style="color:#64748b; font-size:0.82rem; margin-top:3px;">${ex.vi}</div>
+                  </div>
+                  <button class="btn-audio" style="flex-shrink:0; width:24px; height:24px; font-size:0.7rem;" onclick="speakText('${escapeJsStr(ex.ko)}')">🔊</button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          ${p.newVocab && p.newVocab.length > 0 ? `
+            <div style="margin-top:14px; background:#fefce8; border:1px solid #fde047; border-radius:10px; padding:12px 14px;">
+              <div style="font-weight:700; color:#854d0e; font-size:0.9rem; margin-bottom:8px;">🔑 Từ mới trên trang ${p.page} (새 단어):</div>
+              <div style="display:flex; flex-wrap:wrap; gap:8px;">
+                ${p.newVocab.map(v => `
+                  <div style="background:#ffffff; border:1px solid #fde68a; border-radius:8px; padding:6px 10px; display:inline-flex; align-items:center; gap:7px; font-size:0.86rem;">
+                    <b style="color:#0f172a;">${v.ko}</b>
+                    <span style="color:#475569;">${v.vi}</span>
+                    <button class="btn-audio" style="width:22px; height:22px; font-size:0.65rem;" onclick="speakText('${escapeJsStr(v.ko)}')">🔊</button>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          ` : ''}
+        </div>
+      `).join('');
+    }
+
+    function toggleAllIlk4ExAnswers(pageNum) {
+      const nodes = document.querySelectorAll('.ilk4-ex-ans-p' + pageNum);
+      if (!nodes.length) return;
+      const anyHidden = Array.from(nodes).some(n => n.style.display === 'none');
+      nodes.forEach(n => { n.style.display = anyHidden ? 'block' : 'none'; });
+    }
+
+    // --- PANEL 2: MULTIPLE CHOICE (25 QUESTIONS) ---
+    function getFilteredIlk4McQuestions() {
+      const all = (window.ILK4_TEST_DATA && window.ILK4_TEST_DATA.mcQuestions) || [];
+      let list = state.ilk4Test.mcCustomOrder
+        ? state.ilk4Test.mcCustomOrder.map(id => all.find(q => q.id === id)).filter(Boolean)
+        : [...all];
+
+      if (state.ilk4Test.mcOnlyWrongIds) {
+        list = list.filter(q => state.ilk4Test.mcOnlyWrongIds.includes(q.id));
+      } else if (state.ilk4Test.mcFilter !== 'all') {
+        list = list.filter(q => String(q.page) === String(state.ilk4Test.mcFilter));
+      }
+      return list;
+    }
+
+    function renderIlk4TestMc() {
+      const container = document.getElementById('ilk4TestPanelMc');
+      if (!container || !window.ILK4_TEST_DATA) return;
+
+      const t = state.ilk4Test;
+      const questions = getFilteredIlk4McQuestions();
+      const answeredCount = questions.filter(q => t.mcAnswers[q.id] !== undefined).length;
+      const correctCount = questions.filter(q => t.mcAnswers[q.id] === q.correct).length;
+      const isExam = t.mcMode === 'exam';
+      const showResults = !isExam || t.mcSubmitted;
+
+      const filters = [
+        { id: 'all', label: 'Tất cả (25)' },
+        { id: '18', label: 'Tr. 18 (-고 나서)' },
+        { id: '24', label: 'Tr. 24 (-기 때문에)' },
+        { id: '32', label: 'Tr. 32 (-(으)냐고)' },
+        { id: '59', label: 'Tr. 59 (-았/었어야)' },
+        { id: '106', label: 'Tr. 106 (Y tế)' }
+      ];
+
+      let html = `
+        <div class="ilk4test-filter-bar">
+          <div class="ilk4test-filter-pills">
+            ${filters.map(f => `
+              <button class="ilk4test-pill ${(!t.mcOnlyWrongIds && t.mcFilter === f.id) ? 'active' : ''}"
+                onclick="setIlk4McFilter('${f.id}')">${f.label}</button>
+            `).join('')}
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+            <button class="btn-text-sm" onclick="toggleIlk4McMode()" style="font-weight:700; background:${isExam ? '#fef3c7' : '#eff6ff'}; color:${isExam ? '#92400e' : '#1d4ed8'};">
+              ${isExam ? '⏱️ Đang ở: Chế độ Thi thử (Nộp mới chấm)' : '⚡ Đang ở: Luyện tập (Chấm ngay)'}
+            </button>
+            <button class="btn-text-sm" onclick="shuffleIlk4Mc()">🔀 Trộn ngẫu nhiên</button>
+            <button class="btn-text-sm" onclick="resetIlk4Mc()">🔄 Làm lại</button>
+          </div>
+        </div>
+
+        <div class="ilk4test-scoreboard">
+          <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
+            <span style="font-weight:800; font-size:0.95rem;">
+              ${t.mcOnlyWrongIds ? '🔥 Đang ôn lại câu sai' : '📊 Tiến độ:'}
+              <span style="color:#fda4af;">${answeredCount}/${questions.length}</span> câu
+            </span>
+            ${showResults ? `
+              <span style="background:rgba(34,197,94,0.2); border:1px solid #4ade80; color:#86efac; padding:3px 10px; border-radius:999px; font-weight:700; font-size:0.86rem;">
+                ✅ Đúng: ${correctCount}/${questions.length} (${questions.length ? Math.round((correctCount / questions.length) * 100) : 0}%)
+              </span>
+            ` : `<span style="color:#cbd5e1; font-size:0.85rem;">Chọn hết các câu rồi bấm "Nộp bài chấm điểm" nhé!</span>`}
+          </div>
+          <div style="display:flex; gap:8px;">
+            ${isExam && !t.mcSubmitted ? `
+              <button class="btn-action" onclick="submitIlk4McExam()" style="background:#e11d48; padding:7px 16px; font-size:0.86rem;">✅ Nộp bài chấm điểm</button>
+            ` : ''}
+            ${showResults && answeredCount > 0 && correctCount < answeredCount ? `
+              <button class="btn-action" onclick="retryWrongIlk4Mc()" style="background:#f59e0b; padding:7px 14px; font-size:0.84rem;">🔥 Chỉ làm lại câu sai (${answeredCount - correctCount})</button>
+            ` : ''}
+          </div>
+        </div>
+      `;
+
+      if (questions.length === 0) {
+        html += `<div style="text-align:center; padding:30px; color:#64748b;">Không có câu hỏi nào trong bộ lọc hiện tại.</div>`;
+      } else {
+        const nums = ['①', '②', '③', '④'];
+        html += questions.map((q, idx) => {
+          const chosen = t.mcAnswers[q.id];
+          const isAnswered = chosen !== undefined;
+          const isGraded = isAnswered && showResults;
+          const isRight = isGraded && chosen === q.correct;
+          const cardCls = isGraded ? (isRight ? 'is-correct' : 'is-wrong') : '';
+
+          return `
+            <div class="ilk4test-q-card ${cardCls}" id="ilk4McCard_${q.id}">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; gap:8px; flex-wrap:wrap;">
+                <span style="background:#0f172a; color:#fff; font-size:0.78rem; font-weight:800; padding:3px 10px; border-radius:999px;">
+                  Câu ${idx + 1} · ${q.tag}
+                </span>
+                <button class="btn-audio" style="width:26px; height:26px; font-size:0.75rem;" onclick="speakText('${escapeJsStr(q.question.replace(/\(.*?\)/g, ' '))}')" title="Nghe câu hỏi">🔊</button>
+              </div>
+              <div style="font-size:1.02rem; font-weight:700; color:#0f172a; line-height:1.65; margin-bottom:14px; white-space:pre-line;">
+                ${q.question}
+              </div>
+              <div>
+                ${q.options.map((opt, oIdx) => {
+                  let btnCls = 'ilk4test-opt-btn';
+                  if (isGraded) {
+                    if (oIdx === q.correct) btnCls += ' correct';
+                    else if (oIdx === chosen) btnCls += ' wrong';
+                  } else if (chosen === oIdx) {
+                    btnCls += ' selected';
+                  }
+                  const disabledAttr = (isGraded && !isExam) || (isExam && t.mcSubmitted) ? 'disabled' : '';
+                  return `
+                    <button class="${btnCls}" ${disabledAttr} onclick="answerIlk4Mc('${q.id}', ${oIdx})">
+                      <span style="font-weight:800;">${nums[oIdx] || (oIdx + 1) + '.'}</span>
+                      <span>${opt}</span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+              ${isGraded ? `
+                <div style="margin-top:12px; padding:12px 14px; border-radius:10px; background:${isRight ? '#dcfce7' : '#fee2e2'}; border:1px solid ${isRight ? '#86efac' : '#fca5a5'}; color:${isRight ? '#166534' : '#991b1b'}; font-size:0.9rem; line-height:1.55;">
+                  <div style="font-weight:800; margin-bottom:4px;">${isRight ? '✅ Chính xác!' : '❌ Chưa chính xác — Đáp án đúng: ' + nums[q.correct] + ' ' + q.options[q.correct]}</div>
+                  <div>${q.explanation}</div>
+                </div>
+              ` : ''}
+            </div>
+          `;
+        }).join('');
+      }
+
+      container.innerHTML = html;
+    }
+
+    function setIlk4McFilter(filterId) {
+      state.ilk4Test.mcFilter = filterId;
+      state.ilk4Test.mcOnlyWrongIds = null;
+      renderIlk4TestMc();
+    }
+
+    function toggleIlk4McMode() {
+      state.ilk4Test.mcMode = (state.ilk4Test.mcMode === 'practice') ? 'exam' : 'practice';
+      state.ilk4Test.mcAnswers = {};
+      state.ilk4Test.mcSubmitted = false;
+      state.ilk4Test.mcOnlyWrongIds = null;
+      renderIlk4TestMc();
+    }
+
+    function shuffleIlk4Mc() {
+      const all = (window.ILK4_TEST_DATA && window.ILK4_TEST_DATA.mcQuestions) || [];
+      const ids = all.map(q => q.id);
+      for (let i = ids.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [ids[i], ids[j]] = [ids[j], ids[i]];
+      }
+      state.ilk4Test.mcCustomOrder = ids;
+      state.ilk4Test.mcAnswers = {};
+      state.ilk4Test.mcSubmitted = false;
+      state.ilk4Test.mcOnlyWrongIds = null;
+      renderIlk4TestMc();
+      showToast('🔀 Đã trộn ngẫu nhiên thứ tự 25 câu trắc nghiệm!');
+    }
+
+    function resetIlk4Mc() {
+      state.ilk4Test.mcAnswers = {};
+      state.ilk4Test.mcSubmitted = false;
+      state.ilk4Test.mcOnlyWrongIds = null;
+      renderIlk4TestMc();
+    }
+
+    function answerIlk4Mc(qId, optIdx) {
+      state.ilk4Test.mcAnswers[qId] = optIdx;
+      renderIlk4TestMc();
+    }
+
+    function submitIlk4McExam() {
+      state.ilk4Test.mcSubmitted = true;
+      renderIlk4TestMc();
+      window.scrollTo({ top: 180, behavior: 'smooth' });
+    }
+
+    function retryWrongIlk4Mc() {
+      const questions = getFilteredIlk4McQuestions();
+      const wrongIds = questions.filter(q => state.ilk4Test.mcAnswers[q.id] !== undefined && state.ilk4Test.mcAnswers[q.id] !== q.correct).map(q => q.id);
+      if (!wrongIds.length) return;
+      wrongIds.forEach(id => { delete state.ilk4Test.mcAnswers[id]; });
+      state.ilk4Test.mcOnlyWrongIds = wrongIds;
+      state.ilk4Test.mcSubmitted = false;
+      renderIlk4TestMc();
+    }
+
+    // --- PANEL 3: WRITING / FILL-IN-THE-BLANK (18 QUESTIONS) ---
+    function normalizeKoreanInput(str) {
+      return String(str || '')
+        .trim()
+        .replace(/[.?!~…·,]/g, '')
+        .replace(/\s+/g, ' ');
+    }
+
+    function renderIlk4TestWriting() {
+      const container = document.getElementById('ilk4TestPanelWriting');
+      if (!container || !window.ILK4_TEST_DATA) return;
+
+      const t = state.ilk4Test;
+      const all = window.ILK4_TEST_DATA.writingQuestions || [];
+      const list = (t.wrFilter === 'all') ? all : all.filter(q => String(q.page) === String(t.wrFilter));
+      const solvedCount = list.filter(q => t.wrStatus[q.id] && t.wrStatus[q.id].correct).length;
+
+      const filters = [
+        { id: 'all', label: 'Tất cả (18)' },
+        { id: '18', label: 'Tr. 18 (3)' },
+        { id: '24', label: 'Tr. 24 (4)' },
+        { id: '32', label: 'Tr. 32 (5)' },
+        { id: '59', label: 'Tr. 59 (3)' },
+        { id: '106', label: 'Tr. 106 (3)' }
+      ];
+
+      container.innerHTML = `
+        <div class="ilk4test-filter-bar">
+          <div class="ilk4test-filter-pills">
+            ${filters.map(f => `
+              <button class="ilk4test-pill ${t.wrFilter === f.id ? 'active' : ''}"
+                onclick="state.ilk4Test.wrFilter='${f.id}'; renderIlk4TestWriting();">${f.label}</button>
+            `).join('')}
+          </div>
+          <div style="display:flex; align-items:center; gap:10px;">
+            <span style="font-weight:700; color:#15803d; font-size:0.88rem;">✅ Đúng: ${solvedCount}/${list.length}</span>
+            <button class="btn-text-sm" onclick="state.ilk4Test.wrStatus={}; renderIlk4TestWriting();">🔄 Xóa làm lại</button>
+          </div>
+        </div>
+
+        <div style="background:#eff6ff; border:1px solid #bfdbfe; border-radius:10px; padding:11px 15px; margin-bottom:16px; font-size:0.88rem; color:#1e40af;">
+          💡 <b>Mẹo luyện thi viết:</b> Gõ chính xác phần còn thiếu bằng tiếng Hàn rồi nhấn <b>Enter</b> hoặc bấm <b>Kiểm tra</b>. Hệ thống tự động bỏ qua dấu câu thừa và hỗ trợ nút <b>Gợi ý</b> khi bạn cần nhớ lại quy tắc chia!
+        </div>
+
+        ${list.map((q, idx) => {
+          const st = t.wrStatus[q.id] || {};
+          const cardCls = st.checked ? (st.correct ? 'is-correct' : 'is-wrong') : '';
+          return `
+            <div class="ilk4test-q-card ${cardCls}">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:8px;">
+                <span style="background:#7c3aed; color:#fff; font-size:0.78rem; font-weight:800; padding:3px 10px; border-radius:999px;">
+                  Bài ${idx + 1} · ${q.tag}
+                </span>
+                <div style="display:flex; gap:6px;">
+                  <button class="btn-text-sm" onclick="toggleIlk4WrHint('${q.id}')">💡 Gợi ý</button>
+                  <button class="btn-text-sm" onclick="revealIlk4WrAnswer('${q.id}')">👁️ Đáp án</button>
+                </div>
+              </div>
+              <div style="font-size:0.88rem; color:#475569; font-weight:600; margin-bottom:8px;">${q.instruction}</div>
+              <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:12px 15px; font-size:1.02rem; font-weight:700; color:#0f172a; line-height:1.75; margin-bottom:12px;">
+                ${q.promptHtml}
+              </div>
+              <div id="ilk4WrHint_${q.id}" style="display:${st.showHint ? 'block' : 'none'}; background:#fefce8; border:1px solid #fde047; color:#854d0e; border-radius:8px; padding:8px 12px; font-size:0.86rem; margin-bottom:10px;">
+                💡 <b>Gợi ý:</b> ${q.hint}
+              </div>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <input type="text" class="ilk4test-wr-input" id="ilk4WrInput_${q.id}"
+                  placeholder="Gõ đáp án tiếng Hàn vào đây..."
+                  value="${(st.value || '').replace(/"/g, '&quot;')}"
+                  onkeydown="if(event.key==='Enter'){ checkIlk4Wr('${q.id}'); }" />
+                <button class="btn-action" style="background:#e11d48; padding:10px 18px;" onclick="checkIlk4Wr('${q.id}')">Kiểm tra</button>
+              </div>
+              ${st.checked || st.revealed ? `
+                <div style="margin-top:12px; padding:11px 14px; border-radius:10px; background:${st.correct ? '#dcfce7' : (st.revealed && !st.checked ? '#f0f9ff' : '#fee2e2')}; border:1px solid ${st.correct ? '#86efac' : (st.revealed && !st.checked ? '#bae6fd' : '#fca5a5')}; color:${st.correct ? '#166534' : (st.revealed && !st.checked ? '#075985' : '#991b1b')}; font-size:0.9rem;">
+                  <div style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
+                    <div>
+                      <div style="font-weight:800;">
+                        ${st.correct ? '✅ Tuyệt vời! Chính xác 100%.' : (st.checked ? '❌ Chưa khớp — Đáp án chuẩn: ' + q.displayAnswer : '👁️ Đáp án chuẩn: ' + q.displayAnswer)}
+                      </div>
+                      <div style="margin-top:5px; font-weight:700; color:#0f172a;">📌 Câu hoàn chỉnh: ${q.fullSentence}</div>
+                      <div style="color:#475569; font-size:0.84rem; margin-top:2px;">🇻🇳 ${q.vi}</div>
+                    </div>
+                    <button class="btn-audio" style="flex-shrink:0; width:30px; height:30px;" onclick="speakText('${escapeJsStr(q.fullSentence)}')" title="Nghe câu hoàn chỉnh">🔊</button>
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+          `;
+        }).join('')}
+      `;
+    }
+
+    function checkIlk4Wr(qId) {
+      const q = (window.ILK4_TEST_DATA.writingQuestions || []).find(item => item.id === qId);
+      const inputEl = document.getElementById('ilk4WrInput_' + qId);
+      if (!q || !inputEl) return;
+      const val = inputEl.value;
+      const norm = normalizeKoreanInput(val);
+      const normNoSpace = norm.replace(/\s+/g, '');
+      const isOk = q.accepted.some(ans => {
+        const na = normalizeKoreanInput(ans);
+        return na === norm || na.replace(/\s+/g, '') === normNoSpace;
+      });
+      state.ilk4Test.wrStatus[qId] = {
+        ...(state.ilk4Test.wrStatus[qId] || {}),
+        value: val,
+        checked: true,
+        correct: isOk
+      };
+      renderIlk4TestWriting();
+    }
+
+    function toggleIlk4WrHint(qId) {
+      const cur = state.ilk4Test.wrStatus[qId] || {};
+      const inputEl = document.getElementById('ilk4WrInput_' + qId);
+      state.ilk4Test.wrStatus[qId] = {
+        ...cur,
+        value: inputEl ? inputEl.value : (cur.value || ''),
+        showHint: !cur.showHint
+      };
+      renderIlk4TestWriting();
+    }
+
+    function revealIlk4WrAnswer(qId) {
+      const cur = state.ilk4Test.wrStatus[qId] || {};
+      const inputEl = document.getElementById('ilk4WrInput_' + qId);
+      state.ilk4Test.wrStatus[qId] = {
+        ...cur,
+        value: inputEl ? inputEl.value : (cur.value || ''),
+        revealed: true
+      };
+      renderIlk4TestWriting();
+    }
+
+    // --- PANEL 4: MINI FLASHCARD (18 VOCAB ITEMS) ---
+    function renderIlk4TestFlashcard() {
+      const container = document.getElementById('ilk4TestPanelFlashcard');
+      if (!container || !window.ILK4_TEST_DATA) return;
+
+      const list = window.ILK4_TEST_DATA.flashcards || [];
+      const t = state.ilk4Test;
+      if (t.fcIndex >= list.length) t.fcIndex = 0;
+      if (t.fcIndex < 0) t.fcIndex = list.length - 1;
+
+      const card = list[t.fcIndex];
+      const knownCount = Object.values(t.fcKnown).filter(Boolean).length;
+      const isKnown = !!t.fcKnown[card.ko];
+
+      const frontMain = t.fcReverse ? card.vi : card.ko;
+      const frontSub = t.fcReverse ? 'Hãy nhớ từ tiếng Hàn tương ứng...' : (card.en + ' · Bấm vào thẻ để xem nghĩa');
+      const backMain = t.fcReverse ? card.ko : card.vi;
+
+      container.innerHTML = `
+        <div class="ilk4test-fc-stage">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+            <span style="font-weight:800; color:#334155;">Thẻ ${t.fcIndex + 1} / ${list.length} · <span style="color:#16a34a;">Đã thuộc: ${knownCount}/${list.length}</span></span>
+            <div style="display:flex; gap:8px;">
+              <button class="btn-text-sm" onclick="state.ilk4Test.fcReverse=!state.ilk4Test.fcReverse; state.ilk4Test.fcFlipped=false; renderIlk4TestFlashcard();">
+                🔄 Chiều: ${t.fcReverse ? 'Việt ➔ Hàn' : 'Hàn ➔ Việt'}
+              </button>
+              <button class="btn-text-sm" onclick="speakText('${escapeJsStr(card.ko)}')">🔊 Nghe từ</button>
+            </div>
+          </div>
+
+          <div class="ilk4test-fc-card ${t.fcFlipped ? 'flipped' : ''}" onclick="state.ilk4Test.fcFlipped=!state.ilk4Test.fcFlipped; renderIlk4TestFlashcard();">
+            <span style="background:${t.fcFlipped ? '#16a34a' : '#e11d48'}; color:#fff; font-size:0.76rem; font-weight:800; padding:3px 10px; border-radius:999px; margin-bottom:14px;">
+              ${card.page} ${isKnown ? '· ✅ Đã thuộc' : ''}
+            </span>
+            ${!t.fcFlipped ? `
+              <div style="font-size:${t.fcReverse ? '1.35rem' : '1.9rem'}; font-weight:800; color:#0f172a; line-height:1.4;">${frontMain}</div>
+              <div style="margin-top:10px; font-size:0.88rem; color:#64748b;">${frontSub}</div>
+            ` : `
+              <div style="font-size:${t.fcReverse ? '1.85rem' : '1.35rem'}; font-weight:800; color:#15803d; line-height:1.4;">${backMain}</div>
+              <div style="margin-top:8px; font-size:0.9rem; color:#475569; font-style:italic;">(${card.en})</div>
+              <div style="margin-top:14px; background:#ffffff; border:1px solid #bbf7d0; border-radius:10px; padding:10px 14px; font-size:0.92rem; color:#1e293b; width:100%;">
+                💬 <b>Ví dụ:</b> ${card.example}
+                <button class="btn-audio" style="width:24px; height:24px; font-size:0.7rem; margin-left:6px; vertical-align:middle;" onclick="event.stopPropagation(); speakText('${escapeJsStr(card.example)}')">🔊</button>
+              </div>
+            `}
+          </div>
+
+          <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:18px;">
+            <button class="btn-text-sm" style="padding:9px 16px; font-weight:700;" onclick="state.ilk4Test.fcIndex--; state.ilk4Test.fcFlipped=false; renderIlk4TestFlashcard();">⬅️ Thẻ trước</button>
+            <button class="btn-action" style="background:${isKnown ? '#64748b' : '#16a34a'}; padding:9px 18px;" onclick="state.ilk4Test.fcKnown['${escapeJsStr(card.ko)}']=!state.ilk4Test.fcKnown['${escapeJsStr(card.ko)}']; state.ilk4Test.fcIndex++; state.ilk4Test.fcFlipped=false; renderIlk4TestFlashcard();">
+              ${isKnown ? '↩️ Bỏ đánh dấu thuộc' : '✅ Đã thuộc & Tiếp'}
+            </button>
+            <button class="btn-text-sm" style="padding:9px 16px; font-weight:700;" onclick="state.ilk4Test.fcIndex++; state.ilk4Test.fcFlipped=false; renderIlk4TestFlashcard();">Thẻ sau ➡️</button>
+          </div>
+
+          <!-- Quick Overview Grid of all 18 words -->
+          <div style="margin-top:26px; text-align:left; background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px;">
+            <div style="font-weight:800; color:#0f172a; font-size:0.94rem; margin-bottom:10px;">📋 Danh sách nhanh 18 từ vựng trọng tâm (Tr. 24 · 32 · 59 · 106):</div>
+            <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:8px;">
+              ${list.map((w, i) => `
+                <div onclick="state.ilk4Test.fcIndex=${i}; state.ilk4Test.fcFlipped=false; renderIlk4TestFlashcard();"
+                  style="cursor:pointer; background:${i === t.fcIndex ? '#fff1f2' : '#ffffff'}; border:1px solid ${i === t.fcIndex ? '#fb7185' : '#e2e8f0'}; border-radius:8px; padding:8px 10px; display:flex; justify-content:space-between; align-items:center; gap:6px;">
+                  <div>
+                    <div style="font-weight:700; color:#0f172a; font-size:0.88rem;">${t.fcKnown[w.ko] ? '✅ ' : ''}${w.ko}</div>
+                    <div style="color:#64748b; font-size:0.78rem;">${w.vi} <span style="color:#e11d48; font-weight:600;">(${w.page})</span></div>
+                  </div>
+                  <button class="btn-audio" style="flex-shrink:0; width:22px; height:22px; font-size:0.65rem;" onclick="event.stopPropagation(); speakText('${escapeJsStr(w.ko)}')">🔊</button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
     }
 
 
@@ -2858,7 +3830,7 @@
         color,
         note,
         createdAt: new Date().toLocaleDateString('vi-VN'),
-        context: state.isTopikView ? 'Chuyên đề TOPIK' : `Bài ${state.lessonId}`
+        context: state.isIlk4TestView ? 'Test ILK 4 (Tr.18·24·32·59·106)' : (state.isTopikView ? 'Chuyên đề TOPIK' : `Bài ${state.lessonId}`)
       };
 
       // Wrap current selection visually
@@ -3192,7 +4164,7 @@
 
       Object.values(course.lessons).forEach(lesson => {
         const btn = document.createElement('button');
-        btn.className = `btn-pill ${(!state.isAllGrammarView && lesson.id === state.lessonId) ? 'active' : ''}`;
+        btn.className = `btn-pill ${(!state.isAllGrammarView && !state.isIlk4TestView && lesson.id === state.lessonId) ? 'active' : ''}`;
         const displayTitle = (state.course === 'ilk4' && lesson.titleKo.includes('('))
           ? lesson.titleKo.split('(')[0].trim()
           : lesson.titleKo;
@@ -3207,6 +4179,23 @@
         };
         elements.lessonTabsContainer.appendChild(btn);
       });
+
+      if (state.course === 'ilk4' && window.ILK4_TEST_DATA) {
+        const testBtn = document.createElement('button');
+        testBtn.className = `btn-pill ${state.isIlk4TestView ? 'active' : ''}`;
+        testBtn.style.borderColor = '#fb7185';
+        if (state.isIlk4TestView) {
+          testBtn.style.background = '#e11d48';
+          testBtn.style.color = '#ffffff';
+        } else {
+          testBtn.style.background = '#fff1f2';
+          testBtn.style.color = '#be123c';
+        }
+        testBtn.style.fontWeight = '700';
+        testBtn.textContent = '📝 Ôn Test (Tr. 18, 24, 32, 59, 106)';
+        testBtn.onclick = () => showIlk4TestView();
+        elements.lessonTabsContainer.appendChild(testBtn);
+      }
     }
 
     function updateURL() {
@@ -3214,6 +4203,9 @@
       url.searchParams.set('course', state.course);
       if (state.isAllGrammarView) {
         url.searchParams.set('view', 'grammar-hub');
+        url.searchParams.delete('lesson');
+      } else if (state.isIlk4TestView) {
+        url.searchParams.set('view', 'ilk4-test');
         url.searchParams.delete('lesson');
       } else {
         url.searchParams.delete('view');
@@ -4682,8 +5674,7 @@
     elements.btnCourse3A.onclick = () => {
       state.course = '3a';
       state.lessonId = '1';
-      elements.btnCourse3A.classList.add('active');
-      elements.btnCourse3B.classList.remove('active');
+      showLessonView();
       updateURL();
       renderApp();
     };
@@ -4703,6 +5694,9 @@
         updateURL();
         renderApp();
       };
+    }
+    if (elements.btnIlk4Test) {
+      elements.btnIlk4Test.onclick = () => showIlk4TestView();
     }
 
     // Main Render Function
@@ -4765,6 +5759,8 @@
     }
     if (state.isAllGrammarView) {
       showAllGrammarView();
+    } else if (state.isIlk4TestView) {
+      showIlk4TestView();
     } else {
       renderApp();
     }
