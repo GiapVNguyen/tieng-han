@@ -1584,6 +1584,145 @@
       border-color: #86efac;
     }
 
+    /* ==========================================================================
+       THEMATIC VOCABULARY SECTION (Từ vựng theo Chuyên đề)
+       ========================================================================== */
+    .tv-topic-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+      align-items: center;
+    }
+    .tv-topic-pill {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1.5px solid #bae6fd;
+      background: #f0f9ff;
+      color: #0369a1;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.16s;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .tv-topic-pill:hover {
+      border-color: #0284c7;
+      transform: translateY(-1px);
+    }
+    .tv-topic-pill.active {
+      background: #0284c7;
+      border-color: #0284c7;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.28);
+    }
+    .tv-hero {
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+      border: 1.5px solid #7dd3fc;
+    }
+    .tv-shell {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    .tv-mode-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-bottom: 1.5px solid #f1f5f9;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+    }
+    .tv-mode-btn {
+      padding: 10px 18px;
+      border-radius: 12px;
+      border: 1.5px solid #e2e8f0;
+      background: #f8fafc;
+      color: #334155;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: all 0.18s;
+      font-family: inherit;
+    }
+    .tv-mode-btn:hover {
+      border-color: #38bdf8;
+      color: #0369a1;
+      background: #f0f9ff;
+    }
+    .tv-mode-btn.active {
+      background: #0284c7;
+      border-color: #0284c7;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+    }
+    .tv-word-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 14px;
+    }
+    .tv-word-card {
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 16px 18px;
+      transition: all 0.16s;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .tv-word-card:hover {
+      border-color: #7dd3fc;
+      box-shadow: 0 6px 18px rgba(2, 132, 199, 0.08);
+    }
+    .tv-word-card.is-known {
+      border-color: #86efac;
+      background: #f0fdf4;
+    }
+    .tv-emoji-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      flex-shrink: 0;
+    }
+    .tv-fc-card {
+      min-height: 270px;
+      border-radius: 18px;
+      border: 2px solid #7dd3fc;
+      background: linear-gradient(180deg, #ffffff 0%, #f0f9ff 100%);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(2, 132, 199, 0.1);
+      transition: transform 0.2s, box-shadow 0.2s;
+      user-select: none;
+    }
+    .tv-fc-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(2, 132, 199, 0.16);
+    }
+    .tv-fc-card.flipped {
+      background: linear-gradient(180deg, #f0fdf4 0%, #dcfce7 100%);
+      border-color: #86efac;
+    }
+
   </style>
 </head>
 <body>
@@ -1619,6 +1758,9 @@
         </button>
         <button class="btn-pill" id="btnIlk4Test" style="background:#fff1f2; border-color:#fb7185; color:#be123c; font-weight:700;">
           📝 Test ILK 4 (Tr. 18·24·32·59·106)
+        </button>
+        <button class="btn-pill" id="btnThematicVocab" style="background:#e0f2fe; border-color:#38bdf8; color:#0369a1; font-weight:700;">
+          🗂️ Từ vựng Chuyên đề
         </button>
         <button class="btn-pill" id="btnTopikTopics" style="background:#ecfdf5; border-color:#10b981; color:#065f46; font-weight:700;">
           🎯 Chuyên đề TOPIK
@@ -2037,6 +2179,34 @@
       <div id="ilk4TestPanelFlashcard" style="display:none;"></div>
     </div>
   </div>
+
+  <!-- Thematic Vocabulary Section (Từ vựng theo từng Chuyên đề) -->
+  <div id="thematicVocabSection" style="display:none;">
+    <!-- Topic Selector Bar (auto-populated for scalability) -->
+    <div class="tv-topic-bar" id="tvTopicBar"></div>
+
+    <!-- Hero Banner -->
+    <section class="tv-hero" id="tvHeroBanner">
+      <span class="hero-badge" id="tvHeroBadge" style="background:#0284c7;">TỪ VỰNG THEO CHUYÊN ĐỀ · CHỦ ĐỀ 01</span>
+      <h1 style="color:#0c4a6e; margin-top:8px;">
+        <span id="tvHeroTitleKo">🐾 동물</span>
+        <span class="sub-title" id="tvHeroTitleVi" style="color:#0369a1;">Động vật (20 từ phổ biến)</span>
+      </h1>
+      <p id="tvHeroSummary" style="color:#075985; font-size:0.95rem; margin-top:6px; line-height:1.55;"></p>
+    </section>
+
+    <div class="tv-shell">
+      <div class="tv-mode-bar" id="tvModeBar">
+        <button class="tv-mode-btn active" data-tv-tab="list">📋 1. Danh sách Từ vựng & Ví dụ</button>
+        <button class="tv-mode-btn" data-tv-tab="flashcard">🎴 2. Thẻ Flashcard 2 chiều</button>
+        <button class="tv-mode-btn" data-tv-tab="quiz">🎯 3. Kiểm tra Trắc nghiệm</button>
+      </div>
+
+      <div id="tvPanelList"></div>
+      <div id="tvPanelFlashcard" style="display:none;"></div>
+      <div id="tvPanelQuiz" style="display:none;"></div>
+    </div>
+  </div>
   </main>
 
 
@@ -2181,6 +2351,7 @@
   <script src="korean-data.js"></script>
   <script src="topik-data.js"></script>
   <script src="ilk4-test-data.js"></script>
+  <script src="thematic-vocab-data.js"></script>
 
   <!-- Application Logic -->
   <script>
@@ -2192,6 +2363,23 @@
       isAllGrammarView: false,
       isTopikView: false,
       isIlk4TestView: false,
+      isThematicVocabView: false,
+      thematicVocab: {
+        topicId: 'animals',
+        subTab: 'list',
+        groupFilter: 'all',
+        searchQuery: '',
+        fcIndex: 0,
+        fcFlipped: false,
+        fcReverse: false,
+        fcOnlyUnlearned: false,
+        fcOrder: null,
+        knownMap: JSON.parse(localStorage.getItem('korean_thematic_known') || '{}'),
+        quizType: 'mixed', // 'mixed' | 'ko2vi' | 'vi2ko' | 'listen'
+        quizQuestions: [],
+        quizAnswers: {},
+        quizOnlyWrong: false
+      },
       ilk4Test: {
         subTab: 'summary',
         mcFilter: 'all',
@@ -2239,12 +2427,14 @@
       btnCourse3B: document.getElementById('btnCourse3B'),
       btnCourseILK4: document.getElementById('btnCourseILK4'),
       btnIlk4Test: document.getElementById('btnIlk4Test'),
+      btnThematicVocab: document.getElementById('btnThematicVocab'),
       btnAllGrammar: document.getElementById('btnAllGrammar'),
       btnTopikTopics: document.getElementById('btnTopikTopics'),
       btnMyNotes: document.getElementById('btnMyNotes'),
       notesCountBadge: document.getElementById('notesCountBadge'),
       lessonViewWrapper: document.getElementById('lessonViewWrapper'),
       ilk4TestSection: document.getElementById('ilk4TestSection'),
+      thematicVocabSection: document.getElementById('thematicVocabSection'),
       topikSection: document.getElementById('topikSection'),
       myNotesSection: document.getElementById('myNotesSection'),
       allGrammarSection: document.getElementById('allGrammarSection'),
@@ -2405,6 +2595,10 @@
       if (params.get('view') === 'ilk4-test') {
         state.course = 'ilk4';
         state.isIlk4TestView = true;
+      }
+      if (params.get('view') === 'thematic-vocab') {
+        state.isThematicVocabView = true;
+        if (params.get('topic')) state.thematicVocab.topicId = params.get('topic');
       }
     }
 
@@ -2587,8 +2781,10 @@
       state.isTopikView = false;
       state.isMyNotesView = false;
       state.isIlk4TestView = false;
+      state.isThematicVocabView = false;
       elements.allGrammarSection.style.display = 'none';
       if (elements.ilk4TestSection) elements.ilk4TestSection.style.display = 'none';
+      if (elements.thematicVocabSection) elements.thematicVocabSection.style.display = 'none';
       if (elements.topikSection) elements.topikSection.style.display = 'none';
       if (elements.myNotesSection) elements.myNotesSection.style.display = 'none';
       elements.lessonViewWrapper.style.display = 'block';
@@ -2600,6 +2796,11 @@
         elements.btnIlk4Test.classList.remove('active');
         elements.btnIlk4Test.style.background = '#fff1f2';
         elements.btnIlk4Test.style.color = '#be123c';
+      }
+      if (elements.btnThematicVocab) {
+        elements.btnThematicVocab.classList.remove('active');
+        elements.btnThematicVocab.style.background = '#e0f2fe';
+        elements.btnThematicVocab.style.color = '#0369a1';
       }
       if (elements.btnTopikTopics) {
         elements.btnTopikTopics.classList.remove('active');
@@ -2626,6 +2827,68 @@
       }
     }
 
+    function showThematicVocabView(topicId) {
+      stopSpeaking();
+      state.isAllGrammarView = false;
+      state.isTopikView = false;
+      state.isMyNotesView = false;
+      state.isIlk4TestView = false;
+      state.isThematicVocabView = true;
+      if (topicId) {
+        state.thematicVocab.topicId = topicId;
+        state.thematicVocab.groupFilter = 'all';
+        state.thematicVocab.searchQuery = '';
+        state.thematicVocab.fcIndex = 0;
+        state.thematicVocab.fcFlipped = false;
+        state.thematicVocab.fcOrder = null;
+        state.thematicVocab.quizQuestions = [];
+        state.thematicVocab.quizAnswers = {};
+      }
+
+      elements.lessonViewWrapper.style.display = 'none';
+      elements.allGrammarSection.style.display = 'none';
+      if (elements.ilk4TestSection) elements.ilk4TestSection.style.display = 'none';
+      if (elements.topikSection) elements.topikSection.style.display = 'none';
+      if (elements.myNotesSection) elements.myNotesSection.style.display = 'none';
+      if (elements.thematicVocabSection) elements.thematicVocabSection.style.display = 'block';
+      elements.lessonTabsContainer.style.display = 'none';
+
+      elements.btnCourse3A.classList.remove('active');
+      elements.btnCourse3B.classList.remove('active');
+      if (elements.btnCourseILK4) {
+        elements.btnCourseILK4.classList.remove('active');
+        elements.btnCourseILK4.style.background = '#fdf2f8';
+        elements.btnCourseILK4.style.color = '#9d174d';
+      }
+      if (elements.btnIlk4Test) {
+        elements.btnIlk4Test.classList.remove('active');
+        elements.btnIlk4Test.style.background = '#fff1f2';
+        elements.btnIlk4Test.style.color = '#be123c';
+      }
+      if (elements.btnThematicVocab) {
+        elements.btnThematicVocab.classList.add('active');
+        elements.btnThematicVocab.style.background = '#0284c7';
+        elements.btnThematicVocab.style.color = '#ffffff';
+      }
+      elements.btnAllGrammar.classList.remove('active');
+      elements.btnAllGrammar.style.background = '#fef3c7';
+      elements.btnAllGrammar.style.color = '#92400e';
+      if (elements.btnTopikTopics) {
+        elements.btnTopikTopics.classList.remove('active');
+        elements.btnTopikTopics.style.background = '#ecfdf5';
+        elements.btnTopikTopics.style.color = '#065f46';
+      }
+      if (elements.btnMyNotes) {
+        elements.btnMyNotes.classList.remove('active');
+        elements.btnMyNotes.style.background = '#ede9fe';
+        elements.btnMyNotes.style.color = '#5b21b6';
+      }
+
+      renderThematicVocabView();
+      updateURL();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
     function showIlk4TestView(targetSubTab) {
       stopSpeaking();
       state.course = 'ilk4';
@@ -2633,10 +2896,12 @@
       state.isTopikView = false;
       state.isMyNotesView = false;
       state.isIlk4TestView = true;
+      state.isThematicVocabView = false;
       if (targetSubTab) state.ilk4Test.subTab = targetSubTab;
 
       elements.lessonViewWrapper.style.display = 'none';
       elements.allGrammarSection.style.display = 'none';
+      if (elements.thematicVocabSection) elements.thematicVocabSection.style.display = 'none';
       if (elements.topikSection) elements.topikSection.style.display = 'none';
       if (elements.myNotesSection) elements.myNotesSection.style.display = 'none';
       if (elements.ilk4TestSection) elements.ilk4TestSection.style.display = 'block';
@@ -2653,6 +2918,11 @@
         elements.btnIlk4Test.classList.add('active');
         elements.btnIlk4Test.style.background = '#e11d48';
         elements.btnIlk4Test.style.color = '#ffffff';
+      }
+      if (elements.btnThematicVocab) {
+        elements.btnThematicVocab.classList.remove('active');
+        elements.btnThematicVocab.style.background = '#e0f2fe';
+        elements.btnThematicVocab.style.color = '#0369a1';
       }
       elements.btnAllGrammar.classList.remove('active');
       elements.btnAllGrammar.style.background = '#fef3c7';
@@ -2680,8 +2950,10 @@
       state.isTopikView = false;
       state.isMyNotesView = false;
       state.isIlk4TestView = false;
+      state.isThematicVocabView = false;
       elements.lessonViewWrapper.style.display = 'none';
       if (elements.ilk4TestSection) elements.ilk4TestSection.style.display = 'none';
+      if (elements.thematicVocabSection) elements.thematicVocabSection.style.display = 'none';
       if (elements.topikSection) elements.topikSection.style.display = 'none';
       if (elements.myNotesSection) elements.myNotesSection.style.display = 'none';
       elements.allGrammarSection.style.display = 'block';
@@ -2701,6 +2973,11 @@
         elements.btnIlk4Test.classList.remove('active');
         elements.btnIlk4Test.style.background = '#fff1f2';
         elements.btnIlk4Test.style.color = '#be123c';
+      }
+      if (elements.btnThematicVocab) {
+        elements.btnThematicVocab.classList.remove('active');
+        elements.btnThematicVocab.style.background = '#e0f2fe';
+        elements.btnThematicVocab.style.color = '#0369a1';
       }
       if (elements.btnTopikTopics) {
         elements.btnTopikTopics.classList.remove('active');
@@ -2722,9 +2999,11 @@
       state.isTopikView = true;
       state.isMyNotesView = false;
       state.isIlk4TestView = false;
+      state.isThematicVocabView = false;
       elements.lessonViewWrapper.style.display = 'none';
       elements.allGrammarSection.style.display = 'none';
       if (elements.ilk4TestSection) elements.ilk4TestSection.style.display = 'none';
+      if (elements.thematicVocabSection) elements.thematicVocabSection.style.display = 'none';
       if (elements.myNotesSection) elements.myNotesSection.style.display = 'none';
       elements.topikSection.style.display = 'block';
       elements.lessonTabsContainer.style.display = 'none';
@@ -2745,6 +3024,11 @@
         elements.btnIlk4Test.style.background = '#fff1f2';
         elements.btnIlk4Test.style.color = '#be123c';
       }
+      if (elements.btnThematicVocab) {
+        elements.btnThematicVocab.classList.remove('active');
+        elements.btnThematicVocab.style.background = '#e0f2fe';
+        elements.btnThematicVocab.style.color = '#0369a1';
+      }
       elements.btnAllGrammar.classList.remove('active');
       elements.btnAllGrammar.style.background = '#fef3c7';
       elements.btnAllGrammar.style.color = '#92400e';
@@ -2764,9 +3048,11 @@
       state.isTopikView = false;
       state.isMyNotesView = true;
       state.isIlk4TestView = false;
+      state.isThematicVocabView = false;
       elements.lessonViewWrapper.style.display = 'none';
       elements.allGrammarSection.style.display = 'none';
       if (elements.ilk4TestSection) elements.ilk4TestSection.style.display = 'none';
+      if (elements.thematicVocabSection) elements.thematicVocabSection.style.display = 'none';
       if (elements.topikSection) elements.topikSection.style.display = 'none';
       elements.myNotesSection.style.display = 'block';
       elements.lessonTabsContainer.style.display = 'none';
@@ -2787,6 +3073,11 @@
         elements.btnIlk4Test.style.background = '#fff1f2';
         elements.btnIlk4Test.style.color = '#be123c';
       }
+      if (elements.btnThematicVocab) {
+        elements.btnThematicVocab.classList.remove('active');
+        elements.btnThematicVocab.style.background = '#e0f2fe';
+        elements.btnThematicVocab.style.color = '#0369a1';
+      }
       elements.btnAllGrammar.classList.remove('active');
       elements.btnAllGrammar.style.background = '#fef3c7';
       elements.btnAllGrammar.style.color = '#92400e';
@@ -2798,6 +3089,518 @@
 
       renderMyNotes();
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* ==========================================================================
+       THEMATIC VOCABULARY MODULE LOGIC (Từ vựng theo từng Chuyên đề)
+       ========================================================================== */
+    function getActiveThematicTopic() {
+      const list = window.THEMATIC_VOCAB_TOPICS || [];
+      return list.find(t => t.id === state.thematicVocab.topicId) || list[0] || null;
+    }
+
+    function saveThematicKnown() {
+      try {
+        localStorage.setItem('korean_thematic_known', JSON.stringify(state.thematicVocab.knownMap || {}));
+      } catch (e) {}
+    }
+
+    function getThematicWordKey(topicId, ko) {
+      return topicId + '::' + ko;
+    }
+
+    function renderThematicVocabView() {
+      const topics = window.THEMATIC_VOCAB_TOPICS || [];
+      const topic = getActiveThematicTopic();
+      if (!topic) return;
+
+      // 1. Topic Selector Bar
+      const topicBar = document.getElementById('tvTopicBar');
+      if (topicBar) {
+        topicBar.innerHTML = topics.map(t => `
+          <button class="tv-topic-pill ${t.id === topic.id ? 'active' : ''}"
+            onclick="showThematicVocabView('${escapeJsStr(t.id)}')">
+            <span>${t.icon}</span>
+            <span>${t.code}. ${t.titleVi} (${t.titleKo})</span>
+            <span style="font-size:0.76rem; opacity:0.85;">· ${t.words.length} từ</span>
+          </button>
+        `).join('') + `
+          <span style="font-size:0.82rem; color:#64748b; padding:6px 10px; border:1px dashed #cbd5e1; border-radius:999px; background:#f8fafc;">
+            ➕ Sẵn sàng mở rộng thêm chuyên đề mới
+          </span>
+        `;
+      }
+
+      // 2. Hero Banner
+      const hero = document.getElementById('tvHeroBanner');
+      if (hero) {
+        hero.style.background = topic.bgGradient || 'linear-gradient(135deg, #e0f2fe 0%, #dbeafe 100%)';
+        hero.style.borderColor = topic.borderColor || '#7dd3fc';
+      }
+      const badge = document.getElementById('tvHeroBadge');
+      if (badge) {
+        badge.style.background = topic.accentColor || '#0284c7';
+        badge.textContent = `TỪ VỰNG THEO CHUYÊN ĐỀ · CHỦ ĐỀ ${topic.code}`;
+      }
+      const knownCount = topic.words.filter(w => !!state.thematicVocab.knownMap[getThematicWordKey(topic.id, w.ko)]).length;
+      const titleKo = document.getElementById('tvHeroTitleKo');
+      const titleVi = document.getElementById('tvHeroTitleVi');
+      const summary = document.getElementById('tvHeroSummary');
+      if (titleKo) titleKo.textContent = `${topic.icon} ${topic.titleKo}`;
+      if (titleVi) titleVi.textContent = `${topic.titleVi} (${topic.words.length} từ · Đã thuộc ${knownCount}/${topic.words.length})`;
+      if (summary) summary.textContent = topic.description;
+
+      // 3. Mode Bar
+      const modeBar = document.getElementById('tvModeBar');
+      if (modeBar) {
+        modeBar.querySelectorAll('.tv-mode-btn').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.tvTab === state.thematicVocab.subTab);
+          btn.onclick = () => switchThematicVocabTab(btn.dataset.tvTab);
+        });
+      }
+
+      switchThematicVocabTab(state.thematicVocab.subTab);
+    }
+
+    function switchThematicVocabTab(tabId) {
+      state.thematicVocab.subTab = tabId;
+      const modeBar = document.getElementById('tvModeBar');
+      if (modeBar) {
+        modeBar.querySelectorAll('.tv-mode-btn').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.tvTab === tabId);
+        });
+      }
+
+      const panelMap = {
+        list: 'tvPanelList',
+        flashcard: 'tvPanelFlashcard',
+        quiz: 'tvPanelQuiz'
+      };
+      Object.keys(panelMap).forEach(k => {
+        const el = document.getElementById(panelMap[k]);
+        if (el) el.style.display = (k === tabId) ? 'block' : 'none';
+      });
+
+      if (tabId === 'list') renderThematicVocabList();
+      else if (tabId === 'flashcard') renderThematicVocabFlashcard();
+      else if (tabId === 'quiz') renderThematicVocabQuiz();
+
+      setTimeout(applyStoredHighlightsToDOM, 60);
+    }
+
+    // --- TAB 1: WORD LIST & EXAMPLES ---
+    function renderThematicVocabList() {
+      const container = document.getElementById('tvPanelList');
+      const topic = getActiveThematicTopic();
+      if (!container || !topic) return;
+
+      const tv = state.thematicVocab;
+      const q = (tv.searchQuery || '').trim().toLowerCase();
+      const filtered = topic.words.filter(w => {
+        const matchGroup = tv.groupFilter === 'all' || w.group === tv.groupFilter;
+        if (!matchGroup) return false;
+        if (!q) return true;
+        return (
+          w.ko.toLowerCase().includes(q) ||
+          w.vi.toLowerCase().includes(q) ||
+          (w.en && w.en.toLowerCase().includes(q)) ||
+          (w.note && w.note.toLowerCase().includes(q))
+        );
+      });
+
+      const knownCount = topic.words.filter(w => !!tv.knownMap[getThematicWordKey(topic.id, w.ko)]).length;
+
+      container.innerHTML = `
+        <div class="ilk4test-filter-bar" style="gap:10px;">
+          <div class="ilk4test-filter-pills">
+            ${(topic.groups || []).map(g => `
+              <button class="ilk4test-pill ${tv.groupFilter === g.id ? 'active' : ''}"
+                onclick="state.thematicVocab.groupFilter='${escapeJsStr(g.id)}'; renderThematicVocabList();">${g.label}</button>
+            `).join('')}
+          </div>
+          <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+            <input type="text" id="tvSearchInput"
+              value="${(tv.searchQuery || '').replace(/"/g, '&quot;')}"
+              placeholder="🔍 Tìm tiếng Hàn, Việt, Anh..."
+              oninput="state.thematicVocab.searchQuery=this.value; renderThematicVocabList(); const el=document.getElementById('tvSearchInput'); if(el){el.focus(); el.setSelectionRange(el.value.length, el.value.length);}"
+              style="padding:7px 12px; border:1.5px solid #cbd5e1; border-radius:999px; font-size:0.86rem; min-width:210px; font-family:inherit; outline:none;" />
+            <span style="font-size:0.84rem; font-weight:700; color:#15803d; background:#dcfce7; padding:5px 11px; border-radius:999px;">
+              ✅ Thuộc: ${knownCount}/${topic.words.length}
+            </span>
+          </div>
+        </div>
+
+        ${filtered.length === 0 ? `
+          <div style="text-align:center; padding:32px; color:#64748b;">Không tìm thấy từ vựng phù hợp với từ khóa "${tv.searchQuery}".</div>
+        ` : `
+          <div class="tv-word-grid">
+            ${filtered.map((w, idx) => {
+              const wKey = getThematicWordKey(topic.id, w.ko);
+              const isKnown = !!tv.knownMap[wKey];
+              return `
+                <div class="tv-word-card ${isKnown ? 'is-known' : ''}">
+                  <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:10px;">
+                    <div style="display:flex; align-items:center; gap:12px;">
+                      <div class="tv-emoji-badge">${w.emoji || '📌'}</div>
+                      <div>
+                        <div style="display:flex; align-items:center; gap:7px; flex-wrap:wrap;">
+                          <span style="font-size:1.25rem; font-weight:800; color:#0f172a;">${w.ko}</span>
+                          <span style="font-size:0.8rem; color:#0369a1; font-weight:600;">${w.pron || ''}</span>
+                          <button class="btn-audio" style="width:26px; height:26px; font-size:0.75rem;" onclick="speakText('${escapeJsStr(w.ko)}')" title="Phát âm">🔊</button>
+                        </div>
+                        <div style="font-size:0.96rem; font-weight:700; color:#0284c7; margin-top:2px;">${w.vi}</div>
+                        <div style="font-size:0.8rem; color:#64748b; font-style:italic;">${w.en || ''} · <span style="color:#475569; font-style:normal; font-weight:600;">${w.groupLabel || ''}</span></div>
+                      </div>
+                    </div>
+                    <div style="display:flex; flex-direction:column; gap:5px; align-items:flex-end;">
+                      <button class="btn-text-sm" style="font-size:0.76rem; padding:4px 8px; ${isKnown ? 'background:#16a34a; color:#fff; border-color:#16a34a;' : ''}"
+                        onclick="toggleThematicWordKnown('${escapeJsStr(topic.id)}', '${escapeJsStr(w.ko)}')" title="Đánh dấu đã thuộc">
+                        ${isKnown ? '✅ Đã thuộc' : '⬜ Chưa thuộc'}
+                      </button>
+                      <button class="btn-text-sm" style="font-size:0.74rem; padding:3px 8px;"
+                        onclick="quickHighlightWord('${escapeJsStr(w.ko)} (${escapeJsStr(w.vi)})', 'thematic')" title="Lưu vào Sổ tay Highlight">⭐ Lưu</button>
+                    </div>
+                  </div>
+
+                  ${w.note ? `
+                    <div style="background:#fefce8; border:1px solid #fde68a; border-radius:8px; padding:8px 10px; font-size:0.82rem; color:#854d0e; line-height:1.5;">
+                      💡 <b>Ghi chú & Thành ngữ:</b> ${w.note}
+                    </div>
+                  ` : ''}
+
+                  <div style="display:flex; flex-direction:column; gap:6px; border-top:1px dashed #e2e8f0; padding-top:8px;">
+                    ${(w.examples || []).map((ex, exIdx) => `
+                      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px; background:#f8fafc; border-radius:8px; padding:7px 10px;">
+                        <div style="font-size:0.84rem; line-height:1.48;">
+                          <div style="font-weight:700; color:#1e293b;">${exIdx + 1}. ${ex.ko}</div>
+                          <div style="color:#64748b; margin-top:2px;">${ex.vi}</div>
+                        </div>
+                        <button class="btn-audio" style="flex-shrink:0; width:22px; height:22px; font-size:0.65rem;" onclick="speakText('${escapeJsStr(ex.ko)}')" title="Nghe ví dụ">🔊</button>
+                      </div>
+                    `).join('')}
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `}
+      `;
+    }
+
+    function toggleThematicWordKnown(topicId, ko) {
+      const k = getThematicWordKey(topicId, ko);
+      state.thematicVocab.knownMap[k] = !state.thematicVocab.knownMap[k];
+      saveThematicKnown();
+      renderThematicVocabView();
+    }
+
+    // --- TAB 2: FLASHCARD 2 CHIỀU ---
+    function getThematicFlashcardList() {
+      const topic = getActiveThematicTopic();
+      if (!topic) return [];
+      const tv = state.thematicVocab;
+      let base = tv.fcOrder
+        ? tv.fcOrder.map(ko => topic.words.find(w => w.ko === ko)).filter(Boolean)
+        : [...topic.words];
+      if (tv.fcOnlyUnlearned) {
+        base = base.filter(w => !tv.knownMap[getThematicWordKey(topic.id, w.ko)]);
+      }
+      return base;
+    }
+
+    function renderThematicVocabFlashcard() {
+      const container = document.getElementById('tvPanelFlashcard');
+      const topic = getActiveThematicTopic();
+      if (!container || !topic) return;
+
+      const tv = state.thematicVocab;
+      const list = getThematicFlashcardList();
+      const totalKnown = topic.words.filter(w => !!tv.knownMap[getThematicWordKey(topic.id, w.ko)]).length;
+
+      if (list.length === 0) {
+        container.innerHTML = `
+          <div style="text-align:center; padding:36px 20px; background:#f0fdf4; border:1px solid #86efac; border-radius:14px;">
+            <div style="font-size:2.4rem; margin-bottom:8px;">🎉</div>
+            <h3 style="color:#15803d; margin-bottom:8px;">Xuất sắc! Bạn đã thuộc toàn bộ ${topic.words.length}/${topic.words.length} từ trong chuyên đề ${topic.titleVi}!</h3>
+            <button class="btn-action" style="background:#0284c7; margin-top:10px;" onclick="state.thematicVocab.fcOnlyUnlearned=false; state.thematicVocab.fcIndex=0; renderThematicVocabFlashcard();">
+              🔄 Xem lại tất cả ${topic.words.length} thẻ
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      if (tv.fcIndex >= list.length) tv.fcIndex = 0;
+      if (tv.fcIndex < 0) tv.fcIndex = list.length - 1;
+      const card = list[tv.fcIndex];
+      const wKey = getThematicWordKey(topic.id, card.ko);
+      const isKnown = !!tv.knownMap[wKey];
+
+      const frontMain = tv.fcReverse ? card.vi : card.ko;
+      const frontSub = tv.fcReverse ? `(${card.en}) · Bấm vào thẻ để xem tiếng Hàn` : `${card.pron || ''} · Bấm vào thẻ để xem nghĩa`;
+
+      container.innerHTML = `
+        <div class="ilk4test-fc-stage">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:14px;">
+            <span style="font-weight:800; color:#334155;">
+              Thẻ ${tv.fcIndex + 1} / ${list.length} · <span style="color:#16a34a;">Đã thuộc: ${totalKnown}/${topic.words.length}</span>
+            </span>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              <button class="btn-text-sm" onclick="state.thematicVocab.fcReverse=!state.thematicVocab.fcReverse; state.thematicVocab.fcFlipped=false; renderThematicVocabFlashcard();">
+                🔄 ${tv.fcReverse ? 'Việt ➔ Hàn' : 'Hàn ➔ Việt'}
+              </button>
+              <button class="btn-text-sm" onclick="shuffleThematicFlashcards()">🔀 Trộn thẻ</button>
+              <button class="btn-text-sm" style="${tv.fcOnlyUnlearned ? 'background:#0284c7; color:#fff;' : ''}"
+                onclick="state.thematicVocab.fcOnlyUnlearned=!state.thematicVocab.fcOnlyUnlearned; state.thematicVocab.fcIndex=0; state.thematicVocab.fcFlipped=false; renderThematicVocabFlashcard();">
+                ${tv.fcOnlyUnlearned ? '📌 Đang lọc: Chưa thuộc' : '📌 Lọc từ chưa thuộc'}
+              </button>
+            </div>
+          </div>
+
+          <div class="tv-fc-card ${tv.fcFlipped ? 'flipped' : ''}" onclick="state.thematicVocab.fcFlipped=!state.thematicVocab.fcFlipped; renderThematicVocabFlashcard();">
+            <div style="font-size:3rem; margin-bottom:8px;">${card.emoji || '📌'}</div>
+            <span style="background:${tv.fcFlipped ? '#16a34a' : '#0284c7'}; color:#fff; font-size:0.75rem; font-weight:800; padding:3px 10px; border-radius:999px; margin-bottom:12px;">
+              ${card.groupLabel || topic.titleVi} ${isKnown ? '· ✅ Đã thuộc' : ''}
+            </span>
+            ${!tv.fcFlipped ? `
+              <div style="font-size:${tv.fcReverse ? '1.45rem' : '2.1rem'}; font-weight:800; color:#0f172a; line-height:1.35;">${frontMain}</div>
+              <div style="margin-top:8px; font-size:0.88rem; color:#64748b;">${frontSub}</div>
+              ${!tv.fcReverse ? `
+                <button class="btn-action" style="margin-top:14px; background:#0284c7; padding:6px 14px; font-size:0.84rem;" onclick="event.stopPropagation(); speakText('${escapeJsStr(card.ko)}')">🔊 Nghe phát âm</button>
+              ` : ''}
+            ` : `
+              <div style="font-size:${tv.fcReverse ? '2rem' : '1.45rem'}; font-weight:800; color:#15803d; line-height:1.35;">
+                ${tv.fcReverse ? card.ko : card.vi}
+                <button class="btn-audio" style="width:28px; height:28px; font-size:0.8rem; margin-left:6px; vertical-align:middle;" onclick="event.stopPropagation(); speakText('${escapeJsStr(card.ko)}')">🔊</button>
+              </div>
+              <div style="margin-top:6px; font-size:0.88rem; color:#475569;">${tv.fcReverse ? (card.pron || '') : ''} <i>(${card.en})</i></div>
+              ${card.note ? `<div style="margin-top:10px; font-size:0.83rem; color:#854d0e; background:#fefce8; border:1px solid #fde68a; border-radius:8px; padding:7px 12px; width:100%;">💡 ${card.note}</div>` : ''}
+              ${card.examples && card.examples[0] ? `
+                <div style="margin-top:10px; background:#ffffff; border:1px solid #bbf7d0; border-radius:10px; padding:10px 12px; font-size:0.88rem; color:#1e293b; width:100%; text-align:left;">
+                  <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">
+                    <div>
+                      <div style="font-weight:700;">💬 ${card.examples[0].ko}</div>
+                      <div style="color:#64748b; font-size:0.82rem; margin-top:2px;">${card.examples[0].vi}</div>
+                    </div>
+                    <button class="btn-audio" style="flex-shrink:0; width:24px; height:24px; font-size:0.7rem;" onclick="event.stopPropagation(); speakText('${escapeJsStr(card.examples[0].ko)}')">🔊</button>
+                  </div>
+                </div>
+              ` : ''}
+            `}
+          </div>
+
+          <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:18px;">
+            <button class="btn-text-sm" style="padding:9px 16px; font-weight:700;" onclick="state.thematicVocab.fcIndex--; state.thematicVocab.fcFlipped=false; renderThematicVocabFlashcard();">⬅️ Thẻ trước</button>
+            <button class="btn-action" style="background:${isKnown ? '#64748b' : '#16a34a'}; padding:9px 18px;" onclick="markThematicFcKnown('${escapeJsStr(topic.id)}', '${escapeJsStr(card.ko)}')">
+              ${isKnown ? '↩️ Chưa thuộc' : '✅ Đã thuộc & Tiếp'}
+            </button>
+            <button class="btn-text-sm" style="padding:9px 16px; font-weight:700;" onclick="state.thematicVocab.fcIndex++; state.thematicVocab.fcFlipped=false; renderThematicVocabFlashcard();">Thẻ sau ➡️</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function shuffleThematicFlashcards() {
+      const topic = getActiveThematicTopic();
+      if (!topic) return;
+      const arr = topic.words.map(w => w.ko);
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      state.thematicVocab.fcOrder = arr;
+      state.thematicVocab.fcIndex = 0;
+      state.thematicVocab.fcFlipped = false;
+      renderThematicVocabFlashcard();
+      showToast('🔀 Đã trộn ngẫu nhiên thứ tự thẻ!');
+    }
+
+    function markThematicFcKnown(topicId, ko) {
+      const k = getThematicWordKey(topicId, ko);
+      const nextVal = !state.thematicVocab.knownMap[k];
+      state.thematicVocab.knownMap[k] = nextVal;
+      saveThematicKnown();
+      if (nextVal && !state.thematicVocab.fcOnlyUnlearned) {
+        state.thematicVocab.fcIndex++;
+      }
+      state.thematicVocab.fcFlipped = false;
+      renderThematicVocabView();
+    }
+
+    // --- TAB 3: INTERACTIVE QUIZ (MIXED / KO->VI / VI->KO / LISTEN) ---
+    function generateThematicQuiz(onlyWordKos) {
+      const topic = getActiveThematicTopic();
+      if (!topic) return;
+      const tv = state.thematicVocab;
+      const allWords = topic.words;
+      const pool = onlyWordKos
+        ? allWords.filter(w => onlyWordKos.includes(w.ko))
+        : [...allWords];
+
+      // Shuffle pool
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+
+      const modeCycle = ['ko2vi', 'vi2ko', 'listen'];
+      tv.quizQuestions = pool.map((w, idx) => {
+        const qType = tv.quizType === 'mixed' ? modeCycle[idx % modeCycle.length] : tv.quizType;
+        const distractors = allWords.filter(x => x.ko !== w.ko).sort(() => Math.random() - 0.5).slice(0, 3);
+        const rawChoices = [w, ...distractors].sort(() => Math.random() - 0.5);
+        const correctIdx = rawChoices.findIndex(x => x.ko === w.ko);
+
+        let prompt = '';
+        let badge = '';
+        let options = [];
+        if (qType === 'ko2vi') {
+          badge = 'Hàn ➔ Việt';
+          prompt = `Từ "${w.ko}" có nghĩa là gì?`;
+          options = rawChoices.map(c => `${c.emoji || ''} ${c.vi} (${c.en})`);
+        } else if (qType === 'vi2ko') {
+          badge = 'Việt ➔ Hàn';
+          prompt = `"${w.emoji || ''} ${w.vi}" (${w.en}) trong tiếng Hàn là gì?`;
+          options = rawChoices.map(c => c.ko);
+        } else {
+          badge = '🎧 Nghe ➔ Chọn';
+          prompt = `Bấm loa để nghe phát âm và chọn đúng loài vật tương ứng:`;
+          options = rawChoices.map(c => `${c.emoji || ''} ${c.vi} — ${c.ko}`);
+        }
+
+        return {
+          id: 'tvq_' + topic.id + '_' + idx + '_' + w.ko,
+          wordKo: w.ko,
+          wordVi: w.vi,
+          emoji: w.emoji,
+          qType,
+          badge,
+          prompt,
+          options,
+          correct: correctIdx,
+          example: (w.examples && w.examples[0]) ? w.examples[0] : null
+        };
+      });
+      tv.quizAnswers = {};
+      tv.quizOnlyWrong = !!onlyWordKos;
+    }
+
+    function renderThematicVocabQuiz() {
+      const container = document.getElementById('tvPanelQuiz');
+      const topic = getActiveThematicTopic();
+      if (!container || !topic) return;
+
+      const tv = state.thematicVocab;
+      if (!tv.quizQuestions || tv.quizQuestions.length === 0) {
+        generateThematicQuiz(null);
+      }
+
+      const qs = tv.quizQuestions;
+      const answeredCount = qs.filter(q => tv.quizAnswers[q.id] !== undefined).length;
+      const correctCount = qs.filter(q => tv.quizAnswers[q.id] === q.correct).length;
+      const wrongCount = answeredCount - correctCount;
+      const nums = ['①', '②', '③', '④'];
+
+      const types = [
+        { id: 'mixed', label: '🎲 Hỗn hợp (Hàn/Việt/Nghe)' },
+        { id: 'ko2vi', label: '🇰🇷 Hàn ➔ Việt' },
+        { id: 'vi2ko', label: '🇻🇳 Việt ➔ Hàn' },
+        { id: 'listen', label: '🎧 Nghe phát âm' }
+      ];
+
+      container.innerHTML = `
+        <div class="ilk4test-filter-bar">
+          <div class="ilk4test-filter-pills">
+            ${types.map(tp => `
+              <button class="ilk4test-pill ${tv.quizType === tp.id ? 'active' : ''}"
+                onclick="state.thematicVocab.quizType='${tp.id}'; generateThematicQuiz(null); renderThematicVocabQuiz();">${tp.label}</button>
+            `).join('')}
+          </div>
+          <div style="display:flex; gap:8px;">
+            <button class="btn-text-sm" onclick="generateThematicQuiz(null); renderThematicVocabQuiz();">🔀 Tạo đề mới</button>
+          </div>
+        </div>
+
+        <div class="ilk4test-scoreboard" style="background:linear-gradient(135deg, #0c4a6e 0%, #0369a1 100%);">
+          <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
+            <span style="font-weight:800; font-size:0.95rem;">
+              ${tv.quizOnlyWrong ? '🔥 Đang ôn lại câu sai:' : '📊 Tiến độ:'}
+              <span style="color:#bae6fd;">${answeredCount}/${qs.length}</span> câu
+            </span>
+            <span style="background:rgba(34,197,94,0.22); border:1px solid #4ade80; color:#bbf7d0; padding:3px 10px; border-radius:999px; font-weight:700; font-size:0.86rem;">
+              ✅ Đúng: ${correctCount}/${qs.length} (${qs.length ? Math.round((correctCount / qs.length) * 100) : 0}%)
+            </span>
+          </div>
+          <div>
+            ${wrongCount > 0 ? `
+              <button class="btn-action" style="background:#f59e0b; padding:6px 14px; font-size:0.84rem;" onclick="retryWrongThematicQuiz()">
+                🔥 Làm lại câu sai (${wrongCount})
+              </button>
+            ` : ''}
+          </div>
+        </div>
+
+        ${qs.map((q, idx) => {
+          const chosen = tv.quizAnswers[q.id];
+          const isAnswered = chosen !== undefined;
+          const isRight = isAnswered && chosen === q.correct;
+          const cardCls = isAnswered ? (isRight ? 'is-correct' : 'is-wrong') : '';
+          return `
+            <div class="ilk4test-q-card ${cardCls}">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; gap:8px; flex-wrap:wrap;">
+                <span style="background:#0284c7; color:#fff; font-size:0.78rem; font-weight:800; padding:3px 10px; border-radius:999px;">
+                  Câu ${idx + 1} · ${q.badge}
+                </span>
+                ${q.qType !== 'vi2ko' ? `
+                  <button class="btn-action" style="background:#0369a1; padding:5px 12px; font-size:0.82rem;" onclick="speakText('${escapeJsStr(q.wordKo)}')">
+                    🔊 Nghe phát âm
+                  </button>
+                ` : ''}
+              </div>
+              <div style="font-size:1.05rem; font-weight:800; color:#0f172a; margin-bottom:12px;">
+                ${q.prompt}
+              </div>
+              <div>
+                ${q.options.map((opt, oIdx) => {
+                  let cls = 'ilk4test-opt-btn';
+                  if (isAnswered) {
+                    if (oIdx === q.correct) cls += ' correct';
+                    else if (oIdx === chosen) cls += ' wrong';
+                  }
+                  return `
+                    <button class="${cls}" ${isAnswered ? 'disabled' : ''} onclick="answerThematicQuiz('${escapeJsStr(q.id)}', ${oIdx})">
+                      <span style="font-weight:800;">${nums[oIdx]}</span>
+                      <span>${opt}</span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+              ${isAnswered ? `
+                <div style="margin-top:10px; padding:10px 14px; border-radius:10px; background:${isRight ? '#dcfce7' : '#fee2e2'}; border:1px solid ${isRight ? '#86efac' : '#fca5a5'}; color:${isRight ? '#166534' : '#991b1b'}; font-size:0.88rem;">
+                  <div style="font-weight:800;">
+                    ${isRight ? '✅ Chính xác!' : '❌ Chưa đúng!'} ${q.emoji || ''} <b>${q.wordKo}</b> = ${q.wordVi}
+                    <button class="btn-audio" style="width:22px; height:22px; font-size:0.65rem; margin-left:6px; vertical-align:middle;" onclick="speakText('${escapeJsStr(q.wordKo)}')">🔊</button>
+                  </div>
+                  ${q.example ? `<div style="margin-top:4px; color:#334155;">💬 ${q.example.ko} <span style="color:#64748b;">(${q.example.vi})</span></div>` : ''}
+                </div>
+              ` : ''}
+            </div>
+          `;
+        }).join('')}
+      `;
+    }
+
+    function answerThematicQuiz(qId, optIdx) {
+      state.thematicVocab.quizAnswers[qId] = optIdx;
+      renderThematicVocabQuiz();
+    }
+
+    function retryWrongThematicQuiz() {
+      const wrongKos = (state.thematicVocab.quizQuestions || [])
+        .filter(q => state.thematicVocab.quizAnswers[q.id] !== undefined && state.thematicVocab.quizAnswers[q.id] !== q.correct)
+        .map(q => q.wordKo);
+      if (!wrongKos.length) return;
+      generateThematicQuiz(wrongKos);
+      renderThematicVocabQuiz();
     }
 
     /* ==========================================================================
@@ -3830,7 +4633,7 @@
         color,
         note,
         createdAt: new Date().toLocaleDateString('vi-VN'),
-        context: state.isIlk4TestView ? 'Test ILK 4 (Tr.18·24·32·59·106)' : (state.isTopikView ? 'Chuyên đề TOPIK' : `Bài ${state.lessonId}`)
+        context: state.isThematicVocabView ? 'Từ vựng Chuyên đề' : (state.isIlk4TestView ? 'Test ILK 4 (Tr.18·24·32·59·106)' : (state.isTopikView ? 'Chuyên đề TOPIK' : `Bài ${state.lessonId}`))
       };
 
       // Wrap current selection visually
@@ -4207,8 +5010,13 @@
       } else if (state.isIlk4TestView) {
         url.searchParams.set('view', 'ilk4-test');
         url.searchParams.delete('lesson');
+      } else if (state.isThematicVocabView) {
+        url.searchParams.set('view', 'thematic-vocab');
+        url.searchParams.set('topic', state.thematicVocab.topicId);
+        url.searchParams.delete('lesson');
       } else {
         url.searchParams.delete('view');
+        url.searchParams.delete('topic');
         url.searchParams.set('lesson', state.lessonId);
       }
       url.searchParams.set('tab', state.activeTab);
@@ -5698,6 +6506,9 @@
     if (elements.btnIlk4Test) {
       elements.btnIlk4Test.onclick = () => showIlk4TestView();
     }
+    if (elements.btnThematicVocab) {
+      elements.btnThematicVocab.onclick = () => showThematicVocabView();
+    }
 
     // Main Render Function
     function renderApp() {
@@ -5761,6 +6572,8 @@
       showAllGrammarView();
     } else if (state.isIlk4TestView) {
       showIlk4TestView();
+    } else if (state.isThematicVocabView) {
+      showThematicVocabView();
     } else {
       renderApp();
     }
